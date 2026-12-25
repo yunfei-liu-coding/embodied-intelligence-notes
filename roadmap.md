@@ -163,3 +163,4 @@
 | 2026-12-25 | 论文：DreamerV2 | `papers/2021-dreamerv2.md`，未运行 |
 | 2026-12-25 | 论文：SimPLe | `papers/2019-simple.md`，未运行 |
 | 2026-12-25 | 论文：Dreamer | `papers/2020-dreamer.md`，未运行 |
+| 2026-12-25 | 论文：PlaNet | `papers/2019-planet.md`，未运行 |
