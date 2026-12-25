@@ -18,11 +18,11 @@
 | 潜在动作模型（LAM） | 5 | 5 | 0 |
 | 人类动作预训练（HAP） | 3 | 3 | 0 |
 | 机器人数据集 | 4 | 4 | 0 |
-| 第一人称人类数据 | 4 | 0 | 4 |
+| 第一人称人类数据 | 4 | 1 | 3 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **85** | **13** |
+| **合计** | **98** | **86** | **12** |
 
 ## 建议优先（结合现有路线）
 
@@ -146,7 +146,7 @@
 
 ### 第一人称人类数据（4）
 
-- [ ] **Open-AoE**（2026）：[论文](https://arxiv.org/abs/2607.14183) · [代码](https://github.com/ant-research/Open-AoE)
+- [x] **Open-AoE**（2026）：已完成（数据集笔记）：[datasets/open-aoe.md](datasets/open-aoe.md) · [论文](https://arxiv.org/abs/2607.14183) · [代码](https://github.com/ant-research/Open-AoE)
 - [ ] **EgoDex**（2025）：[论文](https://arxiv.org/abs/2505.11709) · [项目页](https://machinelearning.apple.com/research/egodex-learning-dexterous-manipulation) · [代码](https://github.com/apple-aiml-research/ml-egodex)
 - [ ] **Ego4D**（2021）：[论文](https://arxiv.org/abs/2110.07058) · [项目页](https://ego4d-data.org) · [代码](https://github.com/facebookresearch/Ego4d)
 - [ ] **Something-Something v2**（2017）：[论文](https://arxiv.org/abs/1706.04261) · [项目页](https://www.qualcomm.com/developer/software/something-something-v-2-dataset)

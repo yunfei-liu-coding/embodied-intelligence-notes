@@ -189,3 +189,4 @@
 | 2026-12-25 | 模型：Emergence of Human to Robot Transfer in VLA | `models/human-robot-transfer-vla.md`，未运行 |
 | 2026-12-25 | 模型：EgoVLA | `models/egovla.md`，未运行 |
 | 2026-12-25 | 数据集：ABC-130K | `datasets/abc-130k.md`，未运行 |
+| 2026-12-25 | 数据集：Open-AoE | `datasets/open-aoe.md`，未运行 |
