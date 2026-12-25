@@ -201,3 +201,4 @@
 | 2026-12-25 | 基准：RLBench | `datasets/rlbench.md`，未运行 |
 | 2026-12-25 | 物理引擎：NVIDIA PhysX | `code/physx.md`，未运行 |
 | 2026-12-25 | 物理引擎：PyBullet | `code/pybullet.md`，未运行 |
+| 2026-12-25 | 软件：ROS / ROS 2 | `code/ros.md`，未运行 |

@@ -21,8 +21,8 @@
 | 第一人称人类数据 | 4 | 4 | 0 |
 | 评测基准与仿真环境 | 11 | 11 | 0 |
 | 物理引擎 | 3 | 3 | 0 |
-| 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **97** | **1** |
+| 软件与硬件 | 3 | 3 | 0 |
+| **合计** | **98** | **98** | **0** |
 
 ## 建议优先（结合现有路线）
 
@@ -173,7 +173,7 @@
 
 ### 软件与硬件（3）
 
-- [ ] **ROS**：[项目页](https://www.ros.org) · [代码](https://github.com/ros/ros_comm)
+- [x] **ROS**：已完成（代码笔记）：[code/ros.md](code/ros.md) · 原链接：[项目页](https://www.ros.org) · [代码](https://github.com/ros/ros_comm)
 - [x] **UMI**（2024）：已完成（数据采集与硬件笔记）：[datasets/umi.md](datasets/umi.md) · [论文](https://arxiv.org/abs/2402.10329) · [项目页](https://umi-gripper.github.io) · [代码](https://github.com/real-stanford/universal_manipulation_interface)
 - [x] **ALOHA**（2023）：已完成（相关：ACT / ALOHA 代码笔记）：[code/act.md](code/act.md)
 
