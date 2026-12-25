@@ -91,7 +91,7 @@
 - [x] [rsl_rl](code/rsl-rl.md)
 - [x] [unitree_rl_gym](code/unitree-rl-gym.md)
 - [x] [unitree_rl_lab](code/unitree-rl-lab.md)
-- [ ] ManiSkill
+- [x] [ManiSkill](code/maniskill.md)
 - [ ] DreamZero
 - [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
 
@@ -114,3 +114,4 @@
 | 2026-12-25 | 数据集：LIBERO | `datasets/libero.md` |
 | 2026-12-25 | 数据集：Open X-Embodiment | `datasets/open-x-embodiment.md` |
 | 2026-12-25 | 代码：Isaac Lab、MuJoCo | `code/isaac-lab.md`、`code/mujoco.md` |
+| 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
