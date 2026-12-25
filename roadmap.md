@@ -45,7 +45,7 @@
 
 目标：至少跑通一条端到端链路，能说清显存、延迟和成功率。
 
-- [ ] **用 LeRobot 跑通一个小任务**：在公开数据集上训练并推理 ACT 或 SmolVLA。笔记见 [code/lerobot.md](code/lerobot.md)，目前只读了源码，没有实际运行。
+- [x] **用 LeRobot 跑通一个小任务**：2026-12-25 在 Apple M4 Pro / MPS 上跑通 SmolVLA 的 200 步冒烟微调和离线推理，记录见 [models/smolvla.md](models/smolvla.md)；完整 2 万步训练和实机 rollout 还没做。
 - [ ] **复现一个开源 VLA 微调**：二选一——π0.5 的 LoRA（openpi，22.5 GB 显存起）或 OpenVLA 的 LoRA（单卡约 27 GB 起），在 LIBERO 或自己的小数据集上。
 - [ ] **在 LIBERO 或 SimplerEnv 上复现一组公开分数**，记录环境、依赖版本和随机种子。
 - [ ] **测一次推理延迟和显存**：对比 bf16 / int4，记录 GPU 型号和 Hz（OpenVLA 论文给的基线是 RTX 4090 上约 6 Hz）。
@@ -97,3 +97,4 @@
 | 2026-12-25 | LeRobot、openpi 两篇代码笔记 | `code/`，只读了源码 |
 | 2026-12-25 | π0.5、π1、GR00T N1.7、GR00T 2、DreamZero、SmolVLA 模型笔记 | `models/` |
 | 2026-12-25 | OpenVLA 论文笔记 | `papers/2024-openvla.md`，尚未跑通 |
+| 2026-12-25 | SmolVLA 200 步冒烟微调 + 离线推理（M4 Pro / MPS） | 记录见 `models/smolvla.md`；未接实机 |

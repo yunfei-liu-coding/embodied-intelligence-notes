@@ -272,13 +272,66 @@ SO101 单任务（Pick-Place-Lego）：分布内 ACT 70%、SmolVLA 90%；分布�
 - **许可证**：LeRobot 代码和 `lerobot/smolvla_base` 权重均为 Apache-2.0；底座 SmolVLM-2-500M 也是 Apache-2.0。
 - **预训练**：论文用了 4 块 GPU，整个项目约 3 万 GPU 小时（包含消融和基线）。
 - **微调**：官方文档给的参考是单块 A100、batch 64、2 万步约 4 小时；作者称消费级显卡减 batch 也能训。
-- **推理**：论文称可跑在消费级 GPU 或 CPU 上；没有给延迟数字。
+- **推理**：论文称可跑在消费级 GPU 或 CPU 上；没有给延迟数字。本机（M4 Pro，MPS）实测单次 50 步动作块约 0.20 秒，MPS 驱动内存约 1.3 GB。
 - **发布物**：`lerobot/smolvla_base`；LeRobot 内置策略实现；论文用的 SO100/SO101 真机数据集（见来源）；Colab 微调 notebook。
 
 ## 复现情况
 
-- [ ] 推理跑通
-- [ ] LeRobot 微调跑通
+- [x] 离线推理跑通（Apple M4 Pro / MPS，单帧前向，未接实机）
+- [x] LeRobot 微调跑通（200 步冒烟训练，batch 4；完整 2 万步未跑）
+
+### 本机实测（2026-12-25）
+
+环境：Apple M4 Pro、48 GB 统一内存、macOS，使用 MPS，没有 CUDA；Python 3.12.9，uv 虚拟环境安装 `lerobot[dataset,smolvla]`（commit `9f44766`，版本 0.7.2），依赖 torch 2.15.0、transformers 5.22.2、av 15.1.0。数据集 `lerobot/svla_so100_pickplace`：50 条轨迹、19631 帧、30 fps、2 路相机（top 和 wrist，640×480），状态和动作都是 6 维。
+
+训练（冒烟测试，不是完整微调）：
+
+```bash
+lerobot-train \
+  --policy.path=lerobot/smolvla_base \
+  --dataset.repo_id=lerobot/svla_so100_pickplace \
+  --policy.repo_id=local/smolvla_200 \
+  --policy.push_to_hub=false \
+  --rename_map='{"observation.images.top": "observation.images.camera1", "observation.images.wrist": "observation.images.camera2"}' \
+  --batch_size=4 --steps=200 --num_workers=0 --log_freq=50 \
+  --output_dir=/tmp/smolvla-run/outputs/train/smoke200 \
+  --job_name=smolvla_200 --policy.device=mps --trackio.enable=false
+```
+
+实测结果：
+
+| 项目 | 结果 |
+|---|---|
+| 可训练参数 / 总参数 | 99.88M / 450.05M（与论文的 450M、动作专家约 100M 一致） |
+| 速度（batch 4，MPS） | 稳定后约 0.60 秒/步（1.67 步/秒、7 样本/秒），200 步约 2 分钟 |
+| 损失 | 约 0.94（起点）→ 0.55（50 步）→ 0.37（100 步）→ 0.26（200 步） |
+| 产物 | `checkpoints/000200/pretrained_model/`，含模型权重、tokenizer 和前/后处理流水线 |
+
+离线推理：
+
+```python
+policy = SmolVLAPolicy.from_pretrained(ckpt).to("mps").eval()
+pre, post = make_pre_post_processors(policy.config, pretrained_path=ckpt)
+# 数据集单帧样本转成 batch_size=1，做 rename_map，再走 pre
+chunk = policy.predict_action_chunk(batch)  # (1, 50, 6)
+actions = post(chunk)                        # 反归一化后的 50 步动作
+```
+
+| 项目 | 结果 |
+|---|---|
+| 输出形状 | 50 步 × 6 维动作块，反归一化后为各关节目标值 |
+| 动作块推理延迟 | 约 0.19–0.20 秒（预热后 5 次平均 0.196 秒，约 5.1 块/秒） |
+| MPS 内存 | 常驻约 0.88 GB，驱动占用约 1.27 GB |
+| 范围限制 | 只做了离线单帧前向，没有接 SO100 实机，也没有测闭环成功率 |
+
+踩过的坑：
+
+- 只装 `lerobot[smolvla]` 不够，训练脚本导入数据集模块时报缺 `datasets`，要装 `lerobot[dataset,smolvla]`。
+- macOS 上 `torchcodec` 找不到 FFmpeg 动态库，自动回退到 `pyav`；`cv2` 和 `av` 各带一份 `libavdevice`，启动时有重复符号告警，不影响运行。
+- 数据集相机名是 `observation.images.top` 和 `observation.images.wrist`，必须用 `rename_map` 映射到 `camera1`、`camera2`。该数据集只有两路相机，也能正常工作。
+- `--resume=true` 在已有 checkpoint 目录上恢复时，0.7.2 的训练脚本报 `Optimizer config is required but not provided in TrainPipelineConfig`；没有继续追，改为新开目录重跑。
+- `policy.select_action()` 返回模型输出空间里的归一化动作，真实部署要经过后处理流水线反归一化；`predict_action_chunk` 的输出同样要过 postprocessor。
+- 首次运行需要下载模型和数据、初始化较慢（约几分钟）；缓存之后重启只要几秒。
 
 LeRobot 官方微调命令（来自文档）：
 
@@ -319,7 +372,7 @@ lerobot-rollout \
 - **冻结 VLM 只是这个规模的取舍**。VLM 不更新省了显存和算力，但预训练知识无法针对机器人微调；π0.5、π1 这类大模型走的是端到端联合训练。复现小任务时这个取舍划算，做跨本体泛化时不够。
 - **数据清洗比模型更花功夫**。481 个社区数据集的主要工作是统一相机命名、用 VLM 重写任务描述、筛质量。结果是预训练把真机平均成功率从 51.7% 拉到 78.3%，比任何结构改动都大。
 - **异步推理栈可以直接复用**。队列阈值、重叠聚合、关节空间相似度过滤这套逻辑和模型无关。但论文的数据说明它不是免费提升：排序任务从 70% 掉到 50%，需要按任务调阈值和执行步数。
-- **适合作为第一次动手的对象**。微调成本单卡 A100 约 4 小时、推理可在消费级硬件，社区文档和数据集都齐全。建议先用 `svla_so100_pickplace` 跑通训练和 rollout，再换自己的任务。
+- **适合作为第一次动手的对象**。本机（M4 Pro，MPS）不用 CUDA 就完成了 200 步微调和离线推理，单次 50 步动作块约 0.20 秒，MPS 内存约 1.3 GB；完整 2 万步微调仍需数小时。建议先用 `svla_so100_pickplace` 跑通，再换自己的任务。
 
 ## 相关笔记
 

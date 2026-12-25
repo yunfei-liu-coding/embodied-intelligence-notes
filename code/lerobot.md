@@ -11,7 +11,7 @@ updated: 2026-12-25
 
 Hugging Face 的机器人学习库（PyTorch，Apache-2.0）。本次阅读的版本是 0.7.2，Python 要求 3.12 以上。
 
-本篇内容来自阅读源码和文档，还没有实际安装和运行。跑通后请补充“复现情况”和“踩过的坑”。
+本篇内容来自阅读源码和文档。2026-12-25 在本机（Apple M4 Pro，MPS）跑通了 SmolVLA 的 200 步冒烟微调和离线单帧推理，实测记录和踩坑见 [SmolVLA 笔记](../models/smolvla.md)。
 
 ## 解决什么问题
 
@@ -198,7 +198,12 @@ ACT 的显存占用约 2–6 GB，属于官方分类里最轻的一档。
 
 ### 踩过的坑
 
-（运行后补充）
+- 要装 `lerobot[dataset,smolvla]`，只装 `lerobot[smolvla]` 时训练脚本导入数据集模块会报缺 `datasets`。
+- Apple Silicon 的 MPS 可以跑 SmolVLA 训练和推理，batch 4 约 0.6 秒/步；macOS 上 `torchcodec` 找不到 FFmpeg 时自动回退 `pyav`，并有 `libavdevice` 重复符号告警，不影响运行。
+- 数据集相机名和模型期望不一致时用 `--rename_map` 重命名；`svla_so100_pickplace` 只有 top/wrist 两路相机也能跑。
+- 0.7.2 中 `--resume=true` 在已有 checkpoint 目录上报 `Optimizer config is required but not provided in TrainPipelineConfig`，本次改为新目录重跑。
+- checkpoint 目录（`checkpoints/000200/pretrained_model/`）包含配置、权重、tokenizer 和前/后处理流水线；离线推理时用 `make_pre_post_processors` 加载前/后处理。
+- `select_action()` 返回归一化动作，部署时要过后处理流水线反归一化。
 
 ## 值得借鉴的实现
 
