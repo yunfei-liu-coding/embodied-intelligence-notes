@@ -137,3 +137,4 @@
 | 2026-12-25 | 模型：SONIC | `models/sonic.md`，未运行 |
 | 2026-12-25 | 数据采集与硬件：UMI | `datasets/umi.md`，未复现 |
 | 2026-12-25 | 论文：Code as Policies | `papers/2022-code-as-policies.md` |
+| 2026-12-25 | 论文：SayCan | `papers/2022-saycan.md` |
