@@ -157,3 +157,4 @@
 | 2026-12-25 | 模型：UVAM（UVA） | `models/uvam.md`，未运行 |
 | 2026-12-25 | 模型：GR-1 | `models/gr1.md`，未运行 |
 | 2026-12-25 | 模型：UniPi | `models/unipi.md`，未运行 |
+| 2026-12-25 | 论文：DreamerV3 | `papers/2023-dreamerv3.md`，未运行 |
