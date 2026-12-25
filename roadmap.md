@@ -143,3 +143,4 @@
 | 2026-12-25 | 论文：VoxPoser | `papers/2023-voxposer.md` |
 | 2026-12-25 | 论文：ReKep | `papers/2024-rekep.md` |
 | 2026-12-25 | 论文：Zero-Shot Planner | `papers/2022-zero-shot-planner.md` |
+| 2026-12-25 | 论文：X-Harness | `papers/2026-x-harness.md`，未运行 |
