@@ -9,7 +9,7 @@
 
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
-| 机器人智能体（RUA） | 9 | 0 | 9 |
+| 机器人智能体（RUA） | 9 | 1 | 8 |
 | VLA 模型 | 17 | 11 | 6 |
 | 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **32** | **66** |
+| **合计** | **98** | **33** | **65** |
 
 ## 建议优先（结合现有路线）
 
@@ -42,7 +42,7 @@
 
 ### 机器人智能体（RUA）（9）
 
-- [ ] **Code as Policies**（2022）：[论文](https://arxiv.org/abs/2209.07753) · [项目页](https://code-as-policies.github.io) · [代码](https://github.com/google-research/google-research/tree/master/code_as_policies)
+- [x] **Code as Policies**（2022）：已完成（论文笔记）：[papers/2022-code-as-policies.md](papers/2022-code-as-policies.md) · [论文](https://arxiv.org/abs/2209.07753) · [项目页](https://code-as-policies.github.io) · [代码](https://github.com/google-research/google-research/tree/master/code_as_policies)
 - [ ] **X-Harness**（2026）：[论文](https://arxiv.org/abs/2611.34778) · [项目页](https://google-research.github.io/x-as-policies/) · [代码](https://github.com/google-research/x-as-policies)
 - [ ] **PEAR**（2026）：[论文](https://arxiv.org/abs/2611.18562) · [项目页](https://mit-han-lab.github.io/pear-blog/) · [代码](https://github.com/mit-han-lab/pear)
 - [ ] **ReKep**（2024）：[论文](https://arxiv.org/abs/2409.01652) · [项目页](https://rekep-robot.github.io) · [代码](https://github.com/huangwl18/ReKep)

@@ -136,3 +136,4 @@
 | 2026-12-25 | 数据集：AgiBot World | `datasets/agibot-world.md`，未使用数据训练 |
 | 2026-12-25 | 模型：SONIC | `models/sonic.md`，未运行 |
 | 2026-12-25 | 数据采集与硬件：UMI | `datasets/umi.md`，未复现 |
+| 2026-12-25 | 论文：Code as Policies | `papers/2022-code-as-policies.md` |
