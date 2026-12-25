@@ -145,3 +145,4 @@
 | 2026-12-25 | 论文：Zero-Shot Planner | `papers/2022-zero-shot-planner.md` |
 | 2026-12-25 | 论文：X-Harness | `papers/2026-x-harness.md`，未运行 |
 | 2026-12-25 | 论文：PEAR | `papers/2026-pear.md`，未运行 |
+| 2026-12-25 | 模型：Xiaomi-Robotics-1 | `models/xiaomi-robotics-1.md`，未运行 |
