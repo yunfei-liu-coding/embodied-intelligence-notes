@@ -90,7 +90,7 @@ LingBot-VA 的回答是：用**因果自回归 + 分块并行**的世界模型�
 | RoboMind | 多本体操作示范 |
 | InternData-A1 | 大规模仿真数据 |
 | OXE | 用 OpenVLA 选出的子集 |
-| UMI Data | 手持夹具采集的人类示范（不含 DexUMI） |
+| UMI Data | 手持夹爪采集的人类示范（不含 DexUMI），见 [UMI](../datasets/umi.md) |
 | RoboCOIN | 跨本体双臂数据 |
 | 内部数据 | 团队自采示范 |
 

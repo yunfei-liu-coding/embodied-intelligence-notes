@@ -21,8 +21,8 @@
 | 第一人称人类数据 | 4 | 0 | 4 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
-| 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **31** | **67** |
+| 软件与硬件 | 3 | 2 | 1 |
+| **合计** | **98** | **32** | **66** |
 
 ## 建议优先（结合现有路线）
 
@@ -36,7 +36,7 @@
 - [x] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，均已完成：[datasets/robotwin-2.md](datasets/robotwin-2.md)、[datasets/libero-plus.md](datasets/libero-plus.md)、[datasets/robocasa.md](datasets/robocasa.md)。
 - [x] **DROID / AgiBot World**：数据集专题缺的两块，均已完成：[datasets/droid.md](datasets/droid.md)、[datasets/agibot-world.md](datasets/agibot-world.md)。
 - [x] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。已完成（模型笔记）：[models/sonic.md](models/sonic.md)。
-- [ ] **UMI**（2024）：手持夹爪与数据采集硬件路线。
+- [x] **UMI**（2024）：手持夹爪与数据采集硬件路线。已完成：[datasets/umi.md](datasets/umi.md)。
 
 ## 全部条目
 
@@ -174,7 +174,7 @@
 ### 软件与硬件（3）
 
 - [ ] **ROS**：[项目页](https://www.ros.org) · [代码](https://github.com/ros/ros_comm)
-- [ ] **UMI**（2024）：[论文](https://arxiv.org/abs/2402.10329) · [项目页](https://umi-gripper.github.io) · [代码](https://github.com/real-stanford/universal_manipulation_interface)
+- [x] **UMI**（2024）：已完成（数据采集与硬件笔记）：[datasets/umi.md](datasets/umi.md) · [论文](https://arxiv.org/abs/2402.10329) · [项目页](https://umi-gripper.github.io) · [代码](https://github.com/real-stanford/universal_manipulation_interface)
 - [x] **ALOHA**（2023）：已完成（相关：ACT / ALOHA 代码笔记）：[code/act.md](code/act.md)
 
 ## 来源
