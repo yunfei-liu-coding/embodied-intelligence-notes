@@ -14,7 +14,7 @@
 | 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
-| 运动控制（Locomotion） | 3 | 0 | 3 |
+| 运动控制（Locomotion） | 3 | 1 | 2 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
 | 机器人数据集 | 4 | 3 | 1 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **30** | **68** |
+| **合计** | **98** | **31** | **67** |
 
 ## 建议优先（结合现有路线）
 
@@ -35,7 +35,7 @@
 - [x] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，均已完成：[models/cosmos-policy.md](models/cosmos-policy.md)、[models/fast-wam.md](models/fast-wam.md)、[models/lingbot-va.md](models/lingbot-va.md)。
 - [x] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，均已完成：[datasets/robotwin-2.md](datasets/robotwin-2.md)、[datasets/libero-plus.md](datasets/libero-plus.md)、[datasets/robocasa.md](datasets/robocasa.md)。
 - [x] **DROID / AgiBot World**：数据集专题缺的两块，均已完成：[datasets/droid.md](datasets/droid.md)、[datasets/agibot-world.md](datasets/agibot-world.md)。
-- [ ] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。
+- [x] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。已完成（模型笔记）：[models/sonic.md](models/sonic.md)。
 - [ ] **UMI**（2024）：手持夹爪与数据采集硬件路线。
 
 ## 全部条目
@@ -120,7 +120,7 @@
 ### 运动控制（Locomotion）（3）
 
 - [ ] **SuperMimic**（2026）：[论文](https://arxiv.org/abs/2610.28480) · [项目页](https://supermimic.github.io/) · [代码](https://github.com/HybridRobotics/supermimic)
-- [ ] **SONIC**（2025）：[论文](https://arxiv.org/abs/2511.07820) · [项目页](https://nvlabs.github.io/GEAR-SONIC/) · [代码](https://github.com/NVlabs/GR00T-WholeBodyControl)
+- [x] **SONIC**（2025）：已完成（模型笔记）：[models/sonic.md](models/sonic.md) · [论文](https://arxiv.org/abs/2511.07820) · [项目页](https://nvlabs.github.io/GEAR-SONIC/) · [代码](https://github.com/NVlabs/GR00T-WholeBodyControl)
 - [ ] **DeepMimic**（2018）：[论文](https://arxiv.org/abs/1804.02717) · [项目页](https://xbpeng.github.io/projects/DeepMimic/index.html) · [代码](https://github.com/xbpeng/DeepMimic)
 
 ### 潜在动作模型（LAM）（5）
