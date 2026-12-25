@@ -86,7 +86,7 @@
 - [x] [ACT / act-plus-plus](code/act.md)
 - [x] [SimplerEnv](code/simpler-env.md)
 - [x] [vla-evaluation-harness](code/vla-evaluation-harness.md)
-- [ ] RDT-1B
+- [x] [RDT-1B](code/rdt.md)
 - [ ] legged_gym / rsl_rl
 - [ ] unitree_rl_gym / unitree_rl_lab
 - [ ] ManiSkill
