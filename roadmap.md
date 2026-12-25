@@ -150,3 +150,4 @@
 | 2026-12-25 | 模型：VLANeXt | `models/vlanext.md`，未运行 |
 | 2026-12-25 | 论文：Gemini Robotics | `papers/2025-gemini-robotics.md`，未运行 |
 | 2026-12-25 | 论文：TinyVLA | `papers/2024-tinyvla.md`，未运行 |
+| 2026-12-25 | 论文：3D-VLA | `papers/2024-3d-vla.md`，未运行 |
