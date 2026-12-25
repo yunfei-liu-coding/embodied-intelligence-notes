@@ -17,12 +17,12 @@
 | 运动控制（Locomotion） | 3 | 3 | 0 |
 | 潜在动作模型（LAM） | 5 | 5 | 0 |
 | 人类动作预训练（HAP） | 3 | 3 | 0 |
-| 机器人数据集 | 4 | 3 | 1 |
+| 机器人数据集 | 4 | 4 | 0 |
 | 第一人称人类数据 | 4 | 0 | 4 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **84** | **14** |
+| **合计** | **98** | **85** | **13** |
 
 ## 建议优先（结合现有路线）
 
@@ -139,7 +139,7 @@
 
 ### 机器人数据集（4）
 
-- [ ] **ABC-130k**（2026）：[论文](https://arxiv.org/abs/2606.27375) · [项目页](https://abc.bot) · [代码](https://github.com/amazon-far/abc)
+- [x] **ABC-130k**（2026）：已完成（数据集笔记）：[datasets/abc-130k.md](datasets/abc-130k.md) · [论文](https://arxiv.org/abs/2606.27375) · [项目页](https://abc.bot) · [代码](https://github.com/amazon-far/abc)
 - [x] **AgiBot World**（2025）：已完成（数据集笔记）：[datasets/agibot-world.md](datasets/agibot-world.md) · [论文](https://arxiv.org/abs/2503.06669) · [项目页](https://agibot-world.com) · [代码](https://github.com/OpenDriveLab/AgiBot-World)
 - [x] **DROID**（2024）：已完成（数据集笔记）：[datasets/droid.md](datasets/droid.md) · [论文](https://arxiv.org/abs/2403.12945) · [项目页](https://droid-dataset.github.io) · [代码](https://github.com/droid-dataset/droid)
 - [x] **Open X-Embodiment**（2023）：已完成（数据集笔记）：[datasets/open-x-embodiment.md](datasets/open-x-embodiment.md)
