@@ -13,7 +13,7 @@
 | VLA 模型 | 17 | 7 | 10 |
 | 世界动作模型（WAM） | 20 | 2 | 18 |
 | 世界模型（World Models） | 6 | 0 | 6 |
-| 策略（Policies） | 10 | 3 | 7 |
+| 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 0 | 3 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
@@ -22,13 +22,13 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **17** | **81** |
+| **合计** | **98** | **18** | **80** |
 
 ## 建议优先（结合现有路线）
 
 - [x] **π0**（2024）：已完成（模型笔记）：[models/pi0.md](models/pi0.md)。
 - [x] **RT-2**（2023）：阶段 1 基础节点，VLA 概念来源。已完成（论文笔记）：[papers/2023-rt2.md](papers/2023-rt2.md)。
-- [ ] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。
+- [x] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。已完成（论文笔记）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md)。
 - [ ] **π*0.6 / π0.7**：阶段 2 闭源主线后续，读报告即可（与 `models/pi1.md` 一并看）。
 - [ ] **FAST**（2025）：π0 系列动作 tokenizer，和 [动作输出方式](topics/action-output.md) 对照。
 - [ ] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现。
@@ -106,7 +106,7 @@
 
 ### 策略（Policies）（10）
 
-- [ ] **Diffusion Policy**（2023）：见 [ACT 笔记](code/act.md) 的 act-plus-plus Diffusion Policy 分支，论文笔记待写 · [论文](https://arxiv.org/abs/2303.04137) · [项目页](https://diffusion-policy.cs.columbia.edu) · [代码](https://github.com/real-stanford/diffusion_policy)
+- [x] **Diffusion Policy**（2023）：已完成（论文笔记；act-plus-plus 分支见 [code/act.md](code/act.md)）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md) · [论文](https://arxiv.org/abs/2303.04137) · [项目页](https://diffusion-policy.cs.columbia.edu) · [代码](https://github.com/real-stanford/diffusion_policy)
 - [ ] **Data Scaling Laws in Imitation Learning for Robotic Manipulation**（2024）：[论文](https://arxiv.org/abs/2410.18647) · [项目页](https://data-scaling-laws.github.io/) · [代码](https://github.com/Fanqi-Lin/Data-Scaling-Laws)
 - [x] **RDT-1B**（2024）：已完成（代码笔记）：[code/rdt.md](code/rdt.md)
 - [ ] **HPT**（2024）：[论文](https://arxiv.org/abs/2409.20537) · [代码](https://github.com/liruiw/hpt)
