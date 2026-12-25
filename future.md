@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 6 | 14 |
+| 世界动作模型（WAM） | 20 | 7 | 13 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **48** | **50** |
+| **合计** | **98** | **49** | **49** |
 
 ## 建议优先（结合现有路线）
 
@@ -77,7 +77,7 @@
 - [x] **DreamZero**（2026）：已完成（模型笔记）：[models/dreamzero.md](models/dreamzero.md)
 - [x] **Cosmos 3**（2026）：已完成（模型笔记）：[models/cosmos3.md](models/cosmos3.md) · [论文](https://arxiv.org/abs/2606.02800) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos3/) · [代码](https://github.com/nvidia/cosmos)（另见：世界模型）
 - [x] **GR00T 2**：已完成（模型笔记）：[models/groot2.md](models/groot2.md)
-- [ ] **Kairos**（2026）：[论文](https://arxiv.org/abs/2606.16533v1) · [代码](https://github.com/DAXIAORobotics/kairos)
+- [x] **Kairos**（2026）：已完成（模型笔记）：[models/kairos.md](models/kairos.md) · [论文](https://arxiv.org/abs/2606.16533v1) · [代码](https://github.com/DAXIAORobotics/kairos)
 - [x] **Fast-WAM**（2026）：已完成（模型笔记）：[models/fast-wam.md](models/fast-wam.md) · [论文](https://arxiv.org/abs/2603.16666) · [项目页](https://yuantianyuan01.github.io/FastWAM/) · [代码](https://github.com/yuantianyuan01/FastWAM)
 - [x] **Cosmos Policy**（2026）：已完成（模型笔记）：[models/cosmos-policy.md](models/cosmos-policy.md) · [论文](https://arxiv.org/abs/2601.16163) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/) · [代码](https://github.com/NVlabs/cosmos-policy)
 - [x] **Lingbot-VA**（2026）：已完成（模型笔记）：[models/lingbot-va.md](models/lingbot-va.md) · [论文](https://arxiv.org/abs/2601.21998) · [项目页](https://technology.robbyant.com/lingbot-va) · [代码](https://github.com/robbyant/lingbot-va)
