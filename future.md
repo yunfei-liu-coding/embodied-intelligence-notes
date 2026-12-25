@@ -13,7 +13,7 @@
 | VLA 模型 | 17 | 17 | 0 |
 | 世界动作模型（WAM） | 20 | 20 | 0 |
 | 世界模型（World Models） | 6 | 6 | 0 |
-| 策略（Policies） | 10 | 4 | 6 |
+| 策略（Policies） | 10 | 5 | 5 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **68** | **30** |
+| **合计** | **98** | **69** | **29** |
 
 ## 建议优先（结合现有路线）
 
@@ -107,7 +107,7 @@
 ### 策略（Policies）（10）
 
 - [x] **Diffusion Policy**（2023）：已完成（论文笔记；act-plus-plus 分支见 [code/act.md](code/act.md)）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md) · [论文](https://arxiv.org/abs/2303.04137) · [项目页](https://diffusion-policy.cs.columbia.edu) · [代码](https://github.com/real-stanford/diffusion_policy)
-- [ ] **Data Scaling Laws in Imitation Learning for Robotic Manipulation**（2024）：[论文](https://arxiv.org/abs/2410.18647) · [项目页](https://data-scaling-laws.github.io/) · [代码](https://github.com/Fanqi-Lin/Data-Scaling-Laws)
+- [x] **Data Scaling Laws in Imitation Learning for Robotic Manipulation**（2024）：已完成（论文笔记）：[papers/2024-data-scaling-laws.md](papers/2024-data-scaling-laws.md) · [论文](https://arxiv.org/abs/2410.18647) · [项目页](https://data-scaling-laws.github.io/) · [代码](https://github.com/Fanqi-Lin/Data-Scaling-Laws)
 - [x] **RDT-1B**（2024）：已完成（代码笔记）：[code/rdt.md](code/rdt.md)
 - [ ] **HPT**（2024）：[论文](https://arxiv.org/abs/2409.20537) · [代码](https://github.com/liruiw/hpt)
 - [x] **Octo**（2024）：已完成（代码笔记）：[code/octo.md](code/octo.md)

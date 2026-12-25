@@ -172,3 +172,4 @@
 | 2026-12-25 | 模型：Cosmos | `models/cosmos.md`，未运行 |
 | 2026-12-25 | 模型：Genie | `models/genie.md`，未运行 |
 | 2026-12-25 | 论文：ACVP | `papers/2015-acvp.md`，未运行 |
+| 2026-12-25 | 论文：Data Scaling Laws | `papers/2024-data-scaling-laws.md`，未运行 |
