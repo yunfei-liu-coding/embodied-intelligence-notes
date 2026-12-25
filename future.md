@@ -19,10 +19,10 @@
 | 人类动作预训练（HAP） | 3 | 3 | 0 |
 | 机器人数据集 | 4 | 4 | 0 |
 | 第一人称人类数据 | 4 | 4 | 0 |
-| 评测基准与仿真环境 | 11 | 10 | 1 |
+| 评测基准与仿真环境 | 11 | 11 | 0 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **94** | **4** |
+| **合计** | **98** | **95** | **3** |
 
 ## 建议优先（结合现有路线）
 
@@ -163,7 +163,7 @@
 - [x] **LIBERO**（2023）：已完成（数据集笔记）：[datasets/libero.md](datasets/libero.md)
 - [x] **CALVIN**（2021）：已完成（数据集笔记）：[datasets/calvin.md](datasets/calvin.md) · [论文](https://arxiv.org/abs/2112.03227) · [项目页](http://calvin.cs.uni-freiburg.de) · [代码](https://github.com/mees/calvin)
 - [x] **SAPIEN**（2020）：已完成（数据集笔记）：[datasets/sapien.md](datasets/sapien.md) · [论文](https://arxiv.org/abs/2003.08515) · [项目页](https://sapien.hillbot.ai/) · [代码](https://github.com/haosulab/SAPIEN)
-- [ ] **RLBench**（2019）：[论文](https://arxiv.org/abs/1909.12271) · [项目页](https://sites.google.com/view/rlbench) · [代码](https://github.com/stepjam/RLBench)
+- [x] **RLBench**（2019）：已完成（数据集笔记）：[datasets/rlbench.md](datasets/rlbench.md) · [论文](https://arxiv.org/abs/1909.12271) · [项目页](https://sites.google.com/view/rlbench) · [代码](https://github.com/stepjam/RLBench)
 
 ### 物理引擎（3）
 
