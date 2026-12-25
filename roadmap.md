@@ -84,7 +84,7 @@
 - [x] [Octo](code/octo.md)
 - [x] [robosuite](code/robosuite.md)
 - [x] [ACT / act-plus-plus](code/act.md)
-- [ ] SimplerEnv
+- [x] [SimplerEnv](code/simpler-env.md)
 - [ ] vla-evaluation-harness
 - [ ] RDT-1B
 - [ ] legged_gym / rsl_rl
