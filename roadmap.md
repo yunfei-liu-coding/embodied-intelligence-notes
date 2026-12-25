@@ -88,7 +88,7 @@
 - [x] [vla-evaluation-harness](code/vla-evaluation-harness.md)
 - [x] [RDT-1B](code/rdt.md)
 - [x] [legged_gym](code/legged-gym.md)
-- [ ] rsl_rl
+- [x] [rsl_rl](code/rsl-rl.md)
 - [ ] unitree_rl_gym / unitree_rl_lab
 - [ ] ManiSkill
 - [ ] DreamZero
