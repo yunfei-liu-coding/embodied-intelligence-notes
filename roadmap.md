@@ -130,3 +130,4 @@
 | 2026-12-25 | 模型：Fast-WAM | `models/fast-wam.md`，未运行 |
 | 2026-12-25 | 模型：LingBot-VA | `models/lingbot-va.md`，未运行 |
 | 2026-12-25 | 数据集/基准：RoboTwin 2.0 | `datasets/robotwin-2.md`，未运行 |
+| 2026-12-25 | 基准：LIBERO-Plus | `datasets/libero-plus.md`，未运行 |
