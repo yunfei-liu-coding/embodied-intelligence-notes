@@ -19,10 +19,10 @@
 | 人类动作预训练（HAP） | 3 | 3 | 0 |
 | 机器人数据集 | 4 | 4 | 0 |
 | 第一人称人类数据 | 4 | 4 | 0 |
-| 评测基准与仿真环境 | 11 | 8 | 3 |
+| 评测基准与仿真环境 | 11 | 9 | 2 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **92** | **6** |
+| **合计** | **98** | **93** | **5** |
 
 ## 建议优先（结合现有路线）
 
@@ -161,7 +161,7 @@
 - [x] **RoboCasa**（2024）：已完成（数据集笔记）：[datasets/robocasa.md](datasets/robocasa.md) · [论文](https://arxiv.org/abs/2406.02523) · [项目页](https://robocasa.ai/docs/build/html/v0.2/introduction/overview.html) · [代码](https://github.com/robocasa/robocasa/tree/v0.2)
 - [x] **SimplerEnv**（2024）：已完成（代码笔记）：[code/simpler-env.md](code/simpler-env.md)
 - [x] **LIBERO**（2023）：已完成（数据集笔记）：[datasets/libero.md](datasets/libero.md)
-- [ ] **CALVIN**（2021）：[论文](https://arxiv.org/abs/2112.03227) · [项目页](http://calvin.cs.uni-freiburg.de) · [代码](https://github.com/mees/calvin)
+- [x] **CALVIN**（2021）：已完成（数据集笔记）：[datasets/calvin.md](datasets/calvin.md) · [论文](https://arxiv.org/abs/2112.03227) · [项目页](http://calvin.cs.uni-freiburg.de) · [代码](https://github.com/mees/calvin)
 - [ ] **SAPIEN**（2020）：[论文](https://arxiv.org/abs/2003.08515) · [项目页](https://sapien.hillbot.ai/) · [代码](https://github.com/haosulab/SAPIEN)
 - [ ] **RLBench**（2019）：[论文](https://arxiv.org/abs/1909.12271) · [项目页](https://sites.google.com/view/rlbench) · [代码](https://github.com/stepjam/RLBench)
 
