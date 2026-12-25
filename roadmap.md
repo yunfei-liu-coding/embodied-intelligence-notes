@@ -141,3 +141,4 @@
 | 2026-12-25 | 论文：Inner Monologue | `papers/2022-innermonologue.md` |
 | 2026-12-25 | 论文：ProgPrompt | `papers/2022-progprompt.md` |
 | 2026-12-25 | 论文：VoxPoser | `papers/2023-voxposer.md` |
+| 2026-12-25 | 论文：ReKep | `papers/2024-rekep.md` |

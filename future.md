@@ -9,7 +9,7 @@
 
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
-| 机器人智能体（RUA） | 9 | 5 | 4 |
+| 机器人智能体（RUA） | 9 | 6 | 3 |
 | VLA 模型 | 17 | 11 | 6 |
 | 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **37** | **61** |
+| **合计** | **98** | **38** | **60** |
 
 ## 建议优先（结合现有路线）
 
@@ -45,7 +45,7 @@
 - [x] **Code as Policies**（2022）：已完成（论文笔记）：[papers/2022-code-as-policies.md](papers/2022-code-as-policies.md) · [论文](https://arxiv.org/abs/2209.07753) · [项目页](https://code-as-policies.github.io) · [代码](https://github.com/google-research/google-research/tree/master/code_as_policies)
 - [ ] **X-Harness**（2026）：[论文](https://arxiv.org/abs/2611.34778) · [项目页](https://google-research.github.io/x-as-policies/) · [代码](https://github.com/google-research/x-as-policies)
 - [ ] **PEAR**（2026）：[论文](https://arxiv.org/abs/2611.18562) · [项目页](https://mit-han-lab.github.io/pear-blog/) · [代码](https://github.com/mit-han-lab/pear)
-- [ ] **ReKep**（2024）：[论文](https://arxiv.org/abs/2409.01652) · [项目页](https://rekep-robot.github.io) · [代码](https://github.com/huangwl18/ReKep)
+- [x] **ReKep**（2024）：已完成（论文笔记）：[papers/2024-rekep.md](papers/2024-rekep.md) · [论文](https://arxiv.org/abs/2409.01652) · [项目页](https://rekep-robot.github.io) · [代码](https://github.com/huangwl18/ReKep)
 - [x] **VoxPoser**（2023）：已完成（论文笔记）：[papers/2023-voxposer.md](papers/2023-voxposer.md) · [论文](https://arxiv.org/abs/2307.05973) · [项目页](https://voxposer.github.io) · [代码](https://github.com/huangwl18/VoxPoser)
 - [x] **ProgPrompt**（2022）：已完成（论文笔记）：[papers/2022-progprompt.md](papers/2022-progprompt.md) · [论文](https://arxiv.org/abs/2209.11302) · [项目页](https://progprompt.github.io/) · [代码](https://github.com/NVlabs/progprompt-vh)
 - [x] **Inner Monologue**（2022）：已完成（论文笔记）：[papers/2022-innermonologue.md](papers/2022-innermonologue.md) · [论文](https://arxiv.org/abs/2207.05608) · [项目页](https://innermonologue.github.io/)
