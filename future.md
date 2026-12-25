@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
-| VLA 模型 | 17 | 12 | 5 |
+| VLA 模型 | 17 | 13 | 4 |
 | 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **42** | **56** |
+| **合计** | **98** | **43** | **55** |
 
 ## 建议优先（结合现有路线）
 
@@ -57,7 +57,7 @@
 - [x] **RT-2**（2023）：已完成（论文笔记）：[papers/2023-rt2.md](papers/2023-rt2.md) · [论文](https://arxiv.org/abs/2307.15818) · [项目页](https://robotics-transformer2.github.io)
 - [x] **π1**：已完成（模型笔记）：[models/pi1.md](models/pi1.md)
 - [x] **Xiaomi-Robotics-1**（2026）：已完成（模型笔记）：[models/xiaomi-robotics-1.md](models/xiaomi-robotics-1.md) · [论文](https://arxiv.org/abs/2607.15330) · [项目页](https://robotics.xiaomi.com/xiaomi-robotics-1.html) · [代码](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1)（另见：人类动作预训练）
-- [ ] **MolmoAct2**（2026）：[论文](https://arxiv.org/abs/2605.02881) · [项目页](https://allenai.org/blog/molmoact2) · [代码](https://github.com/allenai/molmoact2)
+- [x] **MolmoAct2**（2026）：已完成（模型笔记）：[models/molmoact2.md](models/molmoact2.md) · [论文](https://arxiv.org/abs/2605.02881) · [项目页](https://allenai.org/blog/molmoact2) · [代码](https://github.com/allenai/molmoact2)
 - [x] **π0.7**（2026）：已完成（模型笔记）：[models/pi07.md](models/pi07.md) · [论文](https://arxiv.org/abs/2604.15483) · [项目页](https://www.pi.website/blog/pi07)
 - [ ] **VLANeXt**（2026）：[论文](https://arxiv.org/abs/2602.18532v2) · [项目页](https://dravenalg.github.io/projects/VLANeXt/#icml-title) · [代码](https://github.com/DravenALG/VLANeXt)
 - [x] **π*0.6**（2025）：已完成（模型笔记）：[models/pistar06.md](models/pistar06.md) · [论文](https://arxiv.org/abs/2511.14759) · [项目页](https://www.pi.website/blog/pistar06)
