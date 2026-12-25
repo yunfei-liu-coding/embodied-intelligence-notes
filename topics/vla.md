@@ -193,7 +193,7 @@ LIBERO、CALVIN 等仿真基准的分数已接近饱和。有证据显示，基�
 
 - [x] [RT-2](../papers/2023-rt2.md)
 - [x] [OpenVLA](../papers/2024-openvla.md)
-- [x] [π0](../models/pi0.md)、[π0.7](../models/pi07.md)；π0.6、π*0.6 待写
+- [x] [π0](../models/pi0.md)、[π0.7](../models/pi07.md)、[π*0.6](../models/pistar06.md)；π0.6 待写
 - [x] [GR00T N1.7](../models/groot-n17.md)
 - [x] [SmolVLA](../models/smolvla.md)
 

@@ -38,7 +38,7 @@
 
 - [x] [SmolVLA](models/smolvla.md)（2025-06，Hugging Face）：0.45B 参数，消费级显卡可微调，建议作为第一次动手的模型；笔记已完成，训练和推理待跑通。
 - [ ] **OpenVLA-OFT**（2025-02，RSS 2025）：连续动作块加并行解码，解决原始 OpenVLA 6 Hz 的硬伤；新项目用 OpenVLA 时应优先看这个。
-- [ ] **π0.6 / π0.7**：强化学习后训练、用结构化条件描述轨迹；闭源，读报告即可。π0.7 笔记见 [models/pi07.md](models/pi07.md)；π*0.6 待写。
+- [x] **π0.6 / π0.7**：强化学习后训练（π*0.6）、用结构化条件描述轨迹（π0.7）；闭源。笔记见 [models/pistar06.md](models/pistar06.md)、[models/pi07.md](models/pi07.md)。
 - [x] **RT-2**（作为 VLA 概念来源，与阶段 1 同一条）：[papers/2023-rt2.md](papers/2023-rt2.md)。
 
 ## 阶段 3：动手跑通
@@ -123,3 +123,4 @@
 | 2026-12-25 | 论文：RT-2 | `papers/2023-rt2.md`，闭源，未运行 |
 | 2026-12-25 | 论文：Diffusion Policy | `papers/2023-diffusion-policy.md`，未运行 |
 | 2026-12-25 | 模型：π0.7 | `models/pi07.md`，闭源，未运行 |
+| 2026-12-25 | 模型：π*0.6（RECAP） | `models/pistar06.md`，闭源，未运行 |
