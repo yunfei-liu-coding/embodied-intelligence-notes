@@ -199,3 +199,4 @@
 | 2026-12-25 | 基准：CALVIN | `datasets/calvin.md`，未运行 |
 | 2026-12-25 | 仿真环境：SAPIEN | `datasets/sapien.md`，未运行 |
 | 2026-12-25 | 基准：RLBench | `datasets/rlbench.md`，未运行 |
+| 2026-12-25 | 物理引擎：NVIDIA PhysX | `code/physx.md`，未运行 |

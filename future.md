@@ -20,9 +20,9 @@
 | 机器人数据集 | 4 | 4 | 0 |
 | 第一人称人类数据 | 4 | 4 | 0 |
 | 评测基准与仿真环境 | 11 | 11 | 0 |
-| 物理引擎 | 3 | 1 | 2 |
+| 物理引擎 | 3 | 2 | 1 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **95** | **3** |
+| **合计** | **98** | **96** | **2** |
 
 ## 建议优先（结合现有路线）
 
@@ -167,7 +167,7 @@
 
 ### 物理引擎（3）
 
-- [ ] **PhysX**：[项目页](https://developer.nvidia.com/physx-sdk) · [代码](https://github.com/NVIDIA-Omniverse/PhysX)
+- [x] **PhysX**：已完成（代码笔记）：[code/physx.md](code/physx.md) · 原链接：[项目页](https://developer.nvidia.com/physx-sdk) · [代码](https://github.com/NVIDIA-Omniverse/PhysX)
 - [x] **MuJoCo**：已完成（代码笔记）：[code/mujoco.md](code/mujoco.md)
 - [ ] **PyBullet**：[项目页](https://pybullet.org/) · [代码](https://github.com/bulletphysics/bullet3)
 
