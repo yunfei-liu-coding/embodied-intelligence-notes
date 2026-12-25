@@ -134,7 +134,7 @@ Orin 上只对动作头用了 TensorRT，因为当时的 TensorRT 10.3 不支持
 
 - 公司：[英伟达](../companies/nvidia.md)
 - 论文：[GR00T N1 白皮书](https://arxiv.org/abs/2503.14734)；EgoScale（arXiv:2602.16710）
-- 代码：`NVIDIA/Isaac-GR00T`（笔记待写）
+- 代码：[Isaac-GR00T](../code/isaac-groot.md)
 - 模型：[GR00T 2](groot2.md)，NVIDIA 的下一代模型，改为世界动作模型；[π0.5](pi05.md)
 - 方向概述：[VLA 概述](../topics/vla.md)
 - 数据集：DROID（笔记待写）

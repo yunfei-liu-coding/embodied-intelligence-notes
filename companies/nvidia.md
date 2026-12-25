@@ -167,7 +167,7 @@ GR00T 系列的视觉语言骨干也来自 Cosmos Reason。
 
 ## 相关笔记
 
-- 代码：Isaac-GR00T、Isaac Lab、Isaac Sim、Newton（笔记待写）；[LeRobot](../code/lerobot.md)
+- 代码：[Isaac-GR00T](../code/isaac-groot.md)、[Isaac Lab](../code/isaac-lab.md)、Isaac Sim、Newton（笔记待写）；[LeRobot](../code/lerobot.md)
 - 模型：GR00T N1、GR00T 1.7、GR00T 2、Cosmos（笔记待写）
 - 同类公司：[宇树科技](unitree.md)（参考整机使用它的 H2 Plus）；[智元机器人](agibot.md)（GR00T N1.6 的训练数据包含其 Genie-1 机器人的数据）
 - 参考资源：[仓库清单](../resources/README.md)
