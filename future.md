@@ -15,14 +15,14 @@
 | 世界模型（World Models） | 6 | 6 | 0 |
 | 策略（Policies） | 10 | 10 | 0 |
 | 运动控制（Locomotion） | 3 | 3 | 0 |
-| 潜在动作模型（LAM） | 5 | 4 | 1 |
+| 潜在动作模型（LAM） | 5 | 5 | 0 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
 | 机器人数据集 | 4 | 3 | 1 |
 | 第一人称人类数据 | 4 | 0 | 4 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **80** | **18** |
+| **合计** | **98** | **81** | **17** |
 
 ## 建议优先（结合现有路线）
 
@@ -127,7 +127,7 @@
 
 - [x] **LAPA**（2024）：已完成（模型笔记）：[models/lapa.md](models/lapa.md) · [论文](https://arxiv.org/abs/2410.11758) · [项目页](https://latentactionpretraining.github.io) · [代码](https://github.com/LatentActionPretraining/LAPA)
 - [x] **LARA**（2026）：已完成（模型笔记）：[models/lara.md](models/lara.md) · [论文](https://arxiv.org/abs/2606.07100) · [项目页](https://lmy1001.github.io/ICML26_LARA/) · [代码](https://github.com/lmy1001/LARA)
-- [ ] **Learning Latent Action World Models In The Wild**（2026）：[论文](https://arxiv.org/abs/2601.05230)
+- [x] **Learning Latent Action World Models In The Wild**（2026）：已完成（模型笔记）：[models/latent-action-worlds.md](models/latent-action-worlds.md) · [论文](https://arxiv.org/abs/2601.05230)
 - [x] **GR00T N1**（2025）：已完成（模型笔记）：[models/gr00t-n1.md](models/gr00t-n1.md) · [Isaac-GR00T 代码笔记](code/isaac-groot.md)（仓库 main 为 N1.7） · [论文](https://arxiv.org/abs/2503.14734) · [项目页](https://research.nvidia.com/labs/lpr/publication/gr00tn1_2025/) · [代码](https://github.com/NVIDIA/Isaac-GR00T/tree/n1-release)
 - [x] **LAPO**（2023）：已完成（模型笔记）：[models/lapo.md](models/lapo.md) · [论文](https://arxiv.org/abs/2312.10812) · [代码](https://github.com/schmidtdominik/LAPO)
 
