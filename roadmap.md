@@ -148,3 +148,4 @@
 | 2026-12-25 | 模型：Xiaomi-Robotics-1 | `models/xiaomi-robotics-1.md`，未运行 |
 | 2026-12-25 | 模型：MolmoAct 2 | `models/molmoact2.md`，未运行 |
 | 2026-12-25 | 模型：VLANeXt | `models/vlanext.md`，未运行 |
+| 2026-12-25 | 论文：Gemini Robotics | `papers/2025-gemini-robotics.md`，未运行 |

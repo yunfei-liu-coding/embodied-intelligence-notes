@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
-| VLA 模型 | 17 | 14 | 3 |
+| VLA 模型 | 17 | 15 | 2 |
 | 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **44** | **54** |
+| **合计** | **98** | **45** | **53** |
 
 ## 建议优先（结合现有路线）
 
@@ -64,7 +64,7 @@
 - [x] **SimpleVLA-RL**（2025）：已完成（论文 + 代码笔记）：[papers/2025-simplevla-rl.md](papers/2025-simplevla-rl.md) · [论文](https://arxiv.org/abs/2509.09674) · [代码](https://github.com/PRIME-RL/SimpleVLA-RL)
 - [x] **SmolVLA**（2025）：已完成（模型笔记）：[models/smolvla.md](models/smolvla.md)
 - [x] **π0.5**（2025）：已完成（模型笔记）：[models/pi05.md](models/pi05.md)
-- [ ] **Gemini Robotics**（2025）：[论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)
+- [x] **Gemini Robotics**（2025）：已完成（论文笔记）：[papers/2025-gemini-robotics.md](papers/2025-gemini-robotics.md) · [论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)
 - [x] **OpenVLA-OFT**（2025）：已完成（代码笔记）：[code/openvla-oft.md](code/openvla-oft.md)
 - [x] **FAST**（2025）：已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md) · [论文](https://arxiv.org/abs/2501.09747) · [项目页](https://www.pi.website/research/fast) · [代码](https://huggingface.co/physical-intelligence/fast/blob/main/processing_action_tokenizer.py)
 - [x] **π0**（2024）：已完成（模型笔记；openpi 实现见 [code/openpi.md](code/openpi.md)）：[models/pi0.md](models/pi0.md) · [论文](https://arxiv.org/abs/2410.24164) · [项目页](https://www.pi.website/blog/pi0) · [代码](https://github.com/Physical-Intelligence/openpi)
