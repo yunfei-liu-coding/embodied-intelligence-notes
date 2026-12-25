@@ -15,14 +15,14 @@
 | 世界模型（World Models） | 6 | 6 | 0 |
 | 策略（Policies） | 10 | 10 | 0 |
 | 运动控制（Locomotion） | 3 | 3 | 0 |
-| 潜在动作模型（LAM） | 5 | 0 | 5 |
+| 潜在动作模型（LAM） | 5 | 1 | 4 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
 | 机器人数据集 | 4 | 3 | 1 |
 | 第一人称人类数据 | 4 | 0 | 4 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **76** | **22** |
+| **合计** | **98** | **77** | **21** |
 
 ## 建议优先（结合现有路线）
 
@@ -125,7 +125,7 @@
 
 ### 潜在动作模型（LAM）（5）
 
-- [ ] **LAPA**（2024）：[论文](https://arxiv.org/abs/2410.11758) · [项目页](https://latentactionpretraining.github.io) · [代码](https://github.com/LatentActionPretraining/LAPA)
+- [x] **LAPA**（2024）：已完成（模型笔记）：[models/lapa.md](models/lapa.md) · [论文](https://arxiv.org/abs/2410.11758) · [项目页](https://latentactionpretraining.github.io) · [代码](https://github.com/LatentActionPretraining/LAPA)
 - [ ] **LARA**（2026）：[论文](https://arxiv.org/abs/2606.07100) · [项目页](https://lmy1001.github.io/ICML26_LARA/) · [代码](https://github.com/lmy1001/LARA)
 - [ ] **Learning Latent Action World Models In The Wild**（2026）：[论文](https://arxiv.org/abs/2601.05230)
 - [ ] **GR00T N1**（2025）：见 [Isaac-GR00T 代码笔记](code/isaac-groot.md)（仓库 main 为 N1.7），N1 单独笔记待写 · [论文](https://arxiv.org/abs/2503.14734) · [项目页](https://research.nvidia.com/labs/lpr/publication/gr00tn1_2025/) · [代码](https://github.com/NVIDIA/Isaac-GR00T/tree/n1-release)
