@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 0 | 9 |
 | VLA 模型 | 17 | 11 | 6 |
-| 世界动作模型（WAM） | 20 | 4 | 16 |
+| 世界动作模型（WAM） | 20 | 5 | 15 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 0 | 3 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **24** | **74** |
+| **合计** | **98** | **25** | **73** |
 
 ## 建议优先（结合现有路线）
 
@@ -32,7 +32,7 @@
 - [x] **π*0.6 / π0.7**：阶段 2 闭源主线后续，已完成：[models/pistar06.md](models/pistar06.md)、[models/pi07.md](models/pi07.md)。
 - [x] **FAST**（2025）：π0 系列动作 tokenizer，已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md)。
 - [x] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现，已完成（论文 + 代码笔记）：[papers/2025-simplevla-rl.md](papers/2025-simplevla-rl.md)。
-- [ ] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，和 [WAM 概述](topics/wam.md) 对照。已完成 Cosmos Policy：[models/cosmos-policy.md](models/cosmos-policy.md)、Fast-WAM：[models/fast-wam.md](models/fast-wam.md)；Lingbot-VA 待写。
+- [x] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，均已完成：[models/cosmos-policy.md](models/cosmos-policy.md)、[models/fast-wam.md](models/fast-wam.md)、[models/lingbot-va.md](models/lingbot-va.md)。
 - [ ] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，服务阶段 3/4。
 - [ ] **DROID / AgiBot World**：数据集专题缺的两块。
 - [ ] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。
@@ -80,7 +80,7 @@
 - [ ] **Kairos**（2026）：[论文](https://arxiv.org/abs/2606.16533v1) · [代码](https://github.com/DAXIAORobotics/kairos)
 - [x] **Fast-WAM**（2026）：已完成（模型笔记）：[models/fast-wam.md](models/fast-wam.md) · [论文](https://arxiv.org/abs/2603.16666) · [项目页](https://yuantianyuan01.github.io/FastWAM/) · [代码](https://github.com/yuantianyuan01/FastWAM)
 - [x] **Cosmos Policy**（2026）：已完成（模型笔记）：[models/cosmos-policy.md](models/cosmos-policy.md) · [论文](https://arxiv.org/abs/2601.16163) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/) · [代码](https://github.com/NVlabs/cosmos-policy)
-- [ ] **Lingbot-VA**（2026）：[论文](https://arxiv.org/abs/2601.21998) · [项目页](https://technology.robbyant.com/lingbot-va) · [代码](https://github.com/robbyant/lingbot-va)
+- [x] **Lingbot-VA**（2026）：已完成（模型笔记）：[models/lingbot-va.md](models/lingbot-va.md) · [论文](https://arxiv.org/abs/2601.21998) · [项目页](https://technology.robbyant.com/lingbot-va) · [代码](https://github.com/robbyant/lingbot-va)
 - [ ] **UWM**（2025）：[论文](https://arxiv.org/abs/2504.02792) · [项目页](https://weirdlabuw.github.io/uwm/) · [代码](https://github.com/WEIRDLabUW/unified-world-model)
 - [ ] **UVAM**（2025）：[论文](https://arxiv.org/abs/2503.00200) · [项目页](https://unified-video-action-model.github.io) · [代码](https://github.com/ShuangLI59/unified_video_action)
 - [ ] **GR-1**（2023）：[论文](https://arxiv.org/abs/2312.13139) · [项目页](https://gr1-manipulation.github.io) · [代码](https://github.com/bytedance/GR-1)
