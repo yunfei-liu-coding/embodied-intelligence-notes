@@ -192,3 +192,4 @@
 | 2026-12-25 | 数据集：Open-AoE | `datasets/open-aoe.md`，未运行 |
 | 2026-12-25 | 数据集：EgoDex | `datasets/egodex.md`，未运行 |
 | 2026-12-25 | 数据集：Ego4D | `datasets/ego4d.md`，未运行 |
+| 2026-12-25 | 数据集：Something-Something v2 | `datasets/something-something-v2.md`，未运行 |
