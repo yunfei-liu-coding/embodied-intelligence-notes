@@ -100,3 +100,4 @@
 | 2026-12-25 | SmolVLA 200 步冒烟微调 + 离线推理（M4 Pro / MPS） | 记录见 `models/smolvla.md`；未接实机 |
 | 2026-12-25 | 专题：VLA 的动作输出方式 | `topics/action-output.md` |
 | 2026-12-25 | 数据集：LIBERO | `datasets/libero.md` |
+| 2026-12-25 | 数据集：Open X-Embodiment | `datasets/open-x-embodiment.md` |

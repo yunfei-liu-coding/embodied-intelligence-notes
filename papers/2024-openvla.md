@@ -84,7 +84,7 @@ OpenVLA 是在 Prismatic-7B 视觉语言模型上微调出来的。结构就是�
 
 ## 训练数据
 
-- 来源：Open X-Embodiment。
+- 来源：[Open X-Embodiment](../datasets/open-x-embodiment.md)。
 - 筛选条件：只保留操作任务、至少有一路第三人称相机、单臂末端执行器控制的数据，这样才能统一成“单张图 + 7 维动作”的格式。
 - 规模：约 97 万条轨迹，论文附录表 3 列出 27 个数据集及其混合权重。
 - 混合权重主要沿用 Octo 的规则：任务和场景更多样的数据集加权，重复度高的降权。与 Octo 相比新增了 DROID 等数据集，DROID 权重为 10%。
@@ -292,7 +292,7 @@ torchrun --standalone --nnodes 1 --nproc-per-node 1 vla-scripts/finetune.py \
 - 模型：[π0.5](../models/pi05.md)（另一种动作输出路线：流匹配动作专家加动作块）
 - 论文：RT-2、Octo（笔记待写）；OpenVLA-OFT（后续工作，[GitHub](https://github.com/moojink/openvla-oft)）
 - 代码：[openvla/openvla](https://github.com/openvla/openvla)（commit `c8f03f48`）；[LeRobot](../code/lerobot.md)
-- 数据集：[LIBERO](../datasets/libero.md)、Open X-Embodiment、BridgeData V2、DROID（笔记待写）
+- 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、BridgeData V2、DROID（笔记待写）
 
 ## 来源
 

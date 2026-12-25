@@ -145,7 +145,7 @@ env.close()
 - 论文：[OpenVLA](../papers/2024-openvla.md)（附录 E 记录了 LIBERO 实验设置和失败示范过滤）
 - 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
 - 代码：[openpi](../code/openpi.md)、[LeRobot](../code/lerobot.md)
-- 数据：Open X-Embodiment（笔记待写）
+- 数据：[Open X-Embodiment](open-x-embodiment.md)
 
 ## 来源
 
