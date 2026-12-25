@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 7 | 13 |
+| 世界动作模型（WAM） | 20 | 8 | 12 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **49** | **49** |
+| **合计** | **98** | **50** | **48** |
 
 ## 建议优先（结合现有路线）
 
@@ -81,7 +81,7 @@
 - [x] **Fast-WAM**（2026）：已完成（模型笔记）：[models/fast-wam.md](models/fast-wam.md) · [论文](https://arxiv.org/abs/2603.16666) · [项目页](https://yuantianyuan01.github.io/FastWAM/) · [代码](https://github.com/yuantianyuan01/FastWAM)
 - [x] **Cosmos Policy**（2026）：已完成（模型笔记）：[models/cosmos-policy.md](models/cosmos-policy.md) · [论文](https://arxiv.org/abs/2601.16163) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/) · [代码](https://github.com/NVlabs/cosmos-policy)
 - [x] **Lingbot-VA**（2026）：已完成（模型笔记）：[models/lingbot-va.md](models/lingbot-va.md) · [论文](https://arxiv.org/abs/2601.21998) · [项目页](https://technology.robbyant.com/lingbot-va) · [代码](https://github.com/robbyant/lingbot-va)
-- [ ] **UWM**（2025）：[论文](https://arxiv.org/abs/2504.02792) · [项目页](https://weirdlabuw.github.io/uwm/) · [代码](https://github.com/WEIRDLabUW/unified-world-model)
+- [x] **UWM**（2025）：已完成（模型笔记）：[models/uwm.md](models/uwm.md) · [论文](https://arxiv.org/abs/2504.02792) · [项目页](https://weirdlabuw.github.io/uwm/) · [代码](https://github.com/WEIRDLabUW/unified-world-model)
 - [ ] **UVAM**（2025）：[论文](https://arxiv.org/abs/2503.00200) · [项目页](https://unified-video-action-model.github.io) · [代码](https://github.com/ShuangLI59/unified_video_action)
 - [ ] **GR-1**（2023）：[论文](https://arxiv.org/abs/2312.13139) · [项目页](https://gr1-manipulation.github.io) · [代码](https://github.com/bytedance/GR-1)
 - [ ] **UniPi**（2023）：[论文](https://arxiv.org/abs/2302.00111) · [项目页](https://universal-policy.github.io/unipi/)
