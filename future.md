@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 10 | 10 |
+| 世界动作模型（WAM） | 20 | 11 | 9 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **52** | **46** |
+| **合计** | **98** | **53** | **45** |
 
 ## 建议优先（结合现有路线）
 
@@ -84,7 +84,7 @@
 - [x] **UWM**（2025）：已完成（模型笔记）：[models/uwm.md](models/uwm.md) · [论文](https://arxiv.org/abs/2504.02792) · [项目页](https://weirdlabuw.github.io/uwm/) · [代码](https://github.com/WEIRDLabUW/unified-world-model)
 - [x] **UVAM**（2025）：已完成（模型笔记，论文题名 Unified Video Action Model）：[models/uvam.md](models/uvam.md) · [论文](https://arxiv.org/abs/2503.00200) · [项目页](https://unified-video-action-model.github.io) · [代码](https://github.com/ShuangLI59/unified_video_action)
 - [x] **GR-1**（2023）：已完成（模型笔记）：[models/gr1.md](models/gr1.md) · [论文](https://arxiv.org/abs/2312.13139) · [项目页](https://gr1-manipulation.github.io) · [代码](https://github.com/bytedance/GR-1)
-- [ ] **UniPi**（2023）：[论文](https://arxiv.org/abs/2302.00111) · [项目页](https://universal-policy.github.io/unipi/)
+- [x] **UniPi**（2023）：已完成（模型笔记）：[models/unipi.md](models/unipi.md) · [论文](https://arxiv.org/abs/2302.00111) · [项目页](https://universal-policy.github.io/unipi/)
 - [ ] **DreamerV3**（2023）：[论文](https://arxiv.org/abs/2301.04104) · [项目页](https://danijar.com/project/dreamerv3/) · [代码](https://github.com/danijar/dreamerv3)
 - [ ] **DayDreamer**（2022）：[论文](https://arxiv.org/abs/2206.14176) · [项目页](https://danijar.com/project/daydreamer/) · [代码](https://github.com/danijar/daydreamer)
 - [ ] **Diffusers**（2022）：[论文](https://arxiv.org/abs/2205.09991) · [项目页](https://diffusion-planning.github.io) · [代码](https://github.com/jannerm/diffuser)
