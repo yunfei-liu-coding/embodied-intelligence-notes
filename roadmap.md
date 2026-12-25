@@ -1,45 +1,99 @@
 # 学习路线
 
-面向工程师的路线：每个阶段都以跑通一次为终点，而不只是读完。
+面向工程师的路线：目标不是读完论文，而是能选型、能复现、能接进自己的机器人。
 
-## 阶段 1：打基础
+这个领域几个月就有新模型。路线分两层：**基础部分只读关键节点，主线跟着 2025–2026 年的模型走**。原来的路线把 ACT、Diffusion Policy、RT-1、RT-2 当主线，它们主要是 2022–2023 年的工作；这些方法现在仍有价值，但只作为理解概念的来源，不再作为学习主战场。
 
-- [ ] 用 LeRobot 在一个公开数据集上跑通训练和推理，写一篇 [code/lerobot.md](code/lerobot.md)
-- [ ] ACT
-- [ ] Diffusion Policy
-- [ ] RT-1
-- [ ] RT-2
-- [ ] OpenVLA（笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，待跑通）
-- [ ] π0
+标记说明：`[x]` 表示已有笔记或已完成；复现情况在条目里单独注明。
 
-## 阶段 2：按专题深入
+## 阶段 1：基础节点
+
+目标：知道每一代方法解决了什么问题，不逐篇复现。
+
+- [ ] **RT-2**（2023）：VLA 的起点，动作离散成语言 token。看它怎么把机器人数据混进 VLM 微调即可。
+- [ ] **Diffusion Policy**（2023）：扩散模型做动作头，理解连续动作生成。
+- [ ] **ACT**（2023）：动作块（action chunking）和模仿学习基础，后面 VLA 的动作块思路都来自这里。
+- [x] **OpenVLA**（2024）：开源 VLA 基线，离散 token 路线。笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，推理和微调尚未跑通。
+- [ ] **π0**（2024）：动作专家加流匹配，后面 π0.5、π1 和多数开源模型的结构起点，优先级高于 RT-1 和 Octo。
+
+## 阶段 2：当前主线（2025–2026）
+
+按三条路线选型，每条至少读懂一篇，最好跑通一个：
+
+| 路线 | 代表模型 | 工程看点 |
+|---|---|---|
+| 开源 VLA 微调 | OpenVLA / OpenVLA-OFT、SmolVLA、π0.5 | 当前最成熟的工程路线，关注显存、LoRA、推理速度、许可证 |
+| 闭源或大厂方案 | π0.6、π0.7、π1、GR00T N1.7、GR00T 2 | 看数据配方、训练方法和评测口径，判断方向 |
+| 世界动作模型（WAM） | DreamZero、GR00T 2 | 同时预测未来视频和动作，2026 年的新分支 |
+
+已有笔记：
+
+- [x] [π0.5](models/pi05.md)（2025-04，Physical Intelligence）：多源数据混合训练，openpi 开源。
+- [x] [π1](models/pi1.md)（2026-12，Physical Intelligence）：动作原生预训练，闭源。
+- [x] [GR00T N1.7](models/groot-n17.md)（2026）：NVIDIA 开源权重，支持商用。
+- [x] [GR00T 2](models/groot2.md)（2026-11）：改为世界动作模型结构。
+- [x] [DreamZero](models/dreamzero.md)（2026-02，NVIDIA）：WAM 代表工作。
+
+待补笔记，按优先级：
+
+- [ ] **SmolVLA**（2025-06，Hugging Face）：0.45B 参数，消费级显卡可微调，建议作为第一次动手的模型。
+- [ ] **OpenVLA-OFT**（2025-02，RSS 2025）：连续动作块加并行解码，解决原始 OpenVLA 6 Hz 的硬伤；新项目用 OpenVLA 时应优先看这个。
+- [ ] **π0.6 / π0.7**：强化学习后训练、用结构化条件描述轨迹；闭源，读报告即可。
+- [ ] **RT-2**（作为 VLA 概念来源，与阶段 1 同一条）。
+
+## 阶段 3：动手跑通
+
+目标：至少跑通一条端到端链路，能说清显存、延迟和成功率。
+
+- [ ] **用 LeRobot 跑通一个小任务**：在公开数据集上训练并推理 ACT 或 SmolVLA。笔记见 [code/lerobot.md](code/lerobot.md)，目前只读了源码，没有实际运行。
+- [ ] **复现一个开源 VLA 微调**：二选一——π0.5 的 LoRA（openpi，22.5 GB 显存起）或 OpenVLA 的 LoRA（单卡约 27 GB 起），在 LIBERO 或自己的小数据集上。
+- [ ] **在 LIBERO 或 SimplerEnv 上复现一组公开分数**，记录环境、依赖版本和随机种子。
+- [ ] **测一次推理延迟和显存**：对比 bf16 / int4，记录 GPU 型号和 Hz（OpenVLA 论文给的基线是 RTX 4090 上约 6 Hz）。
+- [ ] 把跑通的结果回填到对应笔记的“复现情况”，并更新本页进度记录。
+
+## 阶段 4：专题深入
 
 每个专题在 `topics/` 下写一篇对比或综述。
 
-- [ ] 数据采集：遥操作方案与成本
-- [ ] 数据规模与跨本体泛化
-- [ ] VLA 的动作输出方式：离散 token、diffusion、flow matching
-- [ ] 仿真到现实
-- [ ] 灵巧操作
-- [ ] 人形机器人
-- [ ] 世界模型
+已有：
 
-## 阶段 3：读源码
+- [x] [VLA 概述](topics/vla.md)
+- [x] [WAM 概述](topics/wam.md)
+- [x] [RUA 概述](topics/rua.md)
+- [x] [JEPA 概述](topics/jepa.md)
+
+待写，按价值排序：
+
+- [ ] **VLA 的动作输出方式**：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5。
+- [ ] **数据**：采集成本、遥操作方案、清洗与混合配比、跨本体泛化（Open X-Embodiment、DROID）。
+- [ ] **评测**：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
+- [ ] **仿真到现实**。
+- [ ] **灵巧操作与双臂**。
+- [ ] **人形机器人**。
+- [ ] **世界模型和 WAM 的关系**：在 [WAM 概述](topics/wam.md) 基础上细化。
+
+## 阶段 5：读源码
 
 每个仓库写一篇 `code/` 笔记，说明目录结构、数据流和自己借鉴到的实现。
 
-- [ ] openpi
+- [x] [LeRobot](code/lerobot.md)
+- [x] [openpi](code/openpi.md)
+- [ ] OpenVLA / OpenVLA-OFT
 - [ ] Isaac-GR00T
-- [ ] LeRobot 的深度阅读
+- [ ] DreamZero
+- [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
 
-## 阶段 4：输出
+## 阶段 6：输出
 
-- [ ] 选一个小数据集微调一个开源 VLA，记录过程和踩坑
-- [ ] 写一篇开源 VLA 模型对比
-- [ ] 写一篇公司技术路线对比
+- [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
+- [ ] 写一篇开源 VLA 选型对比：显存、延迟、微调成本、许可证。
+- [ ] 写一篇公司技术路线对比，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。
 
 ## 进度记录
 
 | 日期 | 完成内容 | 备注 |
 |---|---|---|
-| | | |
+| 2026-12-25 | VLA、WAM、RUA、JEPA 四篇方向概述 | `topics/` |
+| 2026-12-25 | LeRobot、openpi 两篇代码笔记 | `code/`，只读了源码 |
+| 2026-12-25 | π0.5、π1、GR00T N1.7、GR00T 2、DreamZero 模型笔记 | `models/` |
+| 2026-12-25 | OpenVLA 论文笔记 | `papers/2024-openvla.md`，尚未跑通 |
