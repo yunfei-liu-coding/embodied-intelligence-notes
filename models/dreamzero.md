@@ -237,7 +237,7 @@ NVIDIA 技术博客称，DreamZero 在 2026 年 4 月的 RoboArena 排行榜上�
 - 代码：[dreamzero0/dreamzero](https://github.com/dreamzero0/dreamzero)
 - 数据集：DROID（笔记待写）；自采的智元 G1 数据（论文称将开源）
 - 方向概述：[WAM 概述](../topics/wam.md)
-- 模型：GR00T 2（笔记待写），基于同一研究路线；[π0.5](pi05.md)，论文中的对比基线
+- 模型：[GR00T 2](groot2.md)，基于同一研究路线；[π0.5](pi05.md)，论文中的对比基线
 
 ## 来源
 
