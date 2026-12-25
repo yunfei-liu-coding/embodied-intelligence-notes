@@ -12,7 +12,7 @@
 
 - [x] **RT-2**（2023）：VLA 的起点，动作离散成语言 token。看它怎么把机器人数据混进 VLM 微调即可。笔记见 [papers/2023-rt2.md](papers/2023-rt2.md)。
 - [x] **Diffusion Policy**（2023）：扩散模型做动作头，理解连续动作生成。笔记见 [papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md)。
-- [ ] **ACT**（2023）：动作块（action chunking）和模仿学习基础，后面 VLA 的动作块思路都来自这里。
+- [x] **ACT**（2023）：动作块（action chunking）和模仿学习基础，后面 VLA 的动作块思路都来自这里。笔记见 [code/act.md](code/act.md)。
 - [x] **OpenVLA**（2024）：开源 VLA 基线，离散 token 路线。笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，推理和微调尚未跑通。
 - [x] **π0**（2024）：动作专家加流匹配，后面 π0.5、π1 和多数开源模型的结构起点，优先级高于 RT-1 和 Octo。笔记见 [models/pi0.md](models/pi0.md)。
 
@@ -37,7 +37,7 @@
 待补笔记，按优先级：
 
 - [x] [SmolVLA](models/smolvla.md)（2025-06，Hugging Face）：0.45B 参数，消费级显卡可微调，建议作为第一次动手的模型；笔记已完成，训练和推理待跑通。
-- [ ] **OpenVLA-OFT**（2025-02，RSS 2025）：连续动作块加并行解码，解决原始 OpenVLA 6 Hz 的硬伤；新项目用 OpenVLA 时应优先看这个。
+- [x] **OpenVLA-OFT**（2025-02，RSS 2025）：连续动作块加并行解码，解决原始 OpenVLA 6 Hz 的硬伤；新项目用 OpenVLA 时应优先看这个。笔记见 [code/openvla-oft.md](code/openvla-oft.md)。
 - [x] **π0.6 / π0.7**：强化学习后训练（π*0.6）、用结构化条件描述轨迹（π0.7）；闭源。笔记见 [models/pistar06.md](models/pistar06.md)、[models/pi07.md](models/pi07.md)。
 - [x] **RT-2**（作为 VLA 概念来源，与阶段 1 同一条）：[papers/2023-rt2.md](papers/2023-rt2.md)。
 
@@ -103,7 +103,7 @@
 
 ## 未来计划
 
-- [future.md](future.md)：来自 [awesome-rua-vla-wam](https://github.com/DravenALG/awesome-rua-vla-wam) 全部星标条目的待读/待写清单（98 项，按 RUA / VLA / WAM / 世界模型 / 策略 / 运动控制 / LAM / HAP / 数据集 / 基准 / 引擎分类）。
+- [future.md](future.md)：来自 [awesome-rua-vla-wam](https://github.com/DravenALG/awesome-rua-vla-wam) 全部星标条目的待读/待写清单（98 项，按 RUA / VLA / WAM / 世界模型 / 策略 / 运动控制 / LAM / HAP / 数据集 / 第一人称人类数据 / 评测基准 / 物理引擎 / 软件分类）。2026-12-25 已全部完成（98/98），每篇均有对应笔记。
 
 ## 进度记录
 
@@ -118,6 +118,8 @@
 | 2026-12-25 | 数据集：LIBERO | `datasets/libero.md` |
 | 2026-12-25 | 数据集：Open X-Embodiment | `datasets/open-x-embodiment.md` |
 | 2026-12-25 | 代码：Isaac Lab、MuJoCo | `code/isaac-lab.md`、`code/mujoco.md` |
+| 2026-12-25 | future.md 清单 98 条全部写完（RUA 9、VLA 17、WAM 20、世界模型 6、策略 10、运动控制 3、LAM 5、HAP 3、机器人数据集 4、第一人称人类数据 4、评测基准 11、物理引擎 3、软件与硬件 3） | 逐篇提交并推送 |
+| 2026-12-25 | roadmap 回填 ACT、OpenVLA-OFT 已有笔记 | `code/act.md`、`code/openvla-oft.md` |
 | 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
 | 2026-12-25 | 模型：π0 | `models/pi0.md`，基于论文 v4 和 openpi 源码，未运行 |
 | 2026-12-25 | 论文：RT-2 | `papers/2023-rt2.md`，闭源，未运行 |
