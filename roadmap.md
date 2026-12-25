@@ -79,7 +79,7 @@
 - [x] [LeRobot](code/lerobot.md)
 - [x] [openpi](code/openpi.md)
 - [x] [OpenVLA](code/openvla.md)
-- [ ] OpenVLA-OFT
+- [x] [OpenVLA-OFT](code/openvla-oft.md)
 - [ ] Isaac-GR00T
 - [ ] DreamZero
 - [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
