@@ -87,7 +87,8 @@
 - [x] [SimplerEnv](code/simpler-env.md)
 - [x] [vla-evaluation-harness](code/vla-evaluation-harness.md)
 - [x] [RDT-1B](code/rdt.md)
-- [ ] legged_gym / rsl_rl
+- [x] [legged_gym](code/legged-gym.md)
+- [ ] rsl_rl
 - [ ] unitree_rl_gym / unitree_rl_lab
 - [ ] ManiSkill
 - [ ] DreamZero
