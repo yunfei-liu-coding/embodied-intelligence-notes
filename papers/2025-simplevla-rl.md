@@ -198,7 +198,7 @@ bash examples/run_openvla_oft_rl_twin2.sh
 ## 我的分析
 
 - **VLA 的 RL 和 LLM 的 RL 核心差别在 rollout**。算法本身几乎是现成的 GRPO，真正的工程量在环境并行、动作块和轨迹奖励对齐。想自己做 VLA RL，先读 `rob_rollout.py` 比读 GRPO 公式更有用。
-- **"一条示范 + RL"比"堆示范"划算**，但前提是预训练模型已经会一点。这和 [π*0.6](pistar06.md) 的结论一致：RL 能把已有能力磨快磨稳，不能凭空教会新技能。
+- **"一条示范 + RL"比"堆示范"划算**，但前提是预训练模型已经会一点。这和 [π*0.6](../models/pistar06.md) 的结论一致：RL 能把已有能力磨快磨稳，不能凭空教会新技能。
 - **结果奖励是双刃剑**。它让 pushcut 这种捷径被发现，训练也更简单；但在需要遵守操作规范或安全约束的任务里，纯 0/1 奖励可能学出人不想要的解法。
 - **泛化实验值得单独看**。SFT 在训练任务上升的同时未见任务掉到 0，说明只报训练分布分数会高估 SFT；RL 在提升训练任务时没丢掉未见任务，是它相对 SFT 最有说服力的优势。
 - **可复现性评分**：代码开源、SFT 权重公开、超参写在脚本里，工程可复现性在 VLA RL 工作里算高；门槛是 8 卡 A800 和仿真环境配置。
@@ -206,7 +206,7 @@ bash examples/run_openvla_oft_rl_twin2.sh
 ## 相关笔记
 
 - 代码：[OpenVLA-OFT](../code/openvla-oft.md)（被 RL 的模型）、[OpenVLA](../code/openvla.md)、[LIBERO](../datasets/libero.md)
-- 模型：[π0](pi0.md)、[π*0.6](pistar06.md)（另一种 RL 后训练路线，优势条件 + 真机数据）
+- 模型：[π0](../models/pi0.md)、[π*0.6](../models/pistar06.md)（另一种 RL 后训练路线，优势条件 + 真机数据）
 - 论文：[FAST](2025-fast.md)、[RT-2](2023-rt2.md)、[Diffusion Policy](2023-diffusion-policy.md)
 - 专题：[VLA 概述](../topics/vla.md)
 
