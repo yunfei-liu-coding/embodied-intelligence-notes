@@ -233,7 +233,7 @@ WAM 需要同时学习状态变化、动作的作用和直观物理。综述总�
 
 ## 待写的单篇笔记
 
-- [ ] DreamZero
+- [x] [DreamZero](../models/dreamzero.md)
 - [ ] OpenWAM
 - [ ] GR00T 2
 - [ ] DreamFree
