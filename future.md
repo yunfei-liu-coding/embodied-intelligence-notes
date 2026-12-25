@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 16 | 4 |
+| 世界动作模型（WAM） | 20 | 17 | 3 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **58** | **40** |
+| **合计** | **98** | **59** | **39** |
 
 ## 建议优先（结合现有路线）
 
@@ -90,7 +90,7 @@
 - [x] **Diffusers**（2022）：已完成（论文笔记，Diffuser/Planning with Diffusion）：[papers/2022-diffuser.md](papers/2022-diffuser.md) · [论文](https://arxiv.org/abs/2205.09991) · [项目页](https://diffusion-planning.github.io) · [代码](https://github.com/jannerm/diffuser)
 - [x] **DreamerV2**（2020）：已完成（论文笔记）：[papers/2021-dreamerv2.md](papers/2021-dreamerv2.md) · [论文](https://arxiv.org/abs/2010.02193) · [项目页](https://danijar.com/project/dreamerv2/) · [代码](https://github.com/danijar/dreamerv2)
 - [x] **SimPLe**（2019）：已完成（论文笔记）：[papers/2019-simple.md](papers/2019-simple.md) · [论文](https://arxiv.org/abs/1903.00374) · [项目页](https://sites.google.com/view/modelbasedrlatari/home) · [代码](https://github.com/tensorflow/tensor2tensor/tree/master/tensor2tensor/rl)
-- [ ] **Dreamer**（2019）：[论文](https://arxiv.org/abs/1912.01603) · [项目页](https://danijar.com/project/dreamer/) · [代码](https://github.com/google-research/dreamer)
+- [x] **Dreamer**（2019）：已完成（论文笔记）：[papers/2020-dreamer.md](papers/2020-dreamer.md) · [论文](https://arxiv.org/abs/1912.01603) · [项目页](https://danijar.com/project/dreamer/) · [代码](https://github.com/google-research/dreamer)
 - [ ] **PlaNet**（2018）：[论文](https://arxiv.org/abs/1811.04551) · [项目页](https://danijar.com/project/planet/) · [代码](https://github.com/google-research/planet)
 - [ ] **World Models**（2018）：[论文](https://arxiv.org/abs/1803.10122) · [项目页](https://worldmodels.github.io) · [代码](https://github.com/hardmaru/WorldModelsExperiments)
 - [ ] **Dyna**
