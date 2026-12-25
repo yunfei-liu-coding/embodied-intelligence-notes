@@ -42,7 +42,7 @@ p(a | o, l)
 - **π0.5**（2025-04）：多来源数据混合训练，演示了在未见过的家庭中完成长时任务。详见 [π0.5](../models/pi05.md)。
 - **GR00T N1**（2025-03，NVIDIA）和 **Gemini Robotics**（2025-03，Google DeepMind）：基于自有 VLM 的开放或半开放模型。
 - **Helix**（2025，Figure AI）：慢速视觉语言模型加快速动作模块的双系统结构。
-- **SmolVLA**（2025，Hugging Face）：0.45B 参数，可以在消费级显卡上微调。
+- **SmolVLA**（2025，Hugging Face）：0.45B 参数，可以在消费级显卡上微调。详见 [SmolVLA](../models/smolvla.md)。
 - **π0.6**（2025-11，Physical Intelligence）：引入真实世界的强化学习后训练，用优势标签告诉模型动作的好坏。
 
 ### 分化：训练路线出现分支（2026）
@@ -195,7 +195,7 @@ LIBERO、CALVIN 等仿真基准的分数已接近饱和。有证据显示，基�
 - [x] [OpenVLA](../papers/2024-openvla.md)
 - [ ] π0、π0.6、π0.7
 - [x] [GR00T N1.7](../models/groot-n17.md)
-- [ ] SmolVLA
+- [x] [SmolVLA](../models/smolvla.md)
 
 ## 来源
 
