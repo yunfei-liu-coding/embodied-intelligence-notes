@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 0 | 9 |
-| VLA 模型 | 17 | 9 | 8 |
+| VLA 模型 | 17 | 10 | 7 |
 | 世界动作模型（WAM） | 20 | 2 | 18 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **20** | **78** |
+| **合计** | **98** | **21** | **77** |
 
 ## 建议优先（结合现有路线）
 
@@ -30,7 +30,7 @@
 - [x] **RT-2**（2023）：阶段 1 基础节点，VLA 概念来源。已完成（论文笔记）：[papers/2023-rt2.md](papers/2023-rt2.md)。
 - [x] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。已完成（论文笔记）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md)。
 - [x] **π*0.6 / π0.7**：阶段 2 闭源主线后续，已完成：[models/pistar06.md](models/pistar06.md)、[models/pi07.md](models/pi07.md)。
-- [ ] **FAST**（2025）：π0 系列动作 tokenizer，和 [动作输出方式](topics/action-output.md) 对照。
+- [x] **FAST**（2025）：π0 系列动作 tokenizer，已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md)。
 - [ ] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现。
 - [ ] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，和 [WAM 概述](topics/wam.md) 对照。
 - [ ] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，服务阶段 3/4。
@@ -66,7 +66,7 @@
 - [x] **π0.5**（2025）：已完成（模型笔记）：[models/pi05.md](models/pi05.md)
 - [ ] **Gemini Robotics**（2025）：[论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)
 - [x] **OpenVLA-OFT**（2025）：已完成（代码笔记）：[code/openvla-oft.md](code/openvla-oft.md)
-- [ ] **FAST**（2025）：[论文](https://arxiv.org/abs/2501.09747) · [项目页](https://www.pi.website/research/fast) · [代码](https://huggingface.co/physical-intelligence/fast/blob/main/processing_action_tokenizer.py)
+- [x] **FAST**（2025）：已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md) · [论文](https://arxiv.org/abs/2501.09747) · [项目页](https://www.pi.website/research/fast) · [代码](https://huggingface.co/physical-intelligence/fast/blob/main/processing_action_tokenizer.py)
 - [x] **π0**（2024）：已完成（模型笔记；openpi 实现见 [code/openpi.md](code/openpi.md)）：[models/pi0.md](models/pi0.md) · [论文](https://arxiv.org/abs/2410.24164) · [项目页](https://www.pi.website/blog/pi0) · [代码](https://github.com/Physical-Intelligence/openpi)
 - [ ] **TinyVLA**（2024）：[论文](https://arxiv.org/abs/2409.12514) · [项目页](https://tiny-vla.github.io) · [代码](https://github.com/liyaxuanliyaxuan/TinyVLA)
 - [x] **OpenVLA**（2024）：已完成（代码笔记；论文见 [papers/2024-openvla.md](papers/2024-openvla.md)）：[code/openvla.md](code/openvla.md)

@@ -59,7 +59,7 @@ OpenVLA 沿用 RT-2 的思路，在 Llama 2 7B 上微调，细节见 [OpenVLA �
 
 ### π0-FAST（2025）：压缩 token 数量
 
-FAST 动作分词器用频域变换把一段动作序列压缩成更少的 token，再让 VLM 自回归生成整段动作。OpenVLA 的 README 提到，使用离散动作时 FAST 相对逐维 256 格方案推理最高快 15 倍。这条路仍然属于自回归，只是把“每步 7 个 token”变成“整块动作更少的 token”。
+FAST 动作分词器用频域变换把一段动作序列压缩成更少的 token，再让 VLM 自回归生成整段动作，细节见 [FAST 论文笔记](../papers/2025-fast.md)。OpenVLA 的 README 提到，使用离散动作时 FAST 相对逐维 256 格方案推理最高快 15 倍。这条路仍然属于自回归，只是把“每步 7 个 token”变成“整块动作更少的 token”。
 
 ### OpenVLA-OFT（2025）：换掉输出头
 
