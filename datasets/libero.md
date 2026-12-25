@@ -17,7 +17,7 @@ LIBERO（Lifelong Robot Learning）是 2023 年发布的机器人操作基准，
 ## 概况
 
 - **规模**：130 个任务，分属 4 个任务套件；每个任务 50 条人工示范，共 6,500 条示范轨迹。具体见下方套件表。
-- **机器人本体**：Franka Emika Panda 七自由度单臂 + 平行夹爪，仿真环境基于 robosuite + MuJoCo。
+- **机器人本体**：Franka Emika Panda 七自由度单臂 + 平行夹爪，仿真环境基于 robosuite + [MuJoCo](../code/mujoco.md)。
 - **观测**：第三人称视角 `agentview` + 腕部 `eye_in_hand` 两路 RGB 图像；状态 8 维（7 个关节 + 1 个夹爪）；动作 7 维（6 维 OSC 增量位姿 + 1 维夹爪）。
 - **语言**：每个任务带一句自然语言指令，例如“把指定碗放到盘子上”“把汤罐头放进篮子”“打开某个抽屉”。
 - **采集方式**：人类用 3Dconnexion SpaceMouse 遥操作采集示范；任务由程序化生成管线（BDDL 任务定义）产生，可扩展生成新任务。
