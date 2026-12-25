@@ -14,7 +14,7 @@
 | 世界动作模型（WAM） | 20 | 20 | 0 |
 | 世界模型（World Models） | 6 | 6 | 0 |
 | 策略（Policies） | 10 | 10 | 0 |
-| 运动控制（Locomotion） | 3 | 1 | 2 |
+| 运动控制（Locomotion） | 3 | 2 | 1 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
 | 机器人数据集 | 4 | 3 | 1 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **74** | **24** |
+| **合计** | **98** | **75** | **23** |
 
 ## 建议优先（结合现有路线）
 
@@ -119,7 +119,7 @@
 
 ### 运动控制（Locomotion）（3）
 
-- [ ] **SuperMimic**（2026）：[论文](https://arxiv.org/abs/2610.28480) · [项目页](https://supermimic.github.io/) · [代码](https://github.com/HybridRobotics/supermimic)
+- [x] **SuperMimic**（2026）：已完成（论文笔记）：[papers/2026-supermimic.md](papers/2026-supermimic.md) · [论文](https://arxiv.org/abs/2610.28480) · [项目页](https://supermimic.github.io/) · [代码](https://github.com/HybridRobotics/supermimic)
 - [x] **SONIC**（2025）：已完成（模型笔记）：[models/sonic.md](models/sonic.md) · [论文](https://arxiv.org/abs/2511.07820) · [项目页](https://nvlabs.github.io/GEAR-SONIC/) · [代码](https://github.com/NVlabs/GR00T-WholeBodyControl)
 - [ ] **DeepMimic**（2018）：[论文](https://arxiv.org/abs/1804.02717) · [项目页](https://xbpeng.github.io/projects/DeepMimic/index.html) · [代码](https://github.com/xbpeng/DeepMimic)
 

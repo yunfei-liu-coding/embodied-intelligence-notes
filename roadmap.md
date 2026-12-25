@@ -178,3 +178,4 @@
 | 2026-12-25 | 论文：RT-1 | `papers/2022-rt1.md`，未运行 |
 | 2026-12-25 | 论文：PerAct | `papers/2022-peract.md`，未运行 |
 | 2026-12-25 | 论文：DAgger | `papers/2010-dagger.md`，未运行 |
+| 2026-12-25 | 论文：SuperMimic | `papers/2026-supermimic.md`，未运行 |
