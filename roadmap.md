@@ -89,7 +89,8 @@
 - [x] [RDT-1B](code/rdt.md)
 - [x] [legged_gym](code/legged-gym.md)
 - [x] [rsl_rl](code/rsl-rl.md)
-- [ ] unitree_rl_gym / unitree_rl_lab
+- [x] [unitree_rl_gym](code/unitree-rl-gym.md)
+- [ ] unitree_rl_lab
 - [ ] ManiSkill
 - [ ] DreamZero
 - [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿

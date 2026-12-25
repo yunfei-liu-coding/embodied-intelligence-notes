@@ -98,7 +98,7 @@ updated: 2026-12-25
 ## 相关笔记
 
 - 模型：UnifoLM-WMA-0、UnifoLM-WLA-1.0（笔记待写）
-- 代码：unitree_rl_gym、unitree_lerobot（笔记待写）；[LeRobot](../code/lerobot.md)
+- 代码：[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)、unitree_lerobot（笔记待写）；[LeRobot](../code/lerobot.md)
 - 数据集：宇树开源操作数据集（笔记待写）
 - 同类公司：[智元机器人](agibot.md)；合作方：[英伟达](nvidia.md)（H2 Plus 是其参考整机）
 - 参考资源：[宇树开源仓库一览](../resources/README.md#厂商代表仓库)
