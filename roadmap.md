@@ -185,3 +185,4 @@
 | 2026-12-25 | 模型：LAPO | `models/lapo.md`，未运行 |
 | 2026-12-25 | 模型：LARA | `models/lara.md`，未运行 |
 | 2026-12-25 | 模型：Latent Action World Models In The Wild | `models/latent-action-worlds.md`，未运行 |
+| 2026-12-25 | 模型：EgoScale | `models/egoscale.md`，未运行 |
