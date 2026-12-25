@@ -81,6 +81,15 @@
 - [x] [OpenVLA](code/openvla.md)
 - [x] [OpenVLA-OFT](code/openvla-oft.md)
 - [x] [Isaac-GR00T](code/isaac-groot.md)
+- [x] [Octo](code/octo.md)
+- [ ] robosuite
+- [ ] ACT / act-plus-plus
+- [ ] SimplerEnv
+- [ ] vla-evaluation-harness
+- [ ] RDT-1B
+- [ ] legged_gym / rsl_rl
+- [ ] unitree_rl_gym / unitree_rl_lab
+- [ ] ManiSkill
 - [ ] DreamZero
 - [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
 
