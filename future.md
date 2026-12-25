@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 0 | 9 |
-| VLA 模型 | 17 | 7 | 10 |
+| VLA 模型 | 17 | 8 | 9 |
 | 世界动作模型（WAM） | 20 | 2 | 18 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
@@ -22,14 +22,14 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **18** | **80** |
+| **合计** | **98** | **19** | **79** |
 
 ## 建议优先（结合现有路线）
 
 - [x] **π0**（2024）：已完成（模型笔记）：[models/pi0.md](models/pi0.md)。
 - [x] **RT-2**（2023）：阶段 1 基础节点，VLA 概念来源。已完成（论文笔记）：[papers/2023-rt2.md](papers/2023-rt2.md)。
 - [x] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。已完成（论文笔记）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md)。
-- [ ] **π*0.6 / π0.7**：阶段 2 闭源主线后续，读报告即可（与 `models/pi1.md` 一并看）。
+- [ ] **π*0.6 / π0.7**：阶段 2 闭源主线后续，读报告即可。π0.7 已完成：[models/pi07.md](models/pi07.md)；π*0.6 待写。
 - [ ] **FAST**（2025）：π0 系列动作 tokenizer，和 [动作输出方式](topics/action-output.md) 对照。
 - [ ] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现。
 - [ ] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，和 [WAM 概述](topics/wam.md) 对照。
@@ -58,7 +58,7 @@
 - [x] **π1**：已完成（模型笔记）：[models/pi1.md](models/pi1.md)
 - [ ] **Xiaomi-Robotics-1**（2026）：[论文](https://arxiv.org/abs/2607.15330) · [项目页](https://robotics.xiaomi.com/xiaomi-robotics-1.html) · [代码](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1)（另见：人类动作预训练）
 - [ ] **MolmoAct2**（2026）：[论文](https://arxiv.org/abs/2605.02881) · [项目页](https://allenai.org/blog/molmoact2) · [代码](https://github.com/allenai/molmoact2)
-- [ ] **π0.7**（2026）：[论文](https://arxiv.org/abs/2604.15483) · [项目页](https://www.pi.website/blog/pi07)
+- [x] **π0.7**（2026）：已完成（模型笔记）：[models/pi07.md](models/pi07.md) · [论文](https://arxiv.org/abs/2604.15483) · [项目页](https://www.pi.website/blog/pi07)
 - [ ] **VLANeXt**（2026）：[论文](https://arxiv.org/abs/2602.18532v2) · [项目页](https://dravenalg.github.io/projects/VLANeXt/#icml-title) · [代码](https://github.com/DravenALG/VLANeXt)
 - [ ] **π*0.6**（2025）：[论文](https://arxiv.org/abs/2511.14759) · [项目页](https://www.pi.website/blog/pistar06)
 - [ ] **SimpleVLA-RL**（2025）：[论文](https://arxiv.org/abs/2509.09674) · [代码](https://github.com/PRIME-RL/SimpleVLA-RL)
