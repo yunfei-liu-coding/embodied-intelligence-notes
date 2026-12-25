@@ -290,7 +290,7 @@ torchrun --standalone --nnodes 1 --nproc-per-node 1 vla-scripts/finetune.py \
 
 - 专题：[VLA 概述](../topics/vla.md)
 - 模型：[π0.5](../models/pi05.md)（另一种动作输出路线：流匹配动作专家加动作块）
-- 论文：RT-2（笔记待写）
+- 论文：[RT-2](2023-rt2.md)
 - 代码：[openvla/openvla](../code/openvla.md)；[OpenVLA-OFT](../code/openvla-oft.md)；[Octo](../code/octo.md)；[LeRobot](../code/lerobot.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、BridgeData V2、DROID（笔记待写）
 

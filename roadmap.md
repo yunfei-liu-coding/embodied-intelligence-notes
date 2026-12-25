@@ -10,7 +10,7 @@
 
 目标：知道每一代方法解决了什么问题，不逐篇复现。
 
-- [ ] **RT-2**（2023）：VLA 的起点，动作离散成语言 token。看它怎么把机器人数据混进 VLM 微调即可。
+- [x] **RT-2**（2023）：VLA 的起点，动作离散成语言 token。看它怎么把机器人数据混进 VLM 微调即可。笔记见 [papers/2023-rt2.md](papers/2023-rt2.md)。
 - [ ] **Diffusion Policy**（2023）：扩散模型做动作头，理解连续动作生成。
 - [ ] **ACT**（2023）：动作块（action chunking）和模仿学习基础，后面 VLA 的动作块思路都来自这里。
 - [x] **OpenVLA**（2024）：开源 VLA 基线，离散 token 路线。笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，推理和微调尚未跑通。
@@ -39,7 +39,7 @@
 - [x] [SmolVLA](models/smolvla.md)（2025-06，Hugging Face）：0.45B 参数，消费级显卡可微调，建议作为第一次动手的模型；笔记已完成，训练和推理待跑通。
 - [ ] **OpenVLA-OFT**（2025-02，RSS 2025）：连续动作块加并行解码，解决原始 OpenVLA 6 Hz 的硬伤；新项目用 OpenVLA 时应优先看这个。
 - [ ] **π0.6 / π0.7**：强化学习后训练、用结构化条件描述轨迹；闭源，读报告即可。
-- [ ] **RT-2**（作为 VLA 概念来源，与阶段 1 同一条）。
+- [x] **RT-2**（作为 VLA 概念来源，与阶段 1 同一条）：[papers/2023-rt2.md](papers/2023-rt2.md)。
 
 ## 阶段 3：动手跑通
 
@@ -120,3 +120,4 @@
 | 2026-12-25 | 代码：Isaac Lab、MuJoCo | `code/isaac-lab.md`、`code/mujoco.md` |
 | 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
 | 2026-12-25 | 模型：π0 | `models/pi0.md`，基于论文 v4 和 openpi 源码，未运行 |
+| 2026-12-25 | 论文：RT-2 | `papers/2023-rt2.md`，闭源，未运行 |
