@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 0 | 9 |
-| VLA 模型 | 17 | 5 | 12 |
+| VLA 模型 | 17 | 6 | 11 |
 | 世界动作模型（WAM） | 20 | 2 | 18 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 3 | 7 |
@@ -22,11 +22,11 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **15** | **83** |
+| **合计** | **98** | **16** | **82** |
 
 ## 建议优先（结合现有路线）
 
-- [ ] **π0**（2024）：阶段 1 基础节点，openpi 代码已读，补模型笔记。
+- [x] **π0**（2024）：已完成（模型笔记）：[models/pi0.md](models/pi0.md)。
 - [ ] **RT-2**（2023）：阶段 1 基础节点，VLA 概念来源。
 - [ ] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。
 - [ ] **π*0.6 / π0.7**：阶段 2 闭源主线后续，读报告即可（与 `models/pi1.md` 一并看）。
@@ -67,7 +67,7 @@
 - [ ] **Gemini Robotics**（2025）：[论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)
 - [x] **OpenVLA-OFT**（2025）：已完成（代码笔记）：[code/openvla-oft.md](code/openvla-oft.md)
 - [ ] **FAST**（2025）：[论文](https://arxiv.org/abs/2501.09747) · [项目页](https://www.pi.website/research/fast) · [代码](https://huggingface.co/physical-intelligence/fast/blob/main/processing_action_tokenizer.py)
-- [ ] **π0**（2024）：[代码笔记](code/openpi.md)（openpi 实现），模型笔记待写 · [论文](https://arxiv.org/abs/2410.24164) · [项目页](https://www.pi.website/blog/pi0) · [代码](https://github.com/Physical-Intelligence/openpi)
+- [x] **π0**（2024）：已完成（模型笔记；openpi 实现见 [code/openpi.md](code/openpi.md)）：[models/pi0.md](models/pi0.md) · [论文](https://arxiv.org/abs/2410.24164) · [项目页](https://www.pi.website/blog/pi0) · [代码](https://github.com/Physical-Intelligence/openpi)
 - [ ] **TinyVLA**（2024）：[论文](https://arxiv.org/abs/2409.12514) · [项目页](https://tiny-vla.github.io) · [代码](https://github.com/liyaxuanliyaxuan/TinyVLA)
 - [x] **OpenVLA**（2024）：已完成（代码笔记；论文见 [papers/2024-openvla.md](papers/2024-openvla.md)）：[code/openvla.md](code/openvla.md)
 - [ ] **3D-VLA**（2024）：[论文](https://arxiv.org/abs/2403.09631) · [代码](https://github.com/UMass-Embodied-AGI/3D-VLA)

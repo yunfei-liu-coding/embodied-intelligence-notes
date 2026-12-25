@@ -14,7 +14,7 @@
 - [ ] **Diffusion Policy**（2023）：扩散模型做动作头，理解连续动作生成。
 - [ ] **ACT**（2023）：动作块（action chunking）和模仿学习基础，后面 VLA 的动作块思路都来自这里。
 - [x] **OpenVLA**（2024）：开源 VLA 基线，离散 token 路线。笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，推理和微调尚未跑通。
-- [ ] **π0**（2024）：动作专家加流匹配，后面 π0.5、π1 和多数开源模型的结构起点，优先级高于 RT-1 和 Octo。
+- [x] **π0**（2024）：动作专家加流匹配，后面 π0.5、π1 和多数开源模型的结构起点，优先级高于 RT-1 和 Octo。笔记见 [models/pi0.md](models/pi0.md)。
 
 ## 阶段 2：当前主线（2025–2026）
 
@@ -119,3 +119,4 @@
 | 2026-12-25 | 数据集：Open X-Embodiment | `datasets/open-x-embodiment.md` |
 | 2026-12-25 | 代码：Isaac Lab、MuJoCo | `code/isaac-lab.md`、`code/mujoco.md` |
 | 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
+| 2026-12-25 | 模型：π0 | `models/pi0.md`，基于论文 v4 和 openpi 源码，未运行 |
