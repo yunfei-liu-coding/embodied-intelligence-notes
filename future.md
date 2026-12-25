@@ -19,10 +19,10 @@
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
 | 机器人数据集 | 4 | 1 | 3 |
 | 第一人称人类数据 | 4 | 0 | 4 |
-| 评测基准与仿真环境 | 11 | 4 | 7 |
+| 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **27** | **71** |
+| **合计** | **98** | **28** | **70** |
 
 ## 建议优先（结合现有路线）
 
@@ -33,7 +33,7 @@
 - [x] **FAST**（2025）：π0 系列动作 tokenizer，已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md)。
 - [x] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现，已完成（论文 + 代码笔记）：[papers/2025-simplevla-rl.md](papers/2025-simplevla-rl.md)。
 - [x] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，均已完成：[models/cosmos-policy.md](models/cosmos-policy.md)、[models/fast-wam.md](models/fast-wam.md)、[models/lingbot-va.md](models/lingbot-va.md)。
-- [ ] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，服务阶段 3/4。已完成 RoboTwin 2.0：[datasets/robotwin-2.md](datasets/robotwin-2.md)、LIBERO-Plus：[datasets/libero-plus.md](datasets/libero-plus.md)；RoboCasa 待写。
+- [x] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，均已完成：[datasets/robotwin-2.md](datasets/robotwin-2.md)、[datasets/libero-plus.md](datasets/libero-plus.md)、[datasets/robocasa.md](datasets/robocasa.md)。
 - [ ] **DROID / AgiBot World**：数据集专题缺的两块。
 - [ ] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。
 - [ ] **UMI**（2024）：手持夹爪与数据采集硬件路线。
@@ -158,7 +158,7 @@
 - [x] **LIBERO-Plus**（2025）：已完成（数据集笔记）：[datasets/libero-plus.md](datasets/libero-plus.md) · [论文](https://arxiv.org/abs/2510.13626) · [项目页](https://sylvestf.github.io/LIBERO-plus/) · [代码](https://github.com/sylvestf/LIBERO-plus)
 - [ ] **RoboArena**（2025）：[论文](https://arxiv.org/abs/2506.18123) · [项目页](https://robo-arena.github.io) · [代码](https://github.com/robo-arena/roboarena)
 - [x] **RoboTwin 2.0**（2025）：已完成（数据集笔记）：[datasets/robotwin-2.md](datasets/robotwin-2.md) · [论文](https://arxiv.org/abs/2506.18088) · [项目页](https://robotwin-platform.github.io/) · [代码](https://github.com/robotwin-Platform/robotwin)
-- [ ] **RoboCasa**（2024）：[论文](https://arxiv.org/abs/2406.02523) · [项目页](https://robocasa.ai/docs/build/html/v0.2/introduction/overview.html) · [代码](https://github.com/robocasa/robocasa/tree/v0.2)
+- [x] **RoboCasa**（2024）：已完成（数据集笔记）：[datasets/robocasa.md](datasets/robocasa.md) · [论文](https://arxiv.org/abs/2406.02523) · [项目页](https://robocasa.ai/docs/build/html/v0.2/introduction/overview.html) · [代码](https://github.com/robocasa/robocasa/tree/v0.2)
 - [x] **SimplerEnv**（2024）：已完成（代码笔记）：[code/simpler-env.md](code/simpler-env.md)
 - [x] **LIBERO**（2023）：已完成（数据集笔记）：[datasets/libero.md](datasets/libero.md)
 - [ ] **CALVIN**（2021）：[论文](https://arxiv.org/abs/2112.03227) · [项目页](http://calvin.cs.uni-freiburg.de) · [代码](https://github.com/mees/calvin)

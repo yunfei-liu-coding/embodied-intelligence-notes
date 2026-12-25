@@ -156,7 +156,7 @@ Cosmos Policy 的问题是：能不能只靠一次后训练，把视频模型本
 - 代码：[NVlabs/cosmos-policy](https://github.com/NVlabs/cosmos-policy)；权重和数据：[Hugging Face](https://huggingface.co/collections/nvidia/cosmos-policy)
 - 模型：[DreamZero](dreamzero.md)、[GR00T 2](groot2.md)（WAM 同类工作）、[π0.7](pi07.md)（世界模型生成子目标）、[π0](pi0.md)（动作专家路线）
 - 专题：[WAM 概述](../topics/wam.md)
-- 数据集：[LIBERO](../datasets/libero.md)
+- 数据集：[LIBERO](../datasets/libero.md)、[RoboCasa](../datasets/robocasa.md)
 
 ## 来源
 
