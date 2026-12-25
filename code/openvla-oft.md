@@ -186,7 +186,7 @@ ALOHA 用 server–client 结构，机器人本机不必有能跑模型的 GPU�
 ## 相关笔记
 
 - 代码：[OpenVLA](openvla.md)、[Robosuite](robosuite.md)（LIBERO 底层）、[LeRobot](lerobot.md)
-- 论文：[OpenVLA](../papers/2024-openvla.md)
+- 论文：[OpenVLA](../papers/2024-openvla.md)、[SimpleVLA-RL](../papers/2025-simplevla-rl.md)（在 OpenVLA-OFT 上做 GRPO 强化学习）
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)、[GR00T N1.7](../models/groot-n17.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)

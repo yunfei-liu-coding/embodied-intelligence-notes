@@ -125,3 +125,4 @@
 | 2026-12-25 | 模型：π0.7 | `models/pi07.md`，闭源，未运行 |
 | 2026-12-25 | 模型：π*0.6（RECAP） | `models/pistar06.md`，闭源，未运行 |
 | 2026-12-25 | 论文：FAST 动作分词器 | `papers/2025-fast.md`，未运行 |
+| 2026-12-25 | 论文 + 代码：SimpleVLA-RL | `papers/2025-simplevla-rl.md`，读论文和源码，未运行 |

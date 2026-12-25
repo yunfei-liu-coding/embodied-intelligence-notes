@@ -10,7 +10,7 @@
 | 分类 | 条目数 | 已有笔记 | 待办 |
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 0 | 9 |
-| VLA 模型 | 17 | 10 | 7 |
+| VLA 模型 | 17 | 11 | 6 |
 | 世界动作模型（WAM） | 20 | 2 | 18 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 2 | 9 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 1 | 2 |
-| **合计** | **98** | **21** | **77** |
+| **合计** | **98** | **22** | **76** |
 
 ## 建议优先（结合现有路线）
 
@@ -31,7 +31,7 @@
 - [x] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。已完成（论文笔记）：[papers/2023-diffusion-policy.md](papers/2023-diffusion-policy.md)。
 - [x] **π*0.6 / π0.7**：阶段 2 闭源主线后续，已完成：[models/pistar06.md](models/pistar06.md)、[models/pi07.md](models/pi07.md)。
 - [x] **FAST**（2025）：π0 系列动作 tokenizer，已完成（论文笔记）：[papers/2025-fast.md](papers/2025-fast.md)。
-- [ ] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现。
+- [x] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现，已完成（论文 + 代码笔记）：[papers/2025-simplevla-rl.md](papers/2025-simplevla-rl.md)。
 - [ ] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，和 [WAM 概述](topics/wam.md) 对照。
 - [ ] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，服务阶段 3/4。
 - [ ] **DROID / AgiBot World**：数据集专题缺的两块。
@@ -61,7 +61,7 @@
 - [x] **π0.7**（2026）：已完成（模型笔记）：[models/pi07.md](models/pi07.md) · [论文](https://arxiv.org/abs/2604.15483) · [项目页](https://www.pi.website/blog/pi07)
 - [ ] **VLANeXt**（2026）：[论文](https://arxiv.org/abs/2602.18532v2) · [项目页](https://dravenalg.github.io/projects/VLANeXt/#icml-title) · [代码](https://github.com/DravenALG/VLANeXt)
 - [x] **π*0.6**（2025）：已完成（模型笔记）：[models/pistar06.md](models/pistar06.md) · [论文](https://arxiv.org/abs/2511.14759) · [项目页](https://www.pi.website/blog/pistar06)
-- [ ] **SimpleVLA-RL**（2025）：[论文](https://arxiv.org/abs/2509.09674) · [代码](https://github.com/PRIME-RL/SimpleVLA-RL)
+- [x] **SimpleVLA-RL**（2025）：已完成（论文 + 代码笔记）：[papers/2025-simplevla-rl.md](papers/2025-simplevla-rl.md) · [论文](https://arxiv.org/abs/2509.09674) · [代码](https://github.com/PRIME-RL/SimpleVLA-RL)
 - [x] **SmolVLA**（2025）：已完成（模型笔记）：[models/smolvla.md](models/smolvla.md)
 - [x] **π0.5**（2025）：已完成（模型笔记）：[models/pi05.md](models/pi05.md)
 - [ ] **Gemini Robotics**（2025）：[论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)

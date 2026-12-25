@@ -188,6 +188,7 @@ LIBERO、CALVIN 等仿真基准的分数已接近饱和。有证据显示，基�
 - 第三方笔记：[Vision-Language-Action Models](https://liqing.io/mindflow/Topics/VLA-Survey)（2026-06，覆盖 65 篇论文，数字引用时需回到原文核对）
 - 模型对比：[VLA models compared: OpenVLA, π0, GR00T, SmolVLA, and more](https://voxel51.com/blog/vla-models-compared)（2026-11-03，侧重开放模型的微调条件和显存需求）
 - 模型对比表：[VLA-Adapter 论文](https://arxiv.org/abs/2509.09372)（模型卡列出了 2024–2025 年约 20 个模型在 LIBERO 和 CALVIN 上的成绩）
+- RL 后训练：[SimpleVLA-RL](../papers/2025-simplevla-rl.md)、[π*0.6](../models/pistar06.md)
 
 ## 待写的单篇笔记
 
