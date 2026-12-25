@@ -16,13 +16,13 @@
 | 策略（Policies） | 10 | 10 | 0 |
 | 运动控制（Locomotion） | 3 | 3 | 0 |
 | 潜在动作模型（LAM） | 5 | 5 | 0 |
-| 人类动作预训练（HAP） | 3 | 2 | 1 |
+| 人类动作预训练（HAP） | 3 | 3 | 0 |
 | 机器人数据集 | 4 | 3 | 1 |
 | 第一人称人类数据 | 4 | 0 | 4 |
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **83** | **15** |
+| **合计** | **98** | **84** | **14** |
 
 ## 建议优先（结合现有路线）
 
@@ -135,7 +135,7 @@
 
 - [x] **Egoscale**（2026）：已完成（模型笔记）：[models/egoscale.md](models/egoscale.md) · [论文](https://arxiv.org/abs/2602.16710) · [项目页](https://research.nvidia.com/labs/gear/egoscale/)
 - [x] **Emergence of Human to Robot Transfer in Vision-Language-Action Models**（2025）：已完成（模型笔记）：[models/human-robot-transfer-vla.md](models/human-robot-transfer-vla.md) · [论文](https://arxiv.org/abs/2512.22414) · [项目页](https://www.pi.website/research/human_to_robot)
-- [ ] **EgoVLA**（2025）：[论文](https://arxiv.org/abs/2507.12440) · [项目页](https://rchalyang.github.io/EgoVLA/) · [代码](https://github.com/RchalYang/EgoVLA_Release)
+- [x] **EgoVLA**（2025）：已完成（模型笔记）：[models/egovla.md](models/egovla.md) · [论文](https://arxiv.org/abs/2507.12440) · [项目页](https://rchalyang.github.io/EgoVLA/) · [代码](https://github.com/RchalYang/EgoVLA_Release)
 
 ### 机器人数据集（4）
 
