@@ -32,7 +32,7 @@ p(a | o, l)
 
 ### 扩展：开源和连续动作（2024）
 
-- **OpenVLA**：7B 参数的开源 VLA，基于 Llama 2，采用和 RT-2 类似的离散 token 输出。
+- **OpenVLA**：7B 参数的开源 VLA，基于 Llama 2，采用和 RT-2 类似的离散 token 输出。详见 [OpenVLA 论文笔记](../papers/2024-openvla.md)。
 - **Octo**：用扩散模型作为动作头，输出连续动作。
 - **TinyVLA**：探索小模型能否胜任 VLA。
 - **π0**（2024-10，Physical Intelligence）：用流匹配动作专家输出连续动作块，控制频率 50 Hz。这个结构后来被很多模型采用。
@@ -192,7 +192,7 @@ LIBERO、CALVIN 等仿真基准的分数已接近饱和。有证据显示，基�
 ## 待写的单篇笔记
 
 - [ ] RT-2
-- [ ] OpenVLA
+- [x] [OpenVLA](../papers/2024-openvla.md)
 - [ ] π0、π0.6、π0.7
 - [x] [GR00T N1.7](../models/groot-n17.md)
 - [ ] SmolVLA

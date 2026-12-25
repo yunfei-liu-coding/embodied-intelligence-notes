@@ -9,7 +9,7 @@
 - [ ] Diffusion Policy
 - [ ] RT-1
 - [ ] RT-2
-- [ ] OpenVLA
+- [ ] OpenVLA（笔记见 [papers/2024-openvla.md](papers/2024-openvla.md)，待跑通）
 - [ ] π0
 
 ## 阶段 2：按专题深入
