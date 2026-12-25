@@ -64,7 +64,7 @@
 
 待写，按价值排序：
 
-- [ ] **VLA 的动作输出方式**：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5。
+- [x] [VLA 的动作输出方式](topics/action-output.md)：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5、SmolVLA。
 - [ ] **数据**：采集成本、遥操作方案、清洗与混合配比、跨本体泛化（Open X-Embodiment、DROID）。
 - [ ] **评测**：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
 - [ ] **仿真到现实**。
@@ -98,3 +98,5 @@
 | 2026-12-25 | π0.5、π1、GR00T N1.7、GR00T 2、DreamZero、SmolVLA 模型笔记 | `models/` |
 | 2026-12-25 | OpenVLA 论文笔记 | `papers/2024-openvla.md`，尚未跑通 |
 | 2026-12-25 | SmolVLA 200 步冒烟微调 + 离线推理（M4 Pro / MPS） | 记录见 `models/smolvla.md`；未接实机 |
+| 2026-12-25 | 专题：VLA 的动作输出方式 | `topics/action-output.md` |
+| 2026-12-25 | 数据集：LIBERO | `datasets/libero.md` |

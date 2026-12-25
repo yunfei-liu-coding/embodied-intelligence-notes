@@ -245,7 +245,7 @@ PyTorch 实现和 JAX 实现共用配置和推理接口。区别在于：
 - 模型：[π0.5](../models/pi05.md)、[π1](../models/pi1.md)、π0（笔记待写）、π0-FAST（笔记待写）
 - 方向概述：[VLA 概述](../topics/vla.md)
 - 代码：[LeRobot](lerobot.md)（openpi 用它的数据集格式）
-- 数据集：DROID、LIBERO（笔记待写）
+- 数据集：[LIBERO](../datasets/libero.md)、DROID（笔记待写）
 - 公司：[Physical Intelligence](../companies/physical-intelligence.md)
 
 ## 来源

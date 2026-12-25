@@ -380,7 +380,7 @@ lerobot-rollout \
 - 模型：[π0.5](pi05.md)（流匹配动作专家加大模型路线）；[DreamZero](dreamzero.md)（世界动作模型）
 - 论文：[OpenVLA](../papers/2024-openvla.md)（离散 token 路线，用于对比）；[SmolVLA 论文](https://arxiv.org/abs/2506.01844)
 - 代码：[LeRobot](../code/lerobot.md)（SmolVLA 实现在 `src/lerobot/policies/smolvla/`）；[GitHub](https://github.com/huggingface/lerobot)
-- 数据集：LIBERO、Meta-World、LeRobot 社区数据集（笔记待写）；论文真机数据集 [svla_so100_pickplace](https://huggingface.co/spaces/lerobot/visualize_dataset?path=%2Flerobot%2Fsvla_so100_pickplace%2Fepisode_0)、svla_so100_stacking、svla_so100_sorting、svla_so101_pickplace
+- 数据集：[LIBERO](../datasets/libero.md)、Meta-World、LeRobot 社区数据集（笔记待写）；论文真机数据集 [svla_so100_pickplace](https://huggingface.co/spaces/lerobot/visualize_dataset?path=%2Flerobot%2Fsvla_so100_pickplace%2Fepisode_0)、svla_so100_stacking、svla_so100_sorting、svla_so101_pickplace
 
 ## 来源
 
