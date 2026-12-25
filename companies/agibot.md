@@ -98,7 +98,7 @@ updated: 2026-12-25
 
 - 模型：GO-1、GO-2（笔记待写）
 - 代码：AgiBot-World 仓库、Genie Sim（笔记待写）
-- 数据集：AgiBot World（笔记待写）
+- 数据集：[AgiBot World](../datasets/agibot-world.md)
 - 同类公司：[宇树科技](unitree.md)
 - 参考资源：[智元开源仓库一览](../resources/README.md#厂商代表仓库)
 

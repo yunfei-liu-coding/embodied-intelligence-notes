@@ -198,7 +198,7 @@ LingBot-VA 的回答是：用**因果自回归 + 分块并行**的世界模型�
 - 代码：[Robbyant/lingbot-va](https://github.com/Robbyant/lingbot-va)，Apache 2.0
 - 模型：[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[DreamZero](dreamzero.md)、[GR00T 2](groot2.md)、[π0.5](pi05.md)
 - 专题：[WAM 概述](../topics/wam.md)
-- 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
+- 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、[AgiBot World](../datasets/agibot-world.md)、[DROID](../datasets/droid.md)
 
 ## 来源
 

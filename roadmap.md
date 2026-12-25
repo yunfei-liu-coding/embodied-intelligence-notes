@@ -133,3 +133,4 @@
 | 2026-12-25 | 基准：LIBERO-Plus | `datasets/libero-plus.md`，未运行 |
 | 2026-12-25 | 基准：RoboCasa | `datasets/robocasa.md`，未运行 |
 | 2026-12-25 | 数据集：DROID | `datasets/droid.md`，未使用数据训练 |
+| 2026-12-25 | 数据集：AgiBot World | `datasets/agibot-world.md`，未使用数据训练 |
