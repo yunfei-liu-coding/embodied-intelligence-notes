@@ -170,3 +170,4 @@
 | 2026-12-25 | 模型：Puffin-World | `models/puffin-world.md`，未运行 |
 | 2026-12-25 | 模型：DreamDojo | `models/dreamdojo.md`，未运行 |
 | 2026-12-25 | 模型：Cosmos | `models/cosmos.md`，未运行 |
+| 2026-12-25 | 模型：Genie | `models/genie.md`，未运行 |
