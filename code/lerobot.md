@@ -214,7 +214,8 @@ ACT 的显存占用约 2–6 GB，属于官方分类里最轻的一档。
 
 ## 相关笔记
 
-- 模型：[SmolVLA](../models/smolvla.md)；ACT、Diffusion Policy、π0、GR00T（笔记待写）
+- 模型：[SmolVLA](../models/smolvla.md)；π0、GR00T（笔记待写）
+- 代码：[ACT / act-plus-plus](act.md)（LeRobot 中 ACT、Diffusion Policy 的原始实现）
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 公司：Hugging Face（笔记待写）
 

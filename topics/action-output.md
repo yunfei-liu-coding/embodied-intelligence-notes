@@ -167,7 +167,7 @@ OpenVLA-OFT（Optimized Fine-Tuning）保留 7B 的 OpenVLA 主干，但把动�
 - 专题：[VLA 概述](vla.md)、[WAM 概述](wam.md)
 - 论文：[OpenVLA](../papers/2024-openvla.md)
 - 模型：[π0.5](../models/pi05.md)、[π1](../models/pi1.md)、[SmolVLA](../models/smolvla.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[DreamZero](../models/dreamzero.md)
-- 代码：[openpi](../code/openpi.md)、[LeRobot](../code/lerobot.md)
+- 代码：[openpi](../code/openpi.md)、[LeRobot](../code/lerobot.md)、[ACT / act-plus-plus](../code/act.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[Octo](../code/octo.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、Meta-World（笔记待写）
 
 ## 来源

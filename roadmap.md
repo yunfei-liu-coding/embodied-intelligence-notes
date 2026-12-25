@@ -83,7 +83,7 @@
 - [x] [Isaac-GR00T](code/isaac-groot.md)
 - [x] [Octo](code/octo.md)
 - [x] [robosuite](code/robosuite.md)
-- [ ] ACT / act-plus-plus
+- [x] [ACT / act-plus-plus](code/act.md)
 - [ ] SimplerEnv
 - [ ] vla-evaluation-harness
 - [ ] RDT-1B
