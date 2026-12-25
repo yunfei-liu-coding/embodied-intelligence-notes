@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 13 | 7 |
+| 世界动作模型（WAM） | 20 | 14 | 6 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **55** | **43** |
+| **合计** | **98** | **56** | **42** |
 
 ## 建议优先（结合现有路线）
 
@@ -87,7 +87,7 @@
 - [x] **UniPi**（2023）：已完成（模型笔记）：[models/unipi.md](models/unipi.md) · [论文](https://arxiv.org/abs/2302.00111) · [项目页](https://universal-policy.github.io/unipi/)
 - [x] **DreamerV3**（2023）：已完成（论文笔记）：[papers/2023-dreamerv3.md](papers/2023-dreamerv3.md) · [论文](https://arxiv.org/abs/2301.04104) · [项目页](https://danijar.com/project/dreamerv3/) · [代码](https://github.com/danijar/dreamerv3)
 - [x] **DayDreamer**（2022）：已完成（论文笔记）：[papers/2022-daydreamer.md](papers/2022-daydreamer.md) · [论文](https://arxiv.org/abs/2206.14176) · [项目页](https://danijar.com/project/daydreamer/) · [代码](https://github.com/danijar/daydreamer)
-- [ ] **Diffusers**（2022）：[论文](https://arxiv.org/abs/2205.09991) · [项目页](https://diffusion-planning.github.io) · [代码](https://github.com/jannerm/diffuser)
+- [x] **Diffusers**（2022）：已完成（论文笔记，Diffuser/Planning with Diffusion）：[papers/2022-diffuser.md](papers/2022-diffuser.md) · [论文](https://arxiv.org/abs/2205.09991) · [项目页](https://diffusion-planning.github.io) · [代码](https://github.com/jannerm/diffuser)
 - [ ] **DreamerV2**（2020）：[论文](https://arxiv.org/abs/2010.02193) · [项目页](https://danijar.com/project/dreamerv2/) · [代码](https://github.com/danijar/dreamerv2)
 - [ ] **SimPLe**（2019）：[论文](https://arxiv.org/abs/1903.00374) · [项目页](https://sites.google.com/view/modelbasedrlatari/home) · [代码](https://github.com/tensorflow/tensor2tensor/tree/master/tensor2tensor/rl)
 - [ ] **Dreamer**（2019）：[论文](https://arxiv.org/abs/1912.01603) · [项目页](https://danijar.com/project/dreamer/) · [代码](https://github.com/google-research/dreamer)

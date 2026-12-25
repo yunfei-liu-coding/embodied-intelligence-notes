@@ -159,3 +159,4 @@
 | 2026-12-25 | 模型：UniPi | `models/unipi.md`，未运行 |
 | 2026-12-25 | 论文：DreamerV3 | `papers/2023-dreamerv3.md`，未运行 |
 | 2026-12-25 | 论文：DayDreamer | `papers/2022-daydreamer.md`，未运行 |
+| 2026-12-25 | 论文：Diffuser（Diffusion Planning） | `papers/2022-diffuser.md`，未运行 |
