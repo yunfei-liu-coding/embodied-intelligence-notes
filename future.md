@@ -12,7 +12,7 @@
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
 | 世界动作模型（WAM） | 20 | 20 | 0 |
-| 世界模型（World Models） | 6 | 0 | 6 |
+| 世界模型（World Models） | 6 | 1 | 5 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **62** | **36** |
+| **合计** | **98** | **63** | **35** |
 
 ## 建议优先（结合现有路线）
 
@@ -97,7 +97,7 @@
 
 ### 世界模型（World Models）（6）
 
-- [ ] **MUNDO**（2026）：[论文](https://arxiv.org/abs/2611.37932) · [项目页](https://mundo-world-model.github.io/) · [代码](https://github.com/Luo-Yihang/Mundo)
+- [x] **MUNDO**（2026）：已完成（模型笔记）：[models/mundo.md](models/mundo.md) · [论文](https://arxiv.org/abs/2611.37932) · [项目页](https://mundo-world-model.github.io/) · [代码](https://github.com/Luo-Yihang/Mundo)
 - [ ] **Puffin-World**（2026）：[论文](https://arxiv.org/abs/2609.04196) · [项目页](https://kangliao929.github.io/projects/puffin-world/) · [代码](https://github.com/KangLiao929/Puffin/tree/main/Puffin-World)
 - [ ] **DreamDojo**（2026）：[论文](https://arxiv.org/abs/2602.06949) · [项目页](https://dreamdojo-world.github.io) · [代码](https://github.com/NVIDIA/DreamDojo)（另见：潜在动作模型）
 - [ ] **Cosmos**（2025）：[论文](https://arxiv.org/abs/2501.03575) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-predict1/) · [代码](https://github.com/nvidia-cosmos/cosmos-predict1)
