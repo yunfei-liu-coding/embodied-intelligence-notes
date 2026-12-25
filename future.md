@@ -11,7 +11,7 @@
 |---|---:|---:|---:|
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
-| 世界动作模型（WAM） | 20 | 19 | 1 |
+| 世界动作模型（WAM） | 20 | 20 | 0 |
 | 世界模型（World Models） | 6 | 0 | 6 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **61** | **37** |
+| **合计** | **98** | **62** | **36** |
 
 ## 建议优先（结合现有路线）
 
@@ -93,7 +93,7 @@
 - [x] **Dreamer**（2019）：已完成（论文笔记）：[papers/2020-dreamer.md](papers/2020-dreamer.md) · [论文](https://arxiv.org/abs/1912.01603) · [项目页](https://danijar.com/project/dreamer/) · [代码](https://github.com/google-research/dreamer)
 - [x] **PlaNet**（2018）：已完成（论文笔记）：[papers/2019-planet.md](papers/2019-planet.md) · [论文](https://arxiv.org/abs/1811.04551) · [项目页](https://danijar.com/project/planet/) · [代码](https://github.com/google-research/planet)
 - [x] **World Models**（2018）：已完成（论文笔记）：[papers/2018-world-models.md](papers/2018-world-models.md) · [论文](https://arxiv.org/abs/1803.10122) · [项目页](https://worldmodels.github.io) · [代码](https://github.com/hardmaru/WorldModelsExperiments)
-- [ ] **Dyna**
+- [x] **Dyna**：已完成（论文笔记）：[papers/1991-dyna.md](papers/1991-dyna.md)
 
 ### 世界模型（World Models）（6）
 

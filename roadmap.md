@@ -165,3 +165,4 @@
 | 2026-12-25 | 论文：Dreamer | `papers/2020-dreamer.md`，未运行 |
 | 2026-12-25 | 论文：PlaNet | `papers/2019-planet.md`，未运行 |
 | 2026-12-25 | 论文：World Models | `papers/2018-world-models.md`，未运行 |
+| 2026-12-25 | 论文：Dyna | `papers/1991-dyna.md`，未运行 |
