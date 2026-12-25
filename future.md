@@ -19,10 +19,10 @@
 | 人类动作预训练（HAP） | 3 | 3 | 0 |
 | 机器人数据集 | 4 | 4 | 0 |
 | 第一人称人类数据 | 4 | 4 | 0 |
-| 评测基准与仿真环境 | 11 | 7 | 4 |
+| 评测基准与仿真环境 | 11 | 8 | 3 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **91** | **7** |
+| **合计** | **98** | **92** | **6** |
 
 ## 建议优先（结合现有路线）
 
@@ -156,7 +156,7 @@
 - [x] **RoboLab**（2026）：已完成（数据集笔记）：[datasets/robolab.md](datasets/robolab.md) · [论文](https://arxiv.org/abs/2604.09860) · [项目页](https://research.nvidia.com/labs/srl/projects/robolab/) · [代码](https://github.com/NVLabs/RoboLab)
 - [x] **WorldArena**（2026）：已完成（数据集笔记）：[datasets/worldarena.md](datasets/worldarena.md) · [论文](https://arxiv.org/abs/2602.08971) · [项目页](https://worldarena.github.io/) · [代码](https://github.com/worldarena/WorldArena)
 - [x] **LIBERO-Plus**（2025）：已完成（数据集笔记）：[datasets/libero-plus.md](datasets/libero-plus.md) · [论文](https://arxiv.org/abs/2510.13626) · [项目页](https://sylvestf.github.io/LIBERO-plus/) · [代码](https://github.com/sylvestf/LIBERO-plus)
-- [ ] **RoboArena**（2025）：[论文](https://arxiv.org/abs/2506.18123) · [项目页](https://robo-arena.github.io) · [代码](https://github.com/robo-arena/roboarena)
+- [x] **RoboArena**（2025）：已完成（数据集笔记）：[datasets/roboarena.md](datasets/roboarena.md) · [论文](https://arxiv.org/abs/2506.18123) · [项目页](https://robo-arena.github.io) · [代码](https://github.com/robo-arena/roboarena)
 - [x] **RoboTwin 2.0**（2025）：已完成（数据集笔记）：[datasets/robotwin-2.md](datasets/robotwin-2.md) · [论文](https://arxiv.org/abs/2506.18088) · [项目页](https://robotwin-platform.github.io/) · [代码](https://github.com/robotwin-Platform/robotwin)
 - [x] **RoboCasa**（2024）：已完成（数据集笔记）：[datasets/robocasa.md](datasets/robocasa.md) · [论文](https://arxiv.org/abs/2406.02523) · [项目页](https://robocasa.ai/docs/build/html/v0.2/introduction/overview.html) · [代码](https://github.com/robocasa/robocasa/tree/v0.2)
 - [x] **SimplerEnv**（2024）：已完成（代码笔记）：[code/simpler-env.md](code/simpler-env.md)
