@@ -12,7 +12,7 @@
 | 机器人智能体（RUA） | 9 | 9 | 0 |
 | VLA 模型 | 17 | 17 | 0 |
 | 世界动作模型（WAM） | 20 | 20 | 0 |
-| 世界模型（World Models） | 6 | 5 | 1 |
+| 世界模型（World Models） | 6 | 6 | 0 |
 | 策略（Policies） | 10 | 4 | 6 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **67** | **31** |
+| **合计** | **98** | **68** | **30** |
 
 ## 建议优先（结合现有路线）
 
@@ -102,7 +102,7 @@
 - [x] **DreamDojo**（2026）：已完成（模型笔记）：[models/dreamdojo.md](models/dreamdojo.md) · [论文](https://arxiv.org/abs/2602.06949) · [项目页](https://dreamdojo-world.github.io) · [代码](https://github.com/NVIDIA/DreamDojo)（另见：潜在动作模型）
 - [x] **Cosmos**（2025）：已完成（模型笔记）：[models/cosmos.md](models/cosmos.md) · [论文](https://arxiv.org/abs/2501.03575) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-predict1/) · [代码](https://github.com/nvidia-cosmos/cosmos-predict1)
 - [x] **Genie**（2024）：已完成（模型笔记）：[models/genie.md](models/genie.md) · [论文](https://arxiv.org/abs/2402.15391) · [项目页](https://sites.google.com/view/genie-2024/)（另见：潜在动作模型）
-- [ ] **ACVP**（2015）：[论文](https://arxiv.org/abs/1507.08750) · [项目页](https://junhyuk.com/publication/2015_action_conditional/) · [代码](https://github.com/junhyukoh/nips2015-action-conditional-video-prediction)
+- [x] **ACVP**（2015）：已完成（论文笔记）：[papers/2015-acvp.md](papers/2015-acvp.md) · [论文](https://arxiv.org/abs/1507.08750) · [项目页](https://junhyuk.com/publication/2015_action_conditional/) · [代码](https://github.com/junhyukoh/nips2015-action-conditional-video-prediction)
 
 ### 策略（Policies）（10）
 
