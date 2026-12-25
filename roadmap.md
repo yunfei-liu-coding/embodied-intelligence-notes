@@ -181,3 +181,4 @@
 | 2026-12-25 | 论文：SuperMimic | `papers/2026-supermimic.md`，未运行 |
 | 2026-12-25 | 论文：DeepMimic | `papers/2018-deepmimic.md`，未运行 |
 | 2026-12-25 | 模型：LAPA | `models/lapa.md`，未运行 |
+| 2026-12-25 | 模型：GR00T N1 | `models/gr00t-n1.md`，未运行 |
