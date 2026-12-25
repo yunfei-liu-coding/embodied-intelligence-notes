@@ -140,7 +140,7 @@ NVIDIA 的 DreamZero 让一个视频扩散 Transformer 同时预测未来的视�
 | X-WAM | 2026 | 从视频先验出发的四维世界动作建模，采用异步去噪 |
 | HiMem-WAM | 2026 | 分层的记忆门控，用于长时操作 |
 | Flash-WAM | 2026 | 按模态区分的蒸馏，用于加速 |
-| Fast-WAM | 2026 | 以推理速度快为特点 |
+| [Fast-WAM](../models/fast-wam.md) | 2026-03 | 训练保留视频协同训练，推理跳过未来想象；190 ms 延迟 |
 | LingBot-VA | 2026 | 蚂蚁集团，用因果世界建模做机器人控制，代码开放 |
 | OpenWAM | 2026-10 | 斯坦福大学等，从 Wan2.2-5B 视频模型起步，在一万多小时视频上预训练；支持四种视频和动作的交互方式 |
 | Next-WAM | 2026-12-03 | 香港中文大学，理解、生成、动作三个专家组成的混合 Transformer |
@@ -235,6 +235,7 @@ WAM 需要同时学习状态变化、动作的作用和直观物理。综述总�
 
 - [x] [DreamZero](../models/dreamzero.md)
 - [x] [Cosmos Policy](../models/cosmos-policy.md)
+- [x] [Fast-WAM](../models/fast-wam.md)
 - [ ] OpenWAM
 - [x] [GR00T 2](../models/groot2.md)
 - [ ] DreamFree

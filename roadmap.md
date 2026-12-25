@@ -127,3 +127,4 @@
 | 2026-12-25 | 论文：FAST 动作分词器 | `papers/2025-fast.md`，未运行 |
 | 2026-12-25 | 论文 + 代码：SimpleVLA-RL | `papers/2025-simplevla-rl.md`，读论文和源码，未运行 |
 | 2026-12-25 | 模型：Cosmos Policy | `models/cosmos-policy.md`，未运行 |
+| 2026-12-25 | 模型：Fast-WAM | `models/fast-wam.md`，未运行 |
