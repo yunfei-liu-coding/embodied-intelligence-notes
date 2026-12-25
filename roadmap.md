@@ -67,7 +67,7 @@
 - [x] [VLA 的动作输出方式](topics/action-output.md)：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5、SmolVLA。
 - [x] [**数据**](topics/data.md)：采集成本、遥操作方案、清洗与混合配比、跨本体泛化（Open X-Embodiment、DROID）。
 - [x] [**评测**](topics/eval.md)：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
-- [ ] **仿真到现实**。
+- [x] [**仿真到现实**](topics/sim2real.md)：四条通道、gap 来源、域随机化/real-to-sim/延迟匹配/混合训练与可信度。
 - [ ] **灵巧操作与双臂**。
 - [ ] **人形机器人**。
 - [ ] **世界模型和 WAM 的关系**：在 [WAM 概述](topics/wam.md) 基础上细化。
@@ -122,6 +122,7 @@
 | 2026-12-25 | roadmap 回填 ACT、OpenVLA-OFT 已有笔记 | `code/act.md`、`code/openvla-oft.md` |
 | 2026-12-25 | 专题：数据（采集成本、遥操作、清洗混合、跨本体泛化） | `topics/data.md`，未运行 |
 | 2026-12-25 | 专题：评测（仿真基准、real-to-sim、真机评测、世界模型评测） | `topics/eval.md`，未运行 |
+| 2026-12-25 | 专题：仿真到现实（gap、域随机化、real-to-sim、混合训练） | `topics/sim2real.md`，未运行 |
 | 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
 | 2026-12-25 | 模型：π0 | `models/pi0.md`，基于论文 v4 和 openpi 源码，未运行 |
 | 2026-12-25 | 论文：RT-2 | `papers/2023-rt2.md`，闭源，未运行 |
