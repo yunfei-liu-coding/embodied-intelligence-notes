@@ -13,7 +13,7 @@
 | VLA 模型 | 17 | 17 | 0 |
 | 世界动作模型（WAM） | 20 | 20 | 0 |
 | 世界模型（World Models） | 6 | 6 | 0 |
-| 策略（Policies） | 10 | 7 | 3 |
+| 策略（Policies） | 10 | 8 | 2 |
 | 运动控制（Locomotion） | 3 | 1 | 2 |
 | 潜在动作模型（LAM） | 5 | 0 | 5 |
 | 人类动作预训练（HAP） | 3 | 0 | 3 |
@@ -22,7 +22,7 @@
 | 评测基准与仿真环境 | 11 | 5 | 6 |
 | 物理引擎 | 3 | 1 | 2 |
 | 软件与硬件 | 3 | 2 | 1 |
-| **合计** | **98** | **71** | **27** |
+| **合计** | **98** | **72** | **26** |
 
 ## 建议优先（结合现有路线）
 
@@ -113,7 +113,7 @@
 - [x] **Octo**（2024）：已完成（代码笔记）：[code/octo.md](code/octo.md)
 - [x] **DP3**（2024）：已完成（论文笔记）：[papers/2024-dp3.md](papers/2024-dp3.md) · [论文](https://arxiv.org/abs/2403.03954) · [项目页](https://3d-diffusion-policy.github.io) · [代码](https://github.com/YanjieZe/3D-Diffusion-Policy)
 - [x] **ACT**（2023）：已完成（代码笔记）：[code/act.md](code/act.md)
-- [ ] **RT-1**（2022）：[论文](https://arxiv.org/abs/2212.06817) · [项目页](https://robotics-transformer1.github.io) · [代码](https://github.com/google-research/robotics_transformer)
+- [x] **RT-1**（2022）：已完成（论文笔记）：[papers/2022-rt1.md](papers/2022-rt1.md) · [论文](https://arxiv.org/abs/2212.06817) · [项目页](https://robotics-transformer1.github.io) · [代码](https://github.com/google-research/robotics_transformer)
 - [ ] **PerAct**（2022）：[论文](https://arxiv.org/abs/2209.05451) · [项目页](https://peract.github.io) · [代码](https://github.com/peract/peract)
 - [ ] **DAgger**（2010）：[论文](https://arxiv.org/abs/1011.0686)
 
