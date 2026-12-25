@@ -7,6 +7,7 @@
 | 目录 | 内容 |
 |---|---|
 | `roadmap.md` | 学习路线和进度 |
+| `future.md` | 未来计划：awesome-rua-vla-wam 星标论文/模型/工具待读清单 |
 | `inbox.md` | 收件箱：随手记链接，每周清理 |
 | `resources/` | 参考资源：具身智能、物理 AI、世界模型的知名 GitHub 仓库清单 |
 | `companies/` | 公司分析 |

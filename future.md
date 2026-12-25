@@ -1,0 +1,182 @@
+# 未来计划
+
+这里跟踪准备读、准备写笔记的论文、模型、代码、数据集与工具。清单来自 [DravenALG/awesome-rua-vla-wam](https://github.com/DravenALG/awesome-rua-vla-wam) 中带 **⭐️** 标记的全部条目，抓取自 2026-12-25 的 `main` 分支 README。
+
+- 上游 README 共有 108 条星标记录，跨分类重复的合并后为 **98 项**。
+- 分类沿用上游 README；跨分类条目只列在第一个分类下，并标注"另见"。
+- 标记：`[ ]` 待读/待写；`[x]` 本仓库已有相关笔记，链接指向现有笔记。
+- 学习优先级和动手计划见 [roadmap.md](roadmap.md)。
+
+| 分类 | 条目数 | 已有笔记 | 待办 |
+|---|---:|---:|---:|
+| 机器人智能体（RUA） | 9 | 0 | 9 |
+| VLA 模型 | 17 | 5 | 12 |
+| 世界动作模型（WAM） | 20 | 2 | 18 |
+| 世界模型（World Models） | 6 | 0 | 6 |
+| 策略（Policies） | 10 | 3 | 7 |
+| 运动控制（Locomotion） | 3 | 0 | 3 |
+| 潜在动作模型（LAM） | 5 | 0 | 5 |
+| 人类动作预训练（HAP） | 3 | 0 | 3 |
+| 机器人数据集 | 4 | 1 | 3 |
+| 第一人称人类数据 | 4 | 0 | 4 |
+| 评测基准与仿真环境 | 11 | 2 | 9 |
+| 物理引擎 | 3 | 1 | 2 |
+| 软件与硬件 | 3 | 1 | 2 |
+| **合计** | **98** | **15** | **83** |
+
+## 建议优先（结合现有路线）
+
+- [ ] **π0**（2024）：阶段 1 基础节点，openpi 代码已读，补模型笔记。
+- [ ] **RT-2**（2023）：阶段 1 基础节点，VLA 概念来源。
+- [ ] **Diffusion Policy**（2023）：阶段 1 基础节点，扩散动作头起点。
+- [ ] **π*0.6 / π0.7**：阶段 2 闭源主线后续，读报告即可（与 `models/pi1.md` 一并看）。
+- [ ] **FAST**（2025）：π0 系列动作 tokenizer，和 [动作输出方式](topics/action-output.md) 对照。
+- [ ] **SimpleVLA-RL**（2025）：VLA 强化学习后训练的代表开源实现。
+- [ ] **Cosmos Policy / Fast-WAM / Lingbot-VA**（2026）：WAM 新分支，和 [WAM 概述](topics/wam.md) 对照。
+- [ ] **RoboTwin 2.0 / LIBERO-Plus / RoboCasa**：评测基准，服务阶段 3/4。
+- [ ] **DROID / AgiBot World**：数据集专题缺的两块。
+- [ ] **SONiC**（2025）：GR00T-WholeBodyControl，人形整身控制。
+- [ ] **UMI**（2024）：手持夹爪与数据采集硬件路线。
+
+## 全部条目
+
+### 机器人智能体（RUA）（9）
+
+- [ ] **Code as Policies**（2022）：[论文](https://arxiv.org/abs/2209.07753) · [项目页](https://code-as-policies.github.io) · [代码](https://github.com/google-research/google-research/tree/master/code_as_policies)
+- [ ] **X-Harness**（2026）：[论文](https://arxiv.org/abs/2611.34778) · [项目页](https://google-research.github.io/x-as-policies/) · [代码](https://github.com/google-research/x-as-policies)
+- [ ] **PEAR**（2026）：[论文](https://arxiv.org/abs/2611.18562) · [项目页](https://mit-han-lab.github.io/pear-blog/) · [代码](https://github.com/mit-han-lab/pear)
+- [ ] **ReKep**（2024）：[论文](https://arxiv.org/abs/2409.01652) · [项目页](https://rekep-robot.github.io) · [代码](https://github.com/huangwl18/ReKep)
+- [ ] **VoxPoser**（2023）：[论文](https://arxiv.org/abs/2307.05973) · [项目页](https://voxposer.github.io) · [代码](https://github.com/huangwl18/VoxPoser)
+- [ ] **ProgPrompt**（2022）：[论文](https://arxiv.org/abs/2209.11302) · [项目页](https://progprompt.github.io/) · [代码](https://github.com/NVlabs/progprompt-vh)
+- [ ] **Inner Monologue**（2022）：[论文](https://arxiv.org/abs/2207.05608) · [项目页](https://innermonologue.github.io/)
+- [ ] **SayCan**（2022）：[论文](https://arxiv.org/abs/2204.01691) · [项目页](https://say-can.github.io/) · [代码](https://github.com/google-research/google-research/tree/master/saycan)
+- [ ] **Zero-Shot Planner**（2022）：[论文](https://arxiv.org/abs/2201.07207) · [项目页](https://wenlonghuang.com/language-planner/) · [代码](https://github.com/huangwl18/language-planner)
+
+### VLA 模型（17）
+
+- [ ] **RT-2**（2023）：[论文](https://arxiv.org/abs/2307.15818) · [项目页](https://robotics-transformer2.github.io)
+- [x] **π1**：已完成（模型笔记）：[models/pi1.md](models/pi1.md)
+- [ ] **Xiaomi-Robotics-1**（2026）：[论文](https://arxiv.org/abs/2607.15330) · [项目页](https://robotics.xiaomi.com/xiaomi-robotics-1.html) · [代码](https://github.com/XiaomiRobotics/Xiaomi-Robotics-1)（另见：人类动作预训练）
+- [ ] **MolmoAct2**（2026）：[论文](https://arxiv.org/abs/2605.02881) · [项目页](https://allenai.org/blog/molmoact2) · [代码](https://github.com/allenai/molmoact2)
+- [ ] **π0.7**（2026）：[论文](https://arxiv.org/abs/2604.15483) · [项目页](https://www.pi.website/blog/pi07)
+- [ ] **VLANeXt**（2026）：[论文](https://arxiv.org/abs/2602.18532v2) · [项目页](https://dravenalg.github.io/projects/VLANeXt/#icml-title) · [代码](https://github.com/DravenALG/VLANeXt)
+- [ ] **π*0.6**（2025）：[论文](https://arxiv.org/abs/2511.14759) · [项目页](https://www.pi.website/blog/pistar06)
+- [ ] **SimpleVLA-RL**（2025）：[论文](https://arxiv.org/abs/2509.09674) · [代码](https://github.com/PRIME-RL/SimpleVLA-RL)
+- [x] **SmolVLA**（2025）：已完成（模型笔记）：[models/smolvla.md](models/smolvla.md)
+- [x] **π0.5**（2025）：已完成（模型笔记）：[models/pi05.md](models/pi05.md)
+- [ ] **Gemini Robotics**（2025）：[论文](https://arxiv.org/abs/2503.20020) · [项目页](https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world/)
+- [x] **OpenVLA-OFT**（2025）：已完成（代码笔记）：[code/openvla-oft.md](code/openvla-oft.md)
+- [ ] **FAST**（2025）：[论文](https://arxiv.org/abs/2501.09747) · [项目页](https://www.pi.website/research/fast) · [代码](https://huggingface.co/physical-intelligence/fast/blob/main/processing_action_tokenizer.py)
+- [ ] **π0**（2024）：[代码笔记](code/openpi.md)（openpi 实现），模型笔记待写 · [论文](https://arxiv.org/abs/2410.24164) · [项目页](https://www.pi.website/blog/pi0) · [代码](https://github.com/Physical-Intelligence/openpi)
+- [ ] **TinyVLA**（2024）：[论文](https://arxiv.org/abs/2409.12514) · [项目页](https://tiny-vla.github.io) · [代码](https://github.com/liyaxuanliyaxuan/TinyVLA)
+- [x] **OpenVLA**（2024）：已完成（代码笔记；论文见 [papers/2024-openvla.md](papers/2024-openvla.md)）：[code/openvla.md](code/openvla.md)
+- [ ] **3D-VLA**（2024）：[论文](https://arxiv.org/abs/2403.09631) · [代码](https://github.com/UMass-Embodied-AGI/3D-VLA)
+
+### 世界动作模型（WAM）（20）
+
+- [x] **DreamZero**（2026）：已完成（模型笔记）：[models/dreamzero.md](models/dreamzero.md)
+- [ ] **Cosmos 3**（2026）：[论文](https://arxiv.org/abs/2606.02800) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos3/) · [代码](https://github.com/nvidia/cosmos)（另见：世界模型）
+- [x] **GR00T 2**：已完成（模型笔记）：[models/groot2.md](models/groot2.md)
+- [ ] **Kairos**（2026）：[论文](https://arxiv.org/abs/2606.16533v1) · [代码](https://github.com/DAXIAORobotics/kairos)
+- [ ] **Fast-WAM**（2026）：[论文](https://arxiv.org/abs/2603.16666) · [项目页](https://yuantianyuan01.github.io/FastWAM/) · [代码](https://github.com/yuantianyuan01/FastWAM)
+- [ ] **Cosmos Policy**（2026）：[论文](https://arxiv.org/abs/2601.16163) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/) · [代码](https://github.com/NVlabs/cosmos-policy)
+- [ ] **Lingbot-VA**（2026）：[论文](https://arxiv.org/abs/2601.21998) · [项目页](https://technology.robbyant.com/lingbot-va) · [代码](https://github.com/robbyant/lingbot-va)
+- [ ] **UWM**（2025）：[论文](https://arxiv.org/abs/2504.02792) · [项目页](https://weirdlabuw.github.io/uwm/) · [代码](https://github.com/WEIRDLabUW/unified-world-model)
+- [ ] **UVAM**（2025）：[论文](https://arxiv.org/abs/2503.00200) · [项目页](https://unified-video-action-model.github.io) · [代码](https://github.com/ShuangLI59/unified_video_action)
+- [ ] **GR-1**（2023）：[论文](https://arxiv.org/abs/2312.13139) · [项目页](https://gr1-manipulation.github.io) · [代码](https://github.com/bytedance/GR-1)
+- [ ] **UniPi**（2023）：[论文](https://arxiv.org/abs/2302.00111) · [项目页](https://universal-policy.github.io/unipi/)
+- [ ] **DreamerV3**（2023）：[论文](https://arxiv.org/abs/2301.04104) · [项目页](https://danijar.com/project/dreamerv3/) · [代码](https://github.com/danijar/dreamerv3)
+- [ ] **DayDreamer**（2022）：[论文](https://arxiv.org/abs/2206.14176) · [项目页](https://danijar.com/project/daydreamer/) · [代码](https://github.com/danijar/daydreamer)
+- [ ] **Diffusers**（2022）：[论文](https://arxiv.org/abs/2205.09991) · [项目页](https://diffusion-planning.github.io) · [代码](https://github.com/jannerm/diffuser)
+- [ ] **DreamerV2**（2020）：[论文](https://arxiv.org/abs/2010.02193) · [项目页](https://danijar.com/project/dreamerv2/) · [代码](https://github.com/danijar/dreamerv2)
+- [ ] **SimPLe**（2019）：[论文](https://arxiv.org/abs/1903.00374) · [项目页](https://sites.google.com/view/modelbasedrlatari/home) · [代码](https://github.com/tensorflow/tensor2tensor/tree/master/tensor2tensor/rl)
+- [ ] **Dreamer**（2019）：[论文](https://arxiv.org/abs/1912.01603) · [项目页](https://danijar.com/project/dreamer/) · [代码](https://github.com/google-research/dreamer)
+- [ ] **PlaNet**（2018）：[论文](https://arxiv.org/abs/1811.04551) · [项目页](https://danijar.com/project/planet/) · [代码](https://github.com/google-research/planet)
+- [ ] **World Models**（2018）：[论文](https://arxiv.org/abs/1803.10122) · [项目页](https://worldmodels.github.io) · [代码](https://github.com/hardmaru/WorldModelsExperiments)
+- [ ] **Dyna**
+
+### 世界模型（World Models）（6）
+
+- [ ] **MUNDO**（2026）：[论文](https://arxiv.org/abs/2611.37932) · [项目页](https://mundo-world-model.github.io/) · [代码](https://github.com/Luo-Yihang/Mundo)
+- [ ] **Puffin-World**（2026）：[论文](https://arxiv.org/abs/2609.04196) · [项目页](https://kangliao929.github.io/projects/puffin-world/) · [代码](https://github.com/KangLiao929/Puffin/tree/main/Puffin-World)
+- [ ] **DreamDojo**（2026）：[论文](https://arxiv.org/abs/2602.06949) · [项目页](https://dreamdojo-world.github.io) · [代码](https://github.com/NVIDIA/DreamDojo)（另见：潜在动作模型）
+- [ ] **Cosmos**（2025）：[论文](https://arxiv.org/abs/2501.03575) · [项目页](https://research.nvidia.com/labs/cosmos-lab/cosmos-predict1/) · [代码](https://github.com/nvidia-cosmos/cosmos-predict1)
+- [ ] **Genie**（2024）：[论文](https://arxiv.org/abs/2402.15391) · [项目页](https://sites.google.com/view/genie-2024/)（另见：潜在动作模型）
+- [ ] **ACVP**（2015）：[论文](https://arxiv.org/abs/1507.08750) · [项目页](https://junhyuk.com/publication/2015_action_conditional/) · [代码](https://github.com/junhyukoh/nips2015-action-conditional-video-prediction)
+
+### 策略（Policies）（10）
+
+- [ ] **Diffusion Policy**（2023）：见 [ACT 笔记](code/act.md) 的 act-plus-plus Diffusion Policy 分支，论文笔记待写 · [论文](https://arxiv.org/abs/2303.04137) · [项目页](https://diffusion-policy.cs.columbia.edu) · [代码](https://github.com/real-stanford/diffusion_policy)
+- [ ] **Data Scaling Laws in Imitation Learning for Robotic Manipulation**（2024）：[论文](https://arxiv.org/abs/2410.18647) · [项目页](https://data-scaling-laws.github.io/) · [代码](https://github.com/Fanqi-Lin/Data-Scaling-Laws)
+- [x] **RDT-1B**（2024）：已完成（代码笔记）：[code/rdt.md](code/rdt.md)
+- [ ] **HPT**（2024）：[论文](https://arxiv.org/abs/2409.20537) · [代码](https://github.com/liruiw/hpt)
+- [x] **Octo**（2024）：已完成（代码笔记）：[code/octo.md](code/octo.md)
+- [ ] **DP3**（2024）：[论文](https://arxiv.org/abs/2403.03954) · [项目页](https://3d-diffusion-policy.github.io) · [代码](https://github.com/YanjieZe/3D-Diffusion-Policy)
+- [x] **ACT**（2023）：已完成（代码笔记）：[code/act.md](code/act.md)
+- [ ] **RT-1**（2022）：[论文](https://arxiv.org/abs/2212.06817) · [项目页](https://robotics-transformer1.github.io) · [代码](https://github.com/google-research/robotics_transformer)
+- [ ] **PerAct**（2022）：[论文](https://arxiv.org/abs/2209.05451) · [项目页](https://peract.github.io) · [代码](https://github.com/peract/peract)
+- [ ] **DAgger**（2010）：[论文](https://arxiv.org/abs/1011.0686)
+
+### 运动控制（Locomotion）（3）
+
+- [ ] **SuperMimic**（2026）：[论文](https://arxiv.org/abs/2610.28480) · [项目页](https://supermimic.github.io/) · [代码](https://github.com/HybridRobotics/supermimic)
+- [ ] **SONIC**（2025）：[论文](https://arxiv.org/abs/2511.07820) · [项目页](https://nvlabs.github.io/GEAR-SONIC/) · [代码](https://github.com/NVlabs/GR00T-WholeBodyControl)
+- [ ] **DeepMimic**（2018）：[论文](https://arxiv.org/abs/1804.02717) · [项目页](https://xbpeng.github.io/projects/DeepMimic/index.html) · [代码](https://github.com/xbpeng/DeepMimic)
+
+### 潜在动作模型（LAM）（5）
+
+- [ ] **LAPA**（2024）：[论文](https://arxiv.org/abs/2410.11758) · [项目页](https://latentactionpretraining.github.io) · [代码](https://github.com/LatentActionPretraining/LAPA)
+- [ ] **LARA**（2026）：[论文](https://arxiv.org/abs/2606.07100) · [项目页](https://lmy1001.github.io/ICML26_LARA/) · [代码](https://github.com/lmy1001/LARA)
+- [ ] **Learning Latent Action World Models In The Wild**（2026）：[论文](https://arxiv.org/abs/2601.05230)
+- [ ] **GR00T N1**（2025）：见 [Isaac-GR00T 代码笔记](code/isaac-groot.md)（仓库 main 为 N1.7），N1 单独笔记待写 · [论文](https://arxiv.org/abs/2503.14734) · [项目页](https://research.nvidia.com/labs/lpr/publication/gr00tn1_2025/) · [代码](https://github.com/NVIDIA/Isaac-GR00T/tree/n1-release)
+- [ ] **LAPO**（2023）：[论文](https://arxiv.org/abs/2312.10812) · [代码](https://github.com/schmidtdominik/LAPO)
+
+### 人类动作预训练（HAP）（3）
+
+- [ ] **Egoscale**（2026）：[论文](https://arxiv.org/abs/2602.16710) · [项目页](https://research.nvidia.com/labs/gear/egoscale/)
+- [ ] **Emergence of Human to Robot Transfer in Vision-Language-Action Models**（2025）：[论文](https://arxiv.org/abs/2512.22414) · [项目页](https://www.pi.website/research/human_to_robot)
+- [ ] **EgoVLA**（2025）：[论文](https://arxiv.org/abs/2507.12440) · [项目页](https://rchalyang.github.io/EgoVLA/) · [代码](https://github.com/RchalYang/EgoVLA_Release)
+
+### 机器人数据集（4）
+
+- [ ] **ABC-130k**（2026）：[论文](https://arxiv.org/abs/2606.27375) · [项目页](https://abc.bot) · [代码](https://github.com/amazon-far/abc)
+- [ ] **AgiBot World**（2025）：[论文](https://arxiv.org/abs/2503.06669) · [项目页](https://agibot-world.com) · [代码](https://github.com/OpenDriveLab/AgiBot-World)
+- [ ] **DROID**（2024）：[论文](https://arxiv.org/abs/2403.12945) · [项目页](https://droid-dataset.github.io) · [代码](https://github.com/droid-dataset/droid)
+- [x] **Open X-Embodiment**（2023）：已完成（数据集笔记）：[datasets/open-x-embodiment.md](datasets/open-x-embodiment.md)
+
+### 第一人称人类数据（4）
+
+- [ ] **Open-AoE**（2026）：[论文](https://arxiv.org/abs/2607.14183) · [代码](https://github.com/ant-research/Open-AoE)
+- [ ] **EgoDex**（2025）：[论文](https://arxiv.org/abs/2505.11709) · [项目页](https://machinelearning.apple.com/research/egodex-learning-dexterous-manipulation) · [代码](https://github.com/apple-aiml-research/ml-egodex)
+- [ ] **Ego4D**（2021）：[论文](https://arxiv.org/abs/2110.07058) · [项目页](https://ego4d-data.org) · [代码](https://github.com/facebookresearch/Ego4d)
+- [ ] **Something-Something v2**（2017）：[论文](https://arxiv.org/abs/1706.04261) · [项目页](https://www.qualcomm.com/developer/software/something-something-v-2-dataset)
+
+### 评测基准与仿真环境（11）
+
+- [ ] **RoboLab**（2026）：[论文](https://arxiv.org/abs/2604.09860) · [项目页](https://research.nvidia.com/labs/srl/projects/robolab/) · [代码](https://github.com/NVLabs/RoboLab)
+- [ ] **WorldArena**（2026）：[论文](https://arxiv.org/abs/2602.08971) · [项目页](https://worldarena.github.io/) · [代码](https://github.com/worldarena/WorldArena)
+- [ ] **LIBERO-Plus**（2025）：[论文](https://arxiv.org/abs/2510.13626) · [项目页](https://sylvestf.github.io/LIBERO-plus/) · [代码](https://github.com/sylvestf/LIBERO-plus)
+- [ ] **RoboArena**（2025）：[论文](https://arxiv.org/abs/2506.18123) · [项目页](https://robo-arena.github.io) · [代码](https://github.com/robo-arena/roboarena)
+- [ ] **RoboTwin 2.0**（2025）：[论文](https://arxiv.org/abs/2506.18088) · [项目页](https://robotwin-platform.github.io/) · [代码](https://github.com/robotwin-Platform/robotwin)
+- [ ] **RoboCasa**（2024）：[论文](https://arxiv.org/abs/2406.02523) · [项目页](https://robocasa.ai/docs/build/html/v0.2/introduction/overview.html) · [代码](https://github.com/robocasa/robocasa/tree/v0.2)
+- [x] **SimplerEnv**（2024）：已完成（代码笔记）：[code/simpler-env.md](code/simpler-env.md)
+- [x] **LIBERO**（2023）：已完成（数据集笔记）：[datasets/libero.md](datasets/libero.md)
+- [ ] **CALVIN**（2021）：[论文](https://arxiv.org/abs/2112.03227) · [项目页](http://calvin.cs.uni-freiburg.de) · [代码](https://github.com/mees/calvin)
+- [ ] **SAPIEN**（2020）：[论文](https://arxiv.org/abs/2003.08515) · [项目页](https://sapien.hillbot.ai/) · [代码](https://github.com/haosulab/SAPIEN)
+- [ ] **RLBench**（2019）：[论文](https://arxiv.org/abs/1909.12271) · [项目页](https://sites.google.com/view/rlbench) · [代码](https://github.com/stepjam/RLBench)
+
+### 物理引擎（3）
+
+- [ ] **PhysX**：[项目页](https://developer.nvidia.com/physx-sdk) · [代码](https://github.com/NVIDIA-Omniverse/PhysX)
+- [x] **MuJoCo**：已完成（代码笔记）：[code/mujoco.md](code/mujoco.md)
+- [ ] **PyBullet**：[项目页](https://pybullet.org/) · [代码](https://github.com/bulletphysics/bullet3)
+
+### 软件与硬件（3）
+
+- [ ] **ROS**：[项目页](https://www.ros.org) · [代码](https://github.com/ros/ros_comm)
+- [ ] **UMI**（2024）：[论文](https://arxiv.org/abs/2402.10329) · [项目页](https://umi-gripper.github.io) · [代码](https://github.com/real-stanford/universal_manipulation_interface)
+- [x] **ALOHA**（2023）：已完成（相关：ACT / ALOHA 代码笔记）：[code/act.md](code/act.md)
+
+## 来源
+
+- [DravenALG/awesome-rua-vla-wam](https://github.com/DravenALG/awesome-rua-vla-wam)（README 抓取日期 2026-12-25）

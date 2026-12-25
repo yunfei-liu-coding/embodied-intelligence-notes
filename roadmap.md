@@ -101,6 +101,10 @@
 - [ ] 写一篇开源 VLA 选型对比：显存、延迟、微调成本、许可证。
 - [ ] 写一篇公司技术路线对比，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。
 
+## 未来计划
+
+- [future.md](future.md)：来自 [awesome-rua-vla-wam](https://github.com/DravenALG/awesome-rua-vla-wam) 全部星标条目的待读/待写清单（98 项，按 RUA / VLA / WAM / 世界模型 / 策略 / 运动控制 / LAM / HAP / 数据集 / 基准 / 引擎分类）。
+
 ## 进度记录
 
 | 日期 | 完成内容 | 备注 |
