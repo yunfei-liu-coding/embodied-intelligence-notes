@@ -82,7 +82,7 @@
 - [x] [OpenVLA-OFT](code/openvla-oft.md)
 - [x] [Isaac-GR00T](code/isaac-groot.md)
 - [x] [Octo](code/octo.md)
-- [ ] robosuite
+- [x] [robosuite](code/robosuite.md)
 - [ ] ACT / act-plus-plus
 - [ ] SimplerEnv
 - [ ] vla-evaluation-harness
