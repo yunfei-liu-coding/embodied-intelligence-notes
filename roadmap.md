@@ -154,3 +154,4 @@
 | 2026-12-25 | 模型：Cosmos 3 | `models/cosmos3.md`，未运行 |
 | 2026-12-25 | 模型：Kairos | `models/kairos.md`，未运行 |
 | 2026-12-25 | 模型：UWM | `models/uwm.md`，未运行 |
+| 2026-12-25 | 模型：UVAM（UVA） | `models/uvam.md`，未运行 |
