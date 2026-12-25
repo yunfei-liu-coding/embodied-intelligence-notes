@@ -134,7 +134,7 @@ NVIDIA 的 DreamZero 让一个视频扩散 Transformer 同时预测未来的视�
 | PAD | NeurIPS 2024 | 预测和动作联合去噪 |
 | VideoVLA | NeurIPS 2025 | 视频生成模型作为可泛化的操作策略 |
 | UWM | RSS 2025 | 视频和动作联合扩散预训练 |
-| Cosmos Policy | 2026 | NVIDIA，把 Cosmos-Predict2-2B 视频模型微调为策略 |
+| [Cosmos Policy](../models/cosmos-policy.md) | 2026 | NVIDIA，把 Cosmos-Predict2-2B 视频模型微调为策略 |
 | DreamZero | 2026-02 | NVIDIA，WAM 这一方向的起点 |
 | GigaWorld-Policy | 2026 | 以动作为中心的世界动作模型 |
 | X-WAM | 2026 | 从视频先验出发的四维世界动作建模，采用异步去噪 |
@@ -234,6 +234,7 @@ WAM 需要同时学习状态变化、动作的作用和直观物理。综述总�
 ## 待写的单篇笔记
 
 - [x] [DreamZero](../models/dreamzero.md)
+- [x] [Cosmos Policy](../models/cosmos-policy.md)
 - [ ] OpenWAM
 - [x] [GR00T 2](../models/groot2.md)
 - [ ] DreamFree
