@@ -28,10 +28,10 @@ updated: 2026-12-26
 | **世界模型**（World Model） | 学习环境动力学 `p(o' \| o, a)` 或其在潜空间的表示 | 是 | 不一定 | DreamDojo、Cosmos、DreamerV3、TD-MPC2、DINO-WM、V-JEPA 2、Genie |
 | **WAM**（World Action Model） | 联合预测未来观测和动作 `p(o', a \| o, l)`，并作为策略 | 是 | 是 | [DreamZero](../models/dreamzero.md)、[GR00T 2](../models/groot2.md)、[Cosmos Policy](../models/cosmos-policy.md)、[LingBot-VA](../models/lingbot-va.md)、[Fast-WAM](../models/fast-wam.md) |
 | **VLA**（Vision-Language-Action） | 根据观测和语言直接输出动作 `p(a \| o, l)` | 通常不显式预测 | 是 | [π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[OpenVLA](../papers/2024-openvla.md)、[SmolVLA](../models/smolvla.md)、[GR00T N1](../models/gr00t-n1.md) |
-| **JEPA**（Joint-Embedding Predictive Architecture） | 在特征/表示空间做预测，不生成像素 | 是（潜空间） | 不一定（可接规划器或动作头） | V-JEPA 2、DINO-WM、LeWM、INTACT |
+| **JEPA**（Joint-Embedding Predictive Architecture） | 在特征/表示空间做预测，不生成像素 | 是（潜空间） | 不一定（可接规划器或动作头） | V-JEPA 2、DINO-WM、LeWM、INTACT；带动作头的 LeWAM、JEPA Dots |
 | **视频生成 / 世界模拟器** | 以视频扩散/自回归生成未来画面，可带文本或动作条件 | 是（像素/视频） | 不一定 | Sora 类视频模型、Wan、Veo、Cosmos-Predict、Genie、DreamDojo |
 
-> 说明：WAM 和 VLA 的定义引用综述 arXiv:2605.12090 及 [WAM 概述](wam.md)；VLA 的“不显式预测未来”指部署时通常不生成未来视频，不代表训练时不能用未来预测作为辅助目标。
+> 说明：WAM 和 VLA 的定义引用综述 arXiv:2605.12090 及 [WAM 概述](wam.md)；VLA 的“不显式预测未来”指部署时通常不生成未来视频，不代表训练时不能用未来预测作为辅助目标。JEPA 是预测架构/训练目标，本身不等于 WAM；是否算 WAM 要看它是否把潜空间未来预测与动作生成联合成策略，见下文对 LeWAM、JEPA Dots 的讨论。
 
 ### 2）三个判断维度
 
@@ -49,7 +49,8 @@ updated: 2026-12-26
 |---|---|---|---|---|
 | 视频生成模型 | 是（通常无动作条件） | 否 | 否 | 不一定是世界模型，更不是 WAM |
 | 动作条件视频世界模型 | 是 | 否 | 外部使用 | 世界模型/模拟器，不是策略 |
-| JEPA | 是（潜空间） | 通常否 | 规划器或动作头使用 | 世界模型/规划基础，不是 WAM（除非联合动作头且未来进入策略） |
+| JEPA（纯世界模型） | 是（潜空间） | 通常否 | 外部规划器使用 | 潜空间世界模型/规划基础，不是 WAM（如 DINO-WM、LeWM） |
+| JEPA 式 WAM | 是（潜空间） | 是（动作头/流匹配） | 规划模式使用未来；直接模式未来预测塑造共享表示 | 边界案例/JEPA 式 WAM（LeWAM、JEPA Dots） |
 | VLA | 否/仅训练 | 是 | 否 | 策略，不是 WAM |
 | WAM（DreamZero 等） | 是 | 是 | 是 | WAM |
 | Fast-WAM / π1 式训练 | 仅训练时预测 | 是 | 否（推理时不用未来） | 边界案例：训练有世界建模目标，推理更像带世界先验的 VLA |
@@ -81,13 +82,13 @@ updated: 2026-12-26
 
 1. **WAM ⊂ 世界模型**（从建模目标看，它预测未来）；但**世界模型 ≢ WAM**（大部分世界模型不输出动作）。
 2. **WAM 和 VLA 是“策略”的两个分支**：VLA 是“感知-语言→动作”，WAM 是“感知-语言→（未来, 动作）”。两者都可以部署成 S1 策略。
-3. **JEPA 和视频生成是世界模型的两种“未来表示”**：JEPA 在潜空间预测，视频生成在像素/视频空间预测；它们都可以被用作规划、数据生成或评测，不必然成为 WAM。
+3. **JEPA 和视频生成是世界模型的两种“未来表示”**：JEPA 在潜空间预测，视频生成在像素/视频空间预测；它们都可以被用作规划、数据生成或评测，不必然成为 WAM。但 2026 年的 LeWAM、JEPA Dots 等把 JEPA 潜空间预测与动作头/流匹配策略联合训练，形成了 JEPA 式世界动作模型，因此“JEPA 不是 WAM”只对纯 JEPA 世界模型成立。
 
 ## 三、边界判定：一个工作是不是 WAM
 
 结合综述的判定标准和 Fast-WAM/DreamFree 等新工作，可以按顺序问五个问题：
 
-1. **它是否直接输出机器人动作？** 不输出（如 DreamDojo、WorldArena、DINO-WM）就不是 WAM，除非外面套一个策略且未来预测仍属于同一模型。
+1. **它是否直接输出机器人动作？** 不输出（如 DreamDojo、WorldArena、DINO-WM）就不是 WAM，除非外面套一个策略且未来预测仍属于同一模型；自带动作头、同时联合训练潜空间未来预测的 JEPA 变体（LeWAM、JEPA Dots）进入边界案例讨论。
 2. **它是否预测未来状态/观测？** 只在动作上做行为克隆、没有未来预测的 VLA 不是 WAM。
 3. **未来预测是在策略内部，还是外挂/辅助？** 综述的硬标准：**未来状态的预测必须是策略的一部分，而不只是外挂的辅助模块或外部模拟器**。
 4. **训练和推理时未来怎么用？** 
@@ -116,6 +117,14 @@ updated: 2026-12-26
 - 它们有显式的潜空间世界模型，并在想象中训练 actor（Dreamer）或用 MPC 规划（TD-MPC2）；动作策略和世界模型通常是分开的模块（或 actor 共享表示但推理时不由世界模型直接生成动作）。
 - 它们一般不被叫作 WAM，但在 [System 0/1/2](system-0-1-2.md) 语境里，世界模型+规划器可以承担 S2 的一部分。WAM 与它们的关系是：**WAM 把“预测未来”和“输出动作”收紧到同一个生成过程/模型里**。
 
+**LeWAM / JEPA Dots：JEPA 式 WAM 的边界**
+
+- JEPA 是训练目标和架构，不是模型角色。纯 JEPA 世界模型（V-JEPA 2、DINO-WM、LeWM，以及 INTACT 的预测器部分）只学潜空间动态，动作由外部搜索或规划器得到；但这不意味着 JEPA 永远不能输出动作。
+- **LeWAM**（2026-10，两篇同名工作）：① UCSD 版（[arXiv:2610.12818](https://arxiv.org/abs/2610.12818)）把下一潜状态预测、动作流匹配和 SIGReg 联合在一个模型里，共享编码器 + Mixture-of-Transformers；同一个模型既能直接执行策略，也能用学到的潜动态评估候选动作做规划。10 个模拟任务平均 93.5% vs LeWM 50.9%，接触丰富任务 28.6%→89.7%，长程任务 10.9%→46.2%，规划快 32.3 倍。② NVIDIA 版（[arXiv:2610.12407](https://arxiv.org/abs/2610.12407)）在无解码器 JEPA 潜空间上训练双向 Transformer，同时做前向、反向、逆动力学和策略预测，并把 MPC 搜索放到流匹配策略的噪声空间，在“想象的状态”里评估候选，避免直接在原始动作空间搜索时利用动力学误差。
+- **JEPA Dots**（2026-11，[arXiv:2611.24062](https://arxiv.org/abs/2611.24062)；Dots 2 为 [arXiv:2612.36972](https://arxiv.org/abs/2612.36972)）：双潜空间把动力学表征与语言条件的任务表征分开，动作由流匹配策略生成，世界预测分支用掩码注意力屏蔽语言影响；39.1M 参数在 LIBERO 40 个已训练任务上总体 84.9%。据媒体报道，其推理时直接生成动作，世界预测分支不参与动作规划，更接近“训练期联合世界建模 + 推理期直接出动作”的边界案例。
+- 判定：LeWAM 被作者定位为端到端世界动作模型，在规划模式下未来潜预测直接用于动作选择；JEPA Dots 属于世界-动作联合建模，但推理时是否用世界预测取决于用法。二者都不能用“JEPA 不直接输出动作”来概括；按三维度判定，它们属于 **JEPA 式 WAM 或边界案例**。纯 JEPA 世界模型（不带动作头、由外部规划器使用）仍然不是 WAM。
+- 工程建议：如果只要表征或规划器，V-JEPA 2/DINO-WM/LeWM/INTACT 这类分离式模块边界更清楚；如果想让一个模型同时提供世界模型和快速策略，可看 LeWAM/JEPA Dots，但要注意它们的数据、动作标注和任务覆盖仍有限，且 LeWAM 有两篇同名工作，引用时需区分 arXiv 编号。
+
 **DreamDojo / Cosmos / Genie**：
 
 - 它们是世界模型/世界模拟器，常被用作数据引擎、策略评测器或遥操作环境；不直接输出机器人策略（DreamDojo 用 latent action 适配不同本体，可做策略评估和在线规划研究）。
@@ -137,7 +146,8 @@ updated: 2026-12-26
 | [Cosmos](../models/cosmos.md) / [Cosmos 3](../models/cosmos3.md) | 世界基础模型 | 视频/物理世界生成 | 是 | 否 | 世界模拟器/数据与评测基础 |
 | [Genie](../models/genie.md) | 交互式世界模型 | 可交互视频 | 是 | 否 | 世界模拟器/环境 |
 | [DreamerV3](../papers/2023-dreamerv3.md) / [DayDreamer](../papers/2022-daydreamer.md) | 潜空间世界模型 + actor | 潜状态/奖励/价值 | 想象中 rollout | actor 单独输出 | RL 世界模型/策略 |
-| [JEPA 概述](jepa.md)（V-JEPA 2、DINO-WM、LeWM） | 潜空间世界模型 | 特征表示 | 潜空间 rollout | 规划器/搜索 | 世界模型/规划器 |
+| [JEPA 概述](jepa.md)（V-JEPA 2、DINO-WM、LeWM、INTACT） | 潜空间世界模型 | 特征表示 | 潜空间 rollout | 规划器/搜索或动作头 | 世界模型/规划器（纯 JEPA） |
+| [LeWAM](https://arxiv.org/abs/2610.12818) / [JEPA Dots](https://arxiv.org/abs/2611.24062) | JEPA 式世界动作模型 | 潜空间未来表示 + 动作（流匹配） | 规划模式是（潜空间）；直接模式否 | 是 | S1 策略 / S1-S2 边界案例 |
 | [UniPi](../models/unipi.md) / [GR-1](../models/gr1.md) / [UWM](../models/uwm.md) | 早期视频-动作模型 | 视频/联合扩散 | 是 | 视方法 | WAM 前身或早期形态 |
 
 ## 五、和 System 0/1/2 的关系
@@ -196,18 +206,18 @@ updated: 2026-12-26
 | 做长程任务/子目标生成 | WAM + 子目标/世界模型（π0.7 类思路）、Dreamer/MPC 类规划 | 只有端到端 VLA 且无高层规划 |
 | 做数据引擎/合成数据 | DreamDojo、Cosmos、Genie 类世界模型 + IDM 提动作 | 把 WAM 当纯数据生成器（它不是为此优化的） |
 | 做策略评测/世界模型评测 | WorldArena 及各功能维度；仿真+真机 | 只看视觉指标或单看成功率 |
-| 做 JEPA/潜空间研究 | V-JEPA 2、DINO-WM、LeWM、INTACT | 把 JEPA 当成 WAM（它不直接输出动作） |
+| 做 JEPA/潜空间研究 | V-JEPA 2、DINO-WM、LeWM、INTACT；需要动作头时看 LeWAM、JEPA Dots | 把不带动作头的纯 JEPA 世界模型当成 WAM，或反过来以为 JEPA 一定不能输出动作 |
 | 做 RL 控制 | DreamerV3/TD-MPC2 类潜空间世界模型 + actor/MPC | 直接用大视频 WAM 做 1 kHz 控制 |
 
 ## 七、常见误区
 
-- **“WAM = 世界模型”**：WAM 是世界模型的分支；DreamDojo、WorldArena、JEPA 都是世界模型相关，但不是 WAM。
+- **“WAM = 世界模型”**：WAM 是世界模型的分支；DreamDojo、WorldArena 和多数 JEPA 世界模型是世界模型相关，但不是 WAM。带动作头并与潜空间未来预测联合训练的 JEPA 式模型（LeWAM、JEPA Dots）属于边界案例，要单独判断。
 - **“能生成视频就是世界模型”**：没有动作条件化、不能响应机器人动作的视频模型只是视频生成器；动作条件视频模型更接近世界模拟器，但仍不自动是 WAM。
 - **“VLA 加未来预测损失就是 WAM”**：如果未来预测只是辅助目标、不进入策略，按综述定义不算 WAM；它属于“带世界建模辅助目标的 VLA”。
 - **“WAM 推理时必须生成视频”**：Fast-WAM、DreamFree、π1 说明训练期世界建模和推理期想象可以拆开；是否必须想象未来是开放问题。
 - **“WAM 是 S2”或“WAM 是 S1”**：WAM 常横跨 S1/S2；部署时通常还要异步、缓存或蒸馏；S0 仍然是独立的全身控制器。
 - **“视频画质高 = 策略强”**：WorldArena 的感知-功能差距（EWMScore 与动作规划相关性仅 r=0.360）说明并非如此。
-- **“JEPA 是 WAM 的一种”**：JEPA 是表示空间的世界模型/训练方法，通常不直接输出动作，也没有把动作与未来联合生成；它可以给 WAM 或 VLA 提供表示和规划基础。
+- **“JEPA 是 WAM 的一种”或“JEPA 一定不是 WAM”**：两种说法都把架构和角色混在一起。JEPA 本身是在表示空间预测的架构/训练目标；纯 JEPA 世界模型（V-JEPA 2、DINO-WM、LeWM 等）通常不直接输出动作，不是 WAM，可以作为 WAM 或 VLA 的表示和规划基础。但 JEPA 式世界动作模型（LeWAM、JEPA Dots）把潜空间未来预测与动作头/流匹配策略联合训练，可按三维度归入 JEPA 式 WAM 或边界案例。
 - **“级联式 WAM 一定比联合式差”**：级联式可复用成熟视频模型、模块可替换；联合式更紧耦合但训练/算力成本高。孰优取决于任务、延迟和可用视频先验。
 
 ## 相关笔记
@@ -230,5 +240,5 @@ updated: 2026-12-26
 - DreamDojo 论文：[DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949)，v1 2026-02-06
 - WorldArena 论文：[WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models](https://arxiv.org/abs/2602.08971)，v1 2026-02-09
 - π1 技术报告：*π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control*，2026-12-16（本仓库笔记 [π1](../models/pi1.md)）
-- JEPA 相关：V-JEPA 2（2025-06）、DINO-WM、LeWM、INTACT 等，见 [JEPA 概述](jepa.md) 及其实验来源
+- JEPA 相关：V-JEPA 2（2025-06）、DINO-WM、LeWM、INTACT 等，见 [JEPA 概述](jepa.md) 及其实验来源；JEPA 式世界动作模型：[LeWAM (UCSD)](https://arxiv.org/abs/2610.12818)、[LeWAM (NVIDIA)](https://arxiv.org/abs/2610.12407)、[JEPA Dots](https://arxiv.org/abs/2611.24062)、[JEPA Dots 2](https://arxiv.org/abs/2612.36972)
 - 本仓库相关笔记：[WAM 概述](wam.md)、[System 0/1/2](system-0-1-2.md)、[DreamZero](../models/dreamzero.md)、[Fast-WAM](../models/fast-wam.md)、[LingBot-VA](../models/lingbot-va.md)、[Cosmos Policy](../models/cosmos-policy.md)、[DreamDojo](../models/dreamdojo.md)、[WorldArena](../datasets/worldarena.md)
