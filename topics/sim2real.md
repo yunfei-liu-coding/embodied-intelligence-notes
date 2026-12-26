@@ -2,7 +2,7 @@
 type: topic
 tags: [sim2real, real2sim, domain-randomization, sim-real, evaluation, manipulation, locomotion, overview]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 仿真到现实（Sim-to-Real / Real-to-Sim）：差距、手段与可信度
@@ -150,7 +150,7 @@ updated: 2026-12-25
 - 仿真环境与数据集：[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2](../datasets/robotwin-2.md)、[ABC-130K](../datasets/abc-130k.md)、[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)、[RoboLab](../datasets/robolab.md)、[SAPIEN](../datasets/sapien.md)、[UMI](../datasets/umi.md)
 - 代码与框架：[SimplerEnv](../code/simpler-env.md)、[ManiSkill](../code/maniskill.md)、[Isaac Lab](../code/isaac-lab.md)、[legged_gym](../code/legged-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)、[robosuite](../code/robosuite.md)、[MuJoCo](../code/mujoco.md)、[PhysX](../code/physx.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)
 - 论文与模型：[HPT](../papers/2024-hpt.md)、[GR00T N1](../models/gr00t-n1.md)、[SuperMimic](../papers/2026-supermimic.md)、[DayDreamer](../papers/2022-daydreamer.md)、[SimpleVLA-RL](../papers/2025-simplevla-rl.md)
-- 其他专题：[评测](eval.md)、[数据](data.md)、[WAM 概述](wam.md)
+- 其他专题：[评测](eval.md)、[数据](data.md)、[WAM 概述](wam.md)、[软件基础设施 2026 更新](infrastructure.md)、[控制与机器人学基础](control-foundations.md)
 
 ## 来源
 

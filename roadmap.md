@@ -72,6 +72,11 @@
 - [x] [**灵巧操作与双臂**](topics/dexterous-bimanual.md)：任务、手型与平台、真机/人类/合成数据、方法与评测口径。
 - [x] [**人形机器人**](topics/humanoid.md)：全身控制、数据、平台与评测。
 - [x] [**世界模型和 WAM 的关系**](topics/world-model-wam.md)：在 [WAM 概述](topics/wam.md) 基础上细化。
+- [x] [**硬件与传感器**](topics/hardware.md)：深度相机、力觉、触觉（含 2026 触觉基础模型 FTP-1/𝒩₀）、数采硬件与厂商生态（据 Embodied-AI-Guide 硬件篇整理）。
+- [x] [**控制与机器人学基础**](topics/control-foundations.md)：PID/LQR/MPC/阻抗、FK/IK、SLAM、ROS 2、WBC 入门路径与动作重定向（据 Embodied-AI-Guide 控制篇整理）。
+- [x] [**软件基础设施 2026 更新**](topics/infrastructure.md)：Newton / MuJoCo Warp / mjlab 物理后端洗牌、2026 新基准与数据集、LeRobot / XPolicyLab 工具链（据 Embodied-AI-Guide 基础设施篇整理）。
+
+入门导读与资源：[Embodied-AI-Guide 导读](resources/embodied-ai-guide.md)（术语速查、按背景学习路线、新人 FAQ、社区/会议/论文列表/趋势报告）。
 
 ## 阶段 5：读源码
 
@@ -215,3 +220,4 @@
 | 2026-12-26 | RUA 待写单篇：OpenRUA、uni-robot-agent、Fast-RUA；基准：RoboDojo、RoboWild | `papers/2026-openrua.md`、`papers/2026-uni-robot-agent.md`、`papers/2026-fast-rua.md`、`datasets/robodojo.md`、`datasets/robowild.md`，均未运行 |
 | 2026-12-26 | 国内具身智能公司笔记：智平方、银河通用、星海图、千寻智能、自变量、星动纪元、它石智航、优必选、加速进化 | `companies/`，基于公开报道与公司披露，未实地调研 |
 | 2026-12-26 | 国内具身智能公司笔记：傅利叶、众擎机器人、云深处、小鹏机器人、松延动力、逐际动力、越疆科技、优艾智合 | `companies/`，含 IPO/招股书媒体转述与第三方份额，未实地调研 |
+| 2026-12-26 | 整理 Embodied-AI-Guide：硬件与传感器、控制与机器人学基础、软件基础设施 2026 更新三篇专题 + 导读与社区资源 | `topics/hardware.md`、`topics/control-foundations.md`、`topics/infrastructure.md`、`resources/embodied-ai-guide.md`，仅整理公开资料，未实测 |

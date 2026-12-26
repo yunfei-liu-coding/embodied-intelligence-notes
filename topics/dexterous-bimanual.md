@@ -2,7 +2,7 @@
 type: topic
 tags: [dexterous, bimanual, manipulation, hand, tactile, teleoperation, human-video, overview]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 灵巧操作与双臂：任务、手型、数据与方法
@@ -175,7 +175,7 @@ updated: 2026-12-25
 - 人类第一人称：[EgoDex](../datasets/egodex.md)、[Open-AoE](../datasets/open-aoe.md)、[Ego4D](../datasets/ego4d.md)
 - 模型与论文：[EgoScale](../models/egoscale.md)、[GR00T 2](../models/groot2.md)、[GR00T N1](../models/gr00t-n1.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)、[π\*0.6](../models/pistar06.md)、[Gemini Robotics](../papers/2025-gemini-robotics.md)、[MolmoAct 2](../models/molmoact2.md)、[DAgger](../papers/2010-dagger.md)、[LAPA](../models/lapa.md)、[DreamDojo](../models/dreamdojo.md)
 - 代码与引擎：[LeRobot](../code/lerobot.md)、[ManiSkill](../code/maniskill.md)、[MuJoCo](../code/mujoco.md)
-- 其他专题：[数据](data.md)、[评测](eval.md)、[仿真到现实](sim2real.md)、[VLA 概述](vla.md)、[WAM 概述](wam.md)
+- 其他专题：[数据](data.md)、[评测](eval.md)、[仿真到现实](sim2real.md)、[VLA 概述](vla.md)、[WAM 概述](wam.md)、[硬件与传感器](hardware.md)（视触觉/电子皮肤与触觉基础模型）
 
 ## 来源
 

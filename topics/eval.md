@@ -2,7 +2,7 @@
 type: topic
 tags: [evaluation, benchmark, simulation, real-to-sim, libero, simpler-env, roboarena, worldarena, overview]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 具身智能的评测：仿真基准、real-to-sim、真机评测与世界模型评测
@@ -220,7 +220,7 @@ ABC 的 **ABC-Eval** 是较好的样板：>100 小时真机评测日志 + 固定
 - 基准与仿真：[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)、[CALVIN](../datasets/calvin.md)、[RLBench](../datasets/rlbench.md)、[RoboLab](../datasets/robolab.md)、[RoboArena](../datasets/roboarena.md)、[WorldArena](../datasets/worldarena.md)、[SAPIEN](../datasets/sapien.md)、[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2](../datasets/robotwin-2.md)
 - 评测工具与代码：[SimplerEnv](../code/simpler-env.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)、[robosuite](../code/robosuite.md)、[ManiSkill](../code/maniskill.md)
 - 论文与模型：[OpenVLA](../papers/2024-openvla.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[PerAct](../papers/2022-peract.md)、[ABC-130K](../datasets/abc-130k.md)
-- 其他专题：[数据](data.md)、[VLA 概述](vla.md)、[VLA 的动作输出方式](action-output.md)、[WAM 概述](wam.md)
+- 其他专题：[数据](data.md)、[VLA 概述](vla.md)、[VLA 的动作输出方式](action-output.md)、[WAM 概述](wam.md)、[软件基础设施 2026 更新](infrastructure.md)
 
 ## 来源
 

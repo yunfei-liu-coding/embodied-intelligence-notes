@@ -195,7 +195,7 @@ updated: 2026-12-26
 
 ## 相关笔记
 
-- 专题：[System 0/1/2 三层架构](system-0-1-2.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[WAM 概述](wam.md)、[世界模型与 WAM 的关系](world-model-wam.md)、[仿真到现实](sim2real.md)、[评测](eval.md)、[数据](data.md)
+- 专题：[System 0/1/2 三层架构](system-0-1-2.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[WAM 概述](wam.md)、[世界模型与 WAM 的关系](world-model-wam.md)、[仿真到现实](sim2real.md)、[评测](eval.md)、[数据](data.md)、[控制与机器人学基础](control-foundations.md)、[硬件与传感器](hardware.md)
 - 模型：[SONIC](../models/sonic.md)、[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[DreamZero](../models/dreamzero.md)、[DreamDojo](../models/dreamdojo.md)、[π1](../models/pi1.md)
 - 数据集/基准：[AgiBot World](../datasets/agibot-world.md)、[ABC-130K](../datasets/abc-130k.md)、[EgoDex](../datasets/egodex.md)、[WorldArena](../datasets/worldarena.md)、[RoboCasa](../datasets/robocasa.md)
 - 代码/引擎：[Isaac Lab](../code/isaac-lab.md)、[MuJoCo](../code/mujoco.md)、[legged_gym](../code/legged-gym.md)、[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)

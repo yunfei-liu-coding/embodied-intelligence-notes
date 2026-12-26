@@ -14,7 +14,7 @@
 
 | 仓库 | Stars | 说明 |
 |---|---:|---|
-| [TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide) | 17317 | 中文具身智能技术指南，入门优先看；可参考其术语速查表、按背景学习路线、新人 FAQ，以及 `topics/` 下的 hardware（传感器/触觉/数采硬件）、control（控制基础/WBC/动作重定向）、infrastructure（仿真器/基准/数据集与 2026 物理后端变化）、algorithm（VLA 2026 进展/导航/具身+X）四个专题（2026-12-25 查看） |
+| [TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide) | 17317 | 中文具身智能技术指南，入门优先看；已整理成本仓库 [导读与社区资源](embodied-ai-guide.md) 及三篇专题：[硬件与传感器](../topics/hardware.md)、[控制与机器人学基础](../topics/control-foundations.md)、[软件基础设施 2026 更新](../topics/infrastructure.md)（2026-12-26 查看） |
 | [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) | 3657 | A curated list of state-of-the-art research in embodied AI, focusing on vision-language-ac… |
 | [knightnemo/Awesome-World-Models](https://github.com/knightnemo/Awesome-World-Models) | 3577 | A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource … |
 | [Octoday-Hub/Embodied-AI](https://github.com/Octoday-Hub/Embodied-AI) | 3399 | 「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。 |

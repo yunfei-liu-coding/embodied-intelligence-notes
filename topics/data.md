@@ -2,7 +2,7 @@
 type: topic
 tags: [data, dataset, teleoperation, data-collection, mixture, scaling-law, cross-embodiment, overview]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 具身智能的数据：采集、遥操作、清洗混合与跨本体泛化
@@ -168,7 +168,7 @@ updated: 2026-12-25
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[OpenVLA](../papers/2024-openvla.md)、[RT-1](../papers/2022-rt1.md)、[DAgger](../papers/2010-dagger.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 模型：[EgoScale](../models/egoscale.md)、[GR00T N1](../models/gr00t-n1.md)、[LAPA](../models/lapa.md)
 - 代码与工具：[LeRobot](../code/lerobot.md)
-- 其他专题：[VLA 概述](vla.md)、[VLA 的动作输出方式](action-output.md)、[WAM 概述](wam.md)
+- 其他专题：[VLA 概述](vla.md)、[VLA 的动作输出方式](action-output.md)、[WAM 概述](wam.md)、[硬件与传感器](hardware.md)（数采硬件与传感器选型）、[软件基础设施 2026 更新](infrastructure.md)
 
 ## 来源
 
