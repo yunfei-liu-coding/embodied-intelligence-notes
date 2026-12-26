@@ -243,9 +243,9 @@
 
 | 仓库 | Stars | 说明 |
 |---|---:|---|
-| [facebookresearch/habitat-sim](https://github.com/facebookresearch/habitat-sim) | 3847 | A flexible, high-performance 3D simulator for Embodied AI research. |
+| [facebookresearch/habitat-sim](https://github.com/facebookresearch/habitat-sim) | 3847 | A flexible, high-performance 3D simulator for Embodied AI research；笔记见 [Habitat-Sim](../datasets/habitat-sim.md)（2026-12-26 整理） |
 | [OpenDriveLab/AgiBot-World](https://github.com/OpenDriveLab/AgiBot-World) | 3240 | 智元开源的大规模真机数据集和 GO-1 模型代码 |
-| [facebookresearch/habitat-lab](https://github.com/facebookresearch/habitat-lab) | 3212 | 具身智能训练框架，配合 habitat-sim |
+| [facebookresearch/habitat-lab](https://github.com/facebookresearch/habitat-lab) | 3212 | 具身智能训练框架，配合 habitat-sim；笔记见 [Habitat-Lab](../datasets/habitat-lab.md)（2026-12-26 整理） |
 | [RoboTwin-Platform/RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) | 3151 | 双臂操作合成数据与评测基准 |
 | [ARISE-Initiative/robosuite](https://github.com/ARISE-Initiative/robosuite) | 2769 | 模块化机器人操作仿真框架 |
 | [Lifelong-Robot-Learning/LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) | 2646 | 机器人终身学习基准，VLA 论文常用的评测集 |

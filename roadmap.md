@@ -221,3 +221,4 @@
 | 2026-12-26 | 国内具身智能公司笔记：智平方、银河通用、星海图、千寻智能、自变量、星动纪元、它石智航、优必选、加速进化 | `companies/`，基于公开报道与公司披露，未实地调研 |
 | 2026-12-26 | 国内具身智能公司笔记：傅利叶、众擎机器人、云深处、小鹏机器人、松延动力、逐际动力、越疆科技、优艾智合 | `companies/`，含 IPO/招股书媒体转述与第三方份额，未实地调研 |
 | 2026-12-26 | 整理 Embodied-AI-Guide：硬件与传感器、控制与机器人学基础、软件基础设施 2026 更新三篇专题 + 导读与社区资源 | `topics/hardware.md`、`topics/control-foundations.md`、`topics/infrastructure.md`、`resources/embodied-ai-guide.md`，仅整理公开资料，未实测 |
+| 2026-12-26 | 补齐数据集/仿真器：Habitat-Sim、Habitat-Lab | `datasets/habitat-sim.md`、`datasets/habitat-lab.md`，按模板整理，未安装运行；注明 Meta 在 v0.3.4 后停止官方维护、habitat-sim 已归档 |
