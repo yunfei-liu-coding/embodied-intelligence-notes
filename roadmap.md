@@ -61,6 +61,7 @@
 - [x] [WAM 概述](topics/wam.md)
 - [x] [RUA 概述](topics/rua.md)
 - [x] [JEPA 概述](topics/jepa.md)
+- [x] [System 0/1/2 三层架构](topics/system-0-1-2.md)
 
 待写，按价值排序：
 
@@ -69,8 +70,8 @@
 - [x] [**评测**](topics/eval.md)：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
 - [x] [**仿真到现实**](topics/sim2real.md)：四条通道、gap 来源、域随机化/real-to-sim/延迟匹配/混合训练与可信度。
 - [x] [**灵巧操作与双臂**](topics/dexterous-bimanual.md)：任务、手型与平台、真机/人类/合成数据、方法与评测口径。
-- [ ] **人形机器人**。
-- [ ] **世界模型和 WAM 的关系**：在 [WAM 概述](topics/wam.md) 基础上细化。
+- [x] [**人形机器人**](topics/humanoid.md)：全身控制、数据、平台与评测。
+- [x] [**世界模型和 WAM 的关系**](topics/world-model-wam.md)：在 [WAM 概述](topics/wam.md) 基础上细化。
 
 ## 阶段 5：读源码
 
@@ -92,8 +93,8 @@
 - [x] [unitree_rl_gym](code/unitree-rl-gym.md)
 - [x] [unitree_rl_lab](code/unitree-rl-lab.md)
 - [x] [ManiSkill](code/maniskill.md)
-- [ ] DreamZero
-- [ ] LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
+- [x] [DreamZero](code/dreamzero.md)
+- [x] [LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿](code/lerobot-deep.md)
 
 ## 阶段 6：输出
 
@@ -208,3 +209,6 @@
 | 2026-12-25 | 物理引擎：NVIDIA PhysX | `code/physx.md`，未运行 |
 | 2026-12-25 | 物理引擎：PyBullet | `code/pybullet.md`，未运行 |
 | 2026-12-25 | 软件：ROS / ROS 2 | `code/ros.md`，未运行 |
+| 2026-12-26 | 专题：System 0/1/2 三层架构（三条来源、代表系统、层间接口、选型） | `topics/system-0-1-2.md`，调研文档 |
+| 2026-12-26 | 专题：人形机器人、世界模型与 WAM 的关系 | `topics/humanoid.md`、`topics/world-model-wam.md`，均未运行 |
+| 2026-12-26 | 代码：DreamZero、LeRobot 深度阅读（v3 数据集、processor、RTC 延迟补偿） | `code/dreamzero.md`、`code/lerobot-deep.md`，均只读源码/文档 |

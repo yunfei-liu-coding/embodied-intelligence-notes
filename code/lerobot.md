@@ -13,6 +13,8 @@ Hugging Face 的机器人学习库（PyTorch，Apache-2.0）。本次阅读的�
 
 本篇内容来自阅读源码和文档。2026-12-25 在本机（Apple M4 Pro，MPS）跑通了 SmolVLA 的 200 步冒烟微调和离线单帧推理，实测记录和踩坑见 [SmolVLA 笔记](../models/smolvla.md)。
 
+数据集 v3 格式、processor 流水线、`lerobot-rollout` 的同步/RTC 延迟补偿，另见深入篇 [LeRobot 深度阅读](lerobot-deep.md)。
+
 ## 解决什么问题
 
 LeRobot 把机器人学习的四个环节放进同一个框架：
@@ -214,8 +216,8 @@ ACT 的显存占用约 2–6 GB，属于官方分类里最轻的一档。
 
 ## 相关笔记
 
-- 模型：[SmolVLA](../models/smolvla.md)；π0、GR00T（笔记待写）
-- 代码：[ACT / act-plus-plus](act.md)（LeRobot 中 ACT、Diffusion Policy 的原始实现）
+- 模型：[SmolVLA](../models/smolvla.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)
+- 代码：[ACT / act-plus-plus](act.md)（LeRobot 中 ACT、Diffusion Policy 的原始实现）、[LeRobot 深度阅读](lerobot-deep.md)、[DreamZero](dreamzero.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 公司：Hugging Face（笔记待写）
 

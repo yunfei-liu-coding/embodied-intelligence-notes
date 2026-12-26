@@ -234,9 +234,9 @@ NVIDIA 技术博客称，DreamZero 在 2026 年 4 月的 RoboArena 排行榜上�
 
 - 公司：[英伟达](../companies/nvidia.md)
 - 论文：[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)，2026-02-17；[项目页](https://dreamzero0.github.io/)
-- 代码：[dreamzero0/dreamzero](https://github.com/dreamzero0/dreamzero)
-- 数据集：DROID（笔记待写）；自采的智元 G1 数据（论文称将开源）
-- 方向概述：[WAM 概述](../topics/wam.md)
+- 代码：[dreamzero0/dreamzero](https://github.com/dreamzero0/dreamzero)；本仓库代码笔记 [code/dreamzero.md](../code/dreamzero.md)
+- 数据集：[DROID](../datasets/droid.md)；自采的智元 G1 数据（论文称将开源）
+- 方向概述：[WAM 概述](../topics/wam.md)、[世界模型与 WAM 的关系](../topics/world-model-wam.md)
 - 模型：[GR00T 2](groot2.md)，基于同一研究路线；[π0.5](pi05.md)，论文中的对比基线
 
 ## 来源
