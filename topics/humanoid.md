@@ -106,7 +106,10 @@ updated: 2026-12-26
 | **小鹏 IRON** | 2026-09 产线启用；2026-11 科技日 | 官方：全身 76 DoF、单手 21 DoF、超过 1,500 个触点、核心区域触觉覆盖率 >80%；3 颗图灵 AI 芯片、有效算力 2,250 TOPS | 图灵具身智能架构：S2 认知决策、S1 运动策略、S0 实时执行，与硬件打通；VLA 3.0 / IRON VLM | 2026-08 机器人业务融资超 9 亿美元、投后估值超 63 亿美元；计划 2026 年底规模量产、2027-01 硬件量产、2027 Q1 门店导购 | 官方新闻口径；量产时间和实际可靠性仍需观察 |
 | **宇树 Unitree** | G1 2024；H2 2026 | G1 常用于研究（29 DoF）；H2 约 1.82 m、68 kg、31 DoF（公司笔记）；H2 Plus 与 NVIDIA 合作，配 Sharpa Wave 触觉手 + Jetson AGX Thor | UnifoLM-WMA-0 / VLA-0 / WLA-1.0（6B，64 任务：54 桌面 + 10 全身）；开源 RL/仿真仓库 | 2026-08 科创板上市；2025 年人形出货 5,500+ 台；2026 H1 约 5,900 台（SAG 经媒体转述） | 详见 [宇树](../companies/unitree.md) |
 | **智元 AgiBot** | 2026 | 远征 A2/A3/A3 Ultra（全尺寸双足）、灵犀 X2（轻量双足）、精灵 G2（轮式双臂）、酷拓四足 | GO-1（ViLLA）、GO-2（异步双系统，LIBERO 98.5%，媒体口径）、GO-3 Preview、GE 系列世界动作模型 | 2026 H1 出货 9,700 台、份额约 44%（SAG）；精灵 G2 在龙旗 3C 产线 7×24 双班 | 详见 [智元](../companies/agibot.md)；参数以官网为准 |
-| 其他 | — | 优必选 Walker S2/S3、傅利叶 GR-3、1X NEO、Agility Digit、Boston Dynamics Atlas、小米 CyberOne 等 | — | 各有工业/家庭/科研试点 | 本页未逐一核实参数，读公司材料时注意口径 |
+| **优必选 UBTech** | Walker S2：2025-07；U1：2026-06 | Walker S2：52 DoF、176 cm、73 kg、15 kg 负载、2 m/s、3 分钟热插拔换电；U1：88 DoF、消费级超仿生人形 | Thinker（公司称开源）、Thinker-VLM/VLA、Thinker-WM、群脑网络 2.0 + Co-Agent | 2025 年全尺寸人形销量 1,079 台、收入 8.2 亿元；2026 Q3 全球出货份额 19.8% | 详见 [优必选](../companies/ubtech.md)；参数和销量以年报/公司披露为准 |
+| 其他 | — | 傅利叶 GR-3、1X NEO、Agility Digit、Boston Dynamics Atlas、小米 CyberOne 等 | — | 各有工业/家庭/科研试点 | 本页未逐一核实参数，读公司材料时注意口径 |
+
+国内其他具身智能公司单篇（2026-12-26 新增）：[银河通用](../companies/galbot.md)、[星海图](../companies/galaxea.md)、[智平方](../companies/ai2-robotics.md)、[千寻智能](../companies/spirit-ai.md)、[自变量机器人](../companies/x-square.md)、[星动纪元](../companies/robotera.md)、[它石智航](../companies/tars.md)、[加速进化](../companies/booster-robotics.md)、[傅利叶](../companies/fourier.md)、[众擎机器人](../companies/engineai.md)、[云深处](../companies/deep-robotics.md)、[小鹏机器人](../companies/xpeng-robotics.md)、[松延动力](../companies/noetix.md)、[逐际动力](../companies/limx-dynamics.md)、[越疆科技](../companies/dobot.md)、[优艾智合](../companies/youibot.md)。
 
 **平台侧的三个判断**：
 

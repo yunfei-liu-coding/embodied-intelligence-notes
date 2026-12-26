@@ -100,7 +100,7 @@
 
 - [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
 - [ ] 写一篇开源 VLA 选型对比：显存、延迟、微调成本、许可证。
-- [ ] 写一篇公司技术路线对比，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。
+- [ ] 写一篇公司技术路线对比，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。国内补充：[银河通用](companies/galbot.md)、[星海图](companies/galaxea.md)、[智平方](companies/ai2-robotics.md)、[千寻智能](companies/spirit-ai.md)、[自变量机器人](companies/x-square.md)、[星动纪元](companies/robotera.md)、[它石智航](companies/tars.md)、[优必选](companies/ubtech.md)、[加速进化](companies/booster-robotics.md)、[傅利叶](companies/fourier.md)、[众擎机器人](companies/engineai.md)、[云深处](companies/deep-robotics.md)、[小鹏机器人](companies/xpeng-robotics.md)、[松延动力](companies/noetix.md)、[逐际动力](companies/limx-dynamics.md)、[越疆科技](companies/dobot.md)、[优艾智合](companies/youibot.md)。
 
 ## 未来计划
 
@@ -213,3 +213,5 @@
 | 2026-12-26 | 专题：人形机器人、世界模型与 WAM 的关系 | `topics/humanoid.md`、`topics/world-model-wam.md`，均未运行 |
 | 2026-12-26 | 代码：DreamZero、LeRobot 深度阅读（v3 数据集、processor、RTC 延迟补偿） | `code/dreamzero.md`、`code/lerobot-deep.md`，均只读源码/文档 |
 | 2026-12-26 | RUA 待写单篇：OpenRUA、uni-robot-agent、Fast-RUA；基准：RoboDojo、RoboWild | `papers/2026-openrua.md`、`papers/2026-uni-robot-agent.md`、`papers/2026-fast-rua.md`、`datasets/robodojo.md`、`datasets/robowild.md`，均未运行 |
+| 2026-12-26 | 国内具身智能公司笔记：智平方、银河通用、星海图、千寻智能、自变量、星动纪元、它石智航、优必选、加速进化 | `companies/`，基于公开报道与公司披露，未实地调研 |
+| 2026-12-26 | 国内具身智能公司笔记：傅利叶、众擎机器人、云深处、小鹏机器人、松延动力、逐际动力、越疆科技、优艾智合 | `companies/`，含 IPO/招股书媒体转述与第三方份额，未实地调研 |
