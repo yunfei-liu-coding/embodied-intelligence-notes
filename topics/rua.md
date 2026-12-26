@@ -2,7 +2,7 @@
 type: topic
 tags: [agent, vlm, overview, tool-use, closed-source]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # RUA（Robot-Use Agent）概述
@@ -91,10 +91,10 @@ Harness 决定模型能看到什么、能做什么。uni-robot-agent 把系统�
 
 | 工作 | 时间 | 要点 |
 |---|---|---|
-| OpenRUA | 2026-10 | 把 ROS 2 的文档和终端交给编程智能体，让它自己写程序读取传感器、请求动作、检查结果 |
-| uni-robot-agent | 2026-11 | 统一、模块化的 Harness，开源，支持仿真和真机 |
-| PEAR | 2026-11 | 用强化学习提升开源模型的机器人使用能力 |
-| Fast-RUA | 2026-12 | 基于 Qwen 27B 模型，调用三维感知工具，训练模型做简短推理 |
+| [OpenRUA](../papers/2026-openrua.md) | 2026-10 | 把 ROS 2 的文档和终端交给编程智能体，让它自己写程序读取传感器、请求动作、检查结果 |
+| [uni-robot-agent](../papers/2026-uni-robot-agent.md) | 2026-11 | 统一、模块化的 Harness，开源，支持仿真和真机 |
+| [PEAR](../papers/2026-pear.md) | 2026-11 | 用强化学习提升开源模型的机器人使用能力 |
+| [Fast-RUA](../papers/2026-fast-rua.md) | 2026-12 | 基于 Qwen 27B 模型，调用三维感知工具，训练模型做简短推理 |
 
 ### 成绩
 
@@ -137,22 +137,26 @@ Harness 决定模型能看到什么、能做什么。uni-robot-agent 把系统�
 
 - 随笔：Robot-Use Agents（Phillip Isola，MIT，2026-09）
 - 综述：[Robot-Use Agent 综述：从操作电脑到控制机器人](https://damodev.csdn.net/6b2364e3e5f4ca4eff9898ef.html)（2026-12-17）
-- 论文：[uni-robot-agent](https://arxiv.org/abs/2611.01560)；[Fast-RUA](https://arxiv.org/abs/2612.06021)
-- 代码：[uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent)；[RoboWild](https://github.com/xlang-ai/RoboWild)
-- 基准：[RoboWild 项目页](https://robowild.xlang.ai/)
+- 论文：[OpenRUA](https://arxiv.org/abs/2610.02459)；[uni-robot-agent](https://arxiv.org/abs/2611.01560)；[Fast-RUA](https://arxiv.org/abs/2612.06021)
+- 代码：[OpenRUA](https://github.com/terminalworld/OpenRUA)；[uni-robot-agent](https://github.com/Open-RUA/uni-robot-agent)；[Fast-RUA](https://github.com/roboterax/Fast-RUA)；[RoboWild](https://github.com/xlang-ai/RoboWild)
+- 基准：[RoboDojo 项目页](https://robodojo-benchmark.com/)；[RoboWild 项目页](https://robowild.xlang.ai/)
 
 ## 待写的单篇笔记
 
-- [ ] OpenRUA
-- [ ] uni-robot-agent
-- [ ] Fast-RUA
-- [ ] RoboDojo、RoboWild 基准
+- [x] [OpenRUA](../papers/2026-openrua.md)
+- [x] [uni-robot-agent](../papers/2026-uni-robot-agent.md)
+- [x] [Fast-RUA](../papers/2026-fast-rua.md)
+- [x] [RoboDojo 基准](../datasets/robodojo.md)
+- [x] [RoboWild 基准](../datasets/robowild.md)
 
 ## 来源
 
 - Hermit_Rabbit：[Robot-Use Agent 综述：从操作电脑到控制机器人](https://damodev.csdn.net/6b2364e3e5f4ca4eff9898ef.html)，2026-12-17
-- OpenRUA：[Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://openrua.ai/uni-robot-agent)，2026-11-03
-- arXiv:2612.06021（Fast-RUA），2026-12-03
+- OpenRUA：[OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies](https://arxiv.org/abs/2610.02459)，arXiv:2610.02459，2026-10-01；代码/文档：[github.com/terminalworld/OpenRUA](https://github.com/terminalworld/OpenRUA)、[openrua.sh](https://openrua.sh/)
+- uni-robot-agent：[Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/abs/2611.01560)，arXiv:2611.01560，2026-11-03；项目页：[openrua.ai/uni-robot-agent](https://openrua.ai/uni-robot-agent)
+- arXiv:2612.06021（Fast-RUA），2026-12-03；项目页：[roboterax.github.io/Fast-RUA](https://roboterax.github.io/Fast-RUA/)
+- RoboDojo：[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434)，arXiv:2607.04434，2026-07-08；项目页：[robodojo-benchmark.com](https://robodojo-benchmark.com/)
+- RoboWild：[ROBOWILD: Can Frontier Models Generalize to Robot Use in the Wild?](https://robowild.xlang.ai/)，XLANG Lab，2026-12；项目页：[robowild.xlang.ai](https://robowild.xlang.ai/)
 - 机器之心：[具身智能进入 Agentic Robotics 时代？清华、伯克利开源统一 RUA 框架](https://eu.36kr.com/zh/p/4065250996048773)，2026-11-12
 - 新智元：[前沿模型的 Robot-Use，成功率仅 13%！离真正可用还有多远？](https://hub.baai.ac.cn/view/60263)，2026-12-02
 - 中国指挥与控制学会：[大模型进展专栏第三十八期](http://www.c2.org.cn/h-nd-3509.html)，2026-11-24

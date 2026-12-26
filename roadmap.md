@@ -212,3 +212,4 @@
 | 2026-12-26 | 专题：System 0/1/2 三层架构（三条来源、代表系统、层间接口、选型） | `topics/system-0-1-2.md`，调研文档 |
 | 2026-12-26 | 专题：人形机器人、世界模型与 WAM 的关系 | `topics/humanoid.md`、`topics/world-model-wam.md`，均未运行 |
 | 2026-12-26 | 代码：DreamZero、LeRobot 深度阅读（v3 数据集、processor、RTC 延迟补偿） | `code/dreamzero.md`、`code/lerobot-deep.md`，均只读源码/文档 |
+| 2026-12-26 | RUA 待写单篇：OpenRUA、uni-robot-agent、Fast-RUA；基准：RoboDojo、RoboWild | `papers/2026-openrua.md`、`papers/2026-uni-robot-agent.md`、`papers/2026-fast-rua.md`、`datasets/robodojo.md`、`datasets/robowild.md`，均未运行 |
