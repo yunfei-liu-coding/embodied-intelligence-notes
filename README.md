@@ -9,7 +9,7 @@
 | `roadmap.md` | 学习路线和进度 |
 | `future.md` | 未来计划：awesome-rua-vla-wam 星标论文/模型/工具待读清单 |
 | `inbox.md` | 收件箱：随手记链接，每周清理 |
-| `resources/` | 参考资源：具身智能、物理 AI、世界模型的知名 GitHub 仓库清单；[Embodied-AI-Guide 导读与社区资源](resources/embodied-ai-guide.md) |
+| `resources/` | 参考资源：具身智能、物理 AI、世界模型的知名 GitHub 仓库清单；[Embodied-AI-Guide 导读与社区资源](resources/embodied-ai-guide.md)；[具身智能/物理 AI 入门宣传参考资料清单](resources/embodied-ai-promo-references.md)（151 份，含 [Excel 表格](resources/embodied-ai-promo-references.xlsx)） |
 | `companies/` | 公司分析 |
 | `papers/` | 论文笔记 |
 | `models/` | 模型分析 |
