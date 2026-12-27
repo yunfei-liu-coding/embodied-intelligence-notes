@@ -137,6 +137,8 @@ MTT S5000 + KUAE 集群、MT Lambda（Lambda-Sim / Lab、MuJoCo-Warp-MUSA、Newt
 
 ## 参考资料
 
+> 以下条目的原文正文（抓取所得纯文本）已按编号保存在 [promo-originals/index.md](promo-originals/index.md) 中，可在对应分类目录下按 `R###` 查找。
+
 ### NVIDIA
 
 | 材料 | 类型 | 时间 | 可用点 |
