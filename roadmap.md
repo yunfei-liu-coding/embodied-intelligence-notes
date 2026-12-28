@@ -105,7 +105,7 @@
 
 - [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
 - [ ] 写一篇开源 VLA 选型对比：显存、延迟、微调成本、许可证。
-- [ ] 写一篇公司技术路线对比，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。国内补充：[银河通用](companies/galbot.md)、[星海图](companies/galaxea.md)、[智平方](companies/ai2-robotics.md)、[千寻智能](companies/spirit-ai.md)、[自变量机器人](companies/x-square.md)、[星动纪元](companies/robotera.md)、[它石智航](companies/tars.md)、[优必选](companies/ubtech.md)、[加速进化](companies/booster-robotics.md)、[傅利叶](companies/fourier.md)、[众擎机器人](companies/engineai.md)、[云深处](companies/deep-robotics.md)、[小鹏机器人](companies/xpeng-robotics.md)、[松延动力](companies/noetix.md)、[逐际动力](companies/limx-dynamics.md)、[越疆科技](companies/dobot.md)、[优艾智合](companies/youibot.md)。
+- [x] [**公司技术路线对比**](topics/company-routes.md)，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。国内补充：[银河通用](companies/galbot.md)、[星海图](companies/galaxea.md)、[智平方](companies/ai2-robotics.md)、[千寻智能](companies/spirit-ai.md)、[自变量机器人](companies/x-square.md)、[星动纪元](companies/robotera.md)、[它石智航](companies/tars.md)、[优必选](companies/ubtech.md)、[加速进化](companies/booster-robotics.md)、[傅利叶](companies/fourier.md)、[众擎机器人](companies/engineai.md)、[云深处](companies/deep-robotics.md)、[小鹏机器人](companies/xpeng-robotics.md)、[松延动力](companies/noetix.md)、[逐际动力](companies/limx-dynamics.md)、[越疆科技](companies/dobot.md)、[优艾智合](companies/youibot.md)。
 
 ## 未来计划
 
@@ -222,3 +222,4 @@
 | 2026-12-26 | 国内具身智能公司笔记：傅利叶、众擎机器人、云深处、小鹏机器人、松延动力、逐际动力、越疆科技、优艾智合 | `companies/`，含 IPO/招股书媒体转述与第三方份额，未实地调研 |
 | 2026-12-26 | 整理 Embodied-AI-Guide：硬件与传感器、控制与机器人学基础、软件基础设施 2026 更新三篇专题 + 导读与社区资源 | `topics/hardware.md`、`topics/control-foundations.md`、`topics/infrastructure.md`、`resources/embodied-ai-guide.md`，仅整理公开资料，未实测 |
 | 2026-12-26 | 补齐数据集/仿真器：Habitat-Sim、Habitat-Lab | `datasets/habitat-sim.md`、`datasets/habitat-lab.md`，按模板整理，未安装运行；注明 Meta 在 v0.3.4 后停止官方维护、habitat-sim 已归档 |
+| 2026-12-28 | 专题：公司技术路线对比（21 家公司模型/数据/开源/落地对比） | `topics/company-routes.md`，基于公司笔记与公开口径，未实地调研 |
