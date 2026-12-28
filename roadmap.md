@@ -105,7 +105,7 @@
 
 - [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
 - [x] [**开源 VLA 选型对比**](topics/开源VLA选型对比.md)：显存、延迟、微调成本、许可证。
-- [x] [**公司技术路线对比**](topics/公司技术路线对比.md)，已有公司笔记：[Physical Intelligence](companies/物理智能.md)、[NVIDIA](companies/英伟达.md)、[宇树](companies/宇树科技.md)、[智元](companies/智元机器人.md)。国内补充：[银河通用](companies/银河通用.md)、[星海图](companies/星海图.md)、[智平方](companies/智平方.md)、[千寻智能](companies/千寻智能.md)、[自变量机器人](companies/自变量机器人.md)、[星动纪元](companies/星动纪元.md)、[它石智航](companies/它石智航.md)、[优必选](companies/优必选.md)、[加速进化](companies/加速进化.md)、[傅利叶](companies/傅利叶.md)、[众擎机器人](companies/众擎机器人.md)、[云深处](companies/云深处.md)、[小鹏机器人](companies/小鹏机器人.md)、[松延动力](companies/松延动力.md)、[逐际动力](companies/逐际动力.md)、[越疆科技](companies/越疆科技.md)、[优艾智合](companies/优艾智合.md)。国内创业公司补充：[乐聚智能](companies/乐聚智能.md)、[星尘智能](companies/星尘智能.md)、[开普勒](companies/开普勒机器人.md)、[原力灵机](companies/原力灵机.md)、[灵初智能](companies/灵初智能.md)、[穹彻智能](companies/穹彻智能.md)、[维他动力](companies/维他动力.md)、[灵心巧手](companies/灵心巧手.md)、[戴盟机器人](companies/戴盟机器人.md)、[帕西尼感知](companies/帕西尼感知.md)。
+- [x] [**公司技术路线对比**](topics/公司技术路线对比.md)，已有公司笔记：[Physical Intelligence](companies/物理智能.md)、[NVIDIA](companies/英伟达.md)、[宇树](companies/宇树科技.md)、[智元](companies/智元机器人.md)。国内补充：[银河通用](companies/银河通用.md)、[星海图](companies/星海图.md)、[智平方](companies/智平方.md)、[千寻智能](companies/千寻智能.md)、[自变量机器人](companies/自变量机器人.md)、[星动纪元](companies/星动纪元.md)、[它石智航](companies/它石智航.md)、[优必选](companies/优必选.md)、[加速进化](companies/加速进化.md)、[傅利叶](companies/傅利叶.md)、[众擎机器人](companies/众擎机器人.md)、[云深处](companies/云深处.md)、[小鹏机器人](companies/小鹏机器人.md)、[松延动力](companies/松延动力.md)、[逐际动力](companies/逐际动力.md)、[越疆科技](companies/越疆科技.md)、[优艾智合](companies/优艾智合.md)。国内创业公司补充：[乐聚智能](companies/乐聚智能.md)、[星尘智能](companies/星尘智能.md)、[开普勒](companies/开普勒机器人.md)、[原力灵机](companies/原力灵机.md)、[灵初智能](companies/灵初智能.md)、[穹彻智能](companies/穹彻智能.md)、[维他动力](companies/维他动力.md)、[灵心巧手](companies/灵心巧手.md)、[戴盟机器人](companies/戴盟机器人.md)、[帕西尼感知](companies/帕西尼感知.md)。2026-12-28 按行业榜单补充：[璇玑动力](companies/璇玑动力.md)、[具微科技](companies/具微科技.md)、[鹿明机器人](companies/鹿明机器人.md)、[非夕科技](companies/非夕科技.md)、[临界点](companies/临界点.md)、[擎朗智能](companies/擎朗智能.md)、[微亿智造](companies/微亿智造.md)、[Sharpa](companies/Sharpa.md)。
 
 ## 未来计划
 
@@ -225,3 +225,4 @@
 | 2026-12-28 | 专题：公司技术路线对比（21 家公司模型/数据/开源/落地对比） | `topics/公司技术路线对比.md`，基于公司笔记与公开口径，未实地调研 |
 | 2026-12-28 | 专题：开源 VLA 选型对比（显存、延迟、微调成本、许可证） | `topics/开源VLA选型对比.md`，基于模型/代码/评测笔记整理，未系统运行 |
 | 2026-12-28 | 国内具身智能创业公司笔记（新增 10 家）：乐聚智能、星尘智能、开普勒、原力灵机、灵初智能、穹彻智能、维他动力、灵心巧手、戴盟机器人、帕西尼感知；公司技术路线对比同步扩充至 31 家 | `companies/`、`topics/公司技术路线对比.md`，基于公开报道、公司官网/公告与媒体转述，未实地调研 |
+| 2026-12-28 | 按具身智能榜单/独角兽榜补充 8 家公司笔记：璇玑动力、具微科技、鹿明机器人、非夕科技、临界点、擎朗智能、微亿智造、Sharpa；公司技术路线对比扩充至 39 家 | `companies/`、`topics/公司技术路线对比.md`，基于 2026 年企业榜、IT桔子/钛媒体榜单及公开报道，未实地调研 |
