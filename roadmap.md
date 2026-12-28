@@ -105,7 +105,7 @@
 
 - [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
 - [x] [**开源 VLA 选型对比**](topics/vla-selection.md)：显存、延迟、微调成本、许可证。
-- [x] [**公司技术路线对比**](topics/company-routes.md)，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。国内补充：[银河通用](companies/galbot.md)、[星海图](companies/galaxea.md)、[智平方](companies/ai2-robotics.md)、[千寻智能](companies/spirit-ai.md)、[自变量机器人](companies/x-square.md)、[星动纪元](companies/robotera.md)、[它石智航](companies/tars.md)、[优必选](companies/ubtech.md)、[加速进化](companies/booster-robotics.md)、[傅利叶](companies/fourier.md)、[众擎机器人](companies/engineai.md)、[云深处](companies/deep-robotics.md)、[小鹏机器人](companies/xpeng-robotics.md)、[松延动力](companies/noetix.md)、[逐际动力](companies/limx-dynamics.md)、[越疆科技](companies/dobot.md)、[优艾智合](companies/youibot.md)。
+- [x] [**公司技术路线对比**](topics/company-routes.md)，已有公司笔记：[Physical Intelligence](companies/physical-intelligence.md)、[NVIDIA](companies/nvidia.md)、[宇树](companies/unitree.md)、[智元](companies/agibot.md)。国内补充：[银河通用](companies/galbot.md)、[星海图](companies/galaxea.md)、[智平方](companies/ai2-robotics.md)、[千寻智能](companies/spirit-ai.md)、[自变量机器人](companies/x-square.md)、[星动纪元](companies/robotera.md)、[它石智航](companies/tars.md)、[优必选](companies/ubtech.md)、[加速进化](companies/booster-robotics.md)、[傅利叶](companies/fourier.md)、[众擎机器人](companies/engineai.md)、[云深处](companies/deep-robotics.md)、[小鹏机器人](companies/xpeng-robotics.md)、[松延动力](companies/noetix.md)、[逐际动力](companies/limx-dynamics.md)、[越疆科技](companies/dobot.md)、[优艾智合](companies/youibot.md)。国内创业公司补充：[乐聚智能](companies/leju.md)、[星尘智能](companies/astribot.md)、[开普勒](companies/kepler.md)、[原力灵机](companies/dexmal.md)、[灵初智能](companies/psirobot.md)、[穹彻智能](companies/noematrix.md)、[维他动力](companies/vbot.md)、[灵心巧手](companies/linkerbot.md)、[戴盟机器人](companies/daimon.md)、[帕西尼感知](companies/paxini.md)。
 
 ## 未来计划
 
@@ -224,3 +224,4 @@
 | 2026-12-26 | 补齐数据集/仿真器：Habitat-Sim、Habitat-Lab | `datasets/habitat-sim.md`、`datasets/habitat-lab.md`，按模板整理，未安装运行；注明 Meta 在 v0.3.4 后停止官方维护、habitat-sim 已归档 |
 | 2026-12-28 | 专题：公司技术路线对比（21 家公司模型/数据/开源/落地对比） | `topics/company-routes.md`，基于公司笔记与公开口径，未实地调研 |
 | 2026-12-28 | 专题：开源 VLA 选型对比（显存、延迟、微调成本、许可证） | `topics/vla-selection.md`，基于模型/代码/评测笔记整理，未系统运行 |
+| 2026-12-28 | 国内具身智能创业公司笔记（新增 10 家）：乐聚智能、星尘智能、开普勒、原力灵机、灵初智能、穹彻智能、维他动力、灵心巧手、戴盟机器人、帕西尼感知；公司技术路线对比同步扩充至 31 家 | `companies/`、`topics/company-routes.md`，基于公开报道、公司官网/公告与媒体转述，未实地调研 |
