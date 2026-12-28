@@ -2,7 +2,7 @@
 type: topic
 tags: [hardware, sensor, depth-camera, tactile, force-control, data-collection, overview]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # 具身智能硬件与传感器：深度相机、力觉、触觉与数采平台
@@ -100,7 +100,7 @@ updated: 2026-12-26
 | 灵巧手 / 触觉零部件 | 灵心巧手（LinkerHand L20/L30）、灵巧智能 DexRobot（DexHand 021）、帕西尼（触觉传感器 + DexH13 灵巧手）、GelSight |
 | 数据 / 仿真平台 | 松应科技、光轮智能、NVIDIA（机器人基建） |
 
-本仓库已有单独笔记的公司：[宇树](../companies/unitree.md)、[云深处](../companies/deep-robotics.md)、[智元](../companies/agibot.md)、[优必选](../companies/ubtech.md)、[银河通用](../companies/galbot.md)、[星海图](../companies/galaxea.md)、[星动纪元](../companies/robotera.md)、[加速进化](../companies/booster-robotics.md)、[众擎](../companies/engineai.md)。
+本仓库已有单独笔记的公司：[宇树](../companies/宇树科技.md)、[云深处](../companies/云深处.md)、[智元](../companies/智元机器人.md)、[优必选](../companies/优必选.md)、[银河通用](../companies/银河通用.md)、[星海图](../companies/星海图.md)、[星动纪元](../companies/星动纪元.md)、[加速进化](../companies/加速进化.md)、[众擎](../companies/众擎机器人.md)。
 
 ## 七、嵌入式、机械与系统设计（简表）
 
@@ -118,7 +118,7 @@ updated: 2026-12-26
 
 - 专题：[数据](data.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[控制与机器人学基础](control-foundations.md)、[仿真到现实](sim2real.md)
 - 数据集：[UMI](../datasets/umi.md)、[EgoDex](../datasets/egodex.md)、[Open-AoE](../datasets/open-aoe.md)、[AgiBot World](../datasets/agibot-world.md)、[DROID](../datasets/droid.md)
-- 公司：[宇树](../companies/unitree.md)、[云深处](../companies/deep-robotics.md)、[加速进化](../companies/booster-robotics.md)、[傅利叶](../companies/fourier.md)
+- 公司：[宇树](../companies/宇树科技.md)、[云深处](../companies/云深处.md)、[加速进化](../companies/加速进化.md)、[傅利叶](../companies/傅利叶.md)
 - 资源：[学习指南与社区资源](../resources/embodied-ai-guide.md)、[仓库清单](../resources/README.md)
 
 ## 来源

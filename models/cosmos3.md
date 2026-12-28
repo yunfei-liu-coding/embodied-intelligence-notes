@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2606.02800"
 tags: [wam, world-model, omnimodal, mixture-of-transformers, nvidia, policy, forward-dynamics, inverse-dynamics]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Cosmos 3：把语言、图像、视频、音频和动作放进一个世界模型
@@ -142,7 +142,7 @@ Cosmos 3 内部对比（Super / Nano）以及和专用模型的对比如下（�
 - 论文：[PEAR](../papers/2026-pear.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 数据/评测：[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)、[LIBERO-Plus](../datasets/libero-plus.md)
 - 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 
 ## 来源
 

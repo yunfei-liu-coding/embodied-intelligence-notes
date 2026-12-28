@@ -20,14 +20,14 @@
 
 ## 命名约定
 
-- 文件名用小写 kebab-case，一篇笔记只写一个对象。
+- 一篇笔记只写一个对象；论文、模型、代码仓库文件名用小写 kebab-case，公司笔记用中文名。
 - 论文：`papers/YYYY-short-name.md`，例如 `papers/2024-openvla.md`。
-- 公司、模型、代码仓库：用通用英文名，例如 `companies/physical-intelligence.md`、`models/pi0.md`、`code/openpi.md`。
+- 公司用中文通用名，例如 `companies/智元机器人.md`、`companies/英伟达.md`；模型、代码仓库用通用英文名，例如 `models/pi0.md`、`code/openpi.md`。
 - 新建笔记时复制 `templates/` 里对应的模板。
 
 ## 链接约定
 
-- 用标准 Markdown 相对链接，例如 `[π0](../models/pi0.md)`。
+- 用标准 Markdown 相对链接，例如 `[π0](models/pi0.md)`。
 - 每篇笔记至少链接到另外一两篇：模型页链接所属公司和对应论文，代码页链接它实现的模型。
 - 引用源码时写明仓库、commit 和文件路径，不把第三方源码放进本仓库。
 

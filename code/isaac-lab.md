@@ -4,7 +4,7 @@ repo: "isaac-sim/IsaacLab"
 commit: "b417cecc7e0158b4cf1d85f021547ceaef2237a5"
 tags: [code, simulation, physics, isaac-lab, nvidia, rl, imitation-learning, gpu]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Isaac Lab（isaac-sim/IsaacLab）
@@ -207,7 +207,7 @@ uv run isaaclab train --rl_library rsl_rl --task Isaac-Cartpole-Camera-Direct --
 ## 相关笔记
 
 - 代码：[MuJoCo](mujoco.md)、[LeRobot](lerobot.md)、[openpi](openpi.md)
-- 公司：[NVIDIA](../companies/nvidia.md)、[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[NVIDIA](../companies/英伟达.md)、[Physical Intelligence](../companies/物理智能.md)
 - 模型：[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)

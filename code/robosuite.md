@@ -4,7 +4,7 @@ repo: "ARISE-Initiative/robosuite"
 commit: "5ce6643f3092639d08f7b0f90ed1c6a84f50552c"
 tags: [code, simulation, manipulation, mujoco, benchmark, robosuite, controllers]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # robosuite（ARISE-Initiative/robosuite）
@@ -181,7 +181,7 @@ env.close()
 
 - 代码：[MuJoCo](mujoco.md)、[Isaac Lab](isaac-lab.md)、[SimplerEnv](simpler-env.md)、[LeRobot](lerobot.md)
 - 数据集：[LIBERO](../datasets/libero.md)（基于 robosuite + MuJoCo 的操作基准）
-- 公司：[NVIDIA](../companies/nvidia.md)（GEAR 参与维护）
+- 公司：[NVIDIA](../companies/英伟达.md)（GEAR 参与维护）
 - 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
 
 ## 来源

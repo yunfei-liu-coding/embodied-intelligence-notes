@@ -2,7 +2,7 @@
 type: model
 tags: [wam, vla, flow-matching, video-model, nvidia]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DreamZero
@@ -232,7 +232,7 @@ NVIDIA 技术博客称，DreamZero 在 2026 年 4 月的 RoboArena 排行榜上�
 
 ## 相关笔记
 
-- 公司：[英伟达](../companies/nvidia.md)
+- 公司：[英伟达](../companies/英伟达.md)
 - 论文：[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922)，2026-02-17；[项目页](https://dreamzero0.github.io/)
 - 代码：[dreamzero0/dreamzero](https://github.com/dreamzero0/dreamzero)；本仓库代码笔记 [code/dreamzero.md](../code/dreamzero.md)
 - 数据集：[DROID](../datasets/droid.md)；自采的智元 G1 数据（论文称将开源）

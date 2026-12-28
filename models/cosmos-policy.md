@@ -2,7 +2,7 @@
 type: model
 tags: [wam, video-model, diffusion, world-model, value-function, planning, open-source]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Cosmos Policy
@@ -151,7 +151,7 @@ Cosmos Policy 的问题是：能不能只靠一次后训练，把视频模型本
 
 ## 相关笔记
 
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 论文：[Cosmos Policy](https://arxiv.org/abs/2601.16163)，2026-01-22
 - 代码：[NVlabs/cosmos-policy](https://github.com/NVlabs/cosmos-policy)；权重和数据：[Hugging Face](https://huggingface.co/collections/nvidia/cosmos-policy)
 - 模型：[DreamZero](dreamzero.md)、[GR00T 2](groot2.md)（WAM 同类工作）、[π0.7](pi07.md)（世界模型生成子目标）、[π0](pi0.md)（动作专家路线）

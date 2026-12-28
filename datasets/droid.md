@@ -2,7 +2,7 @@
 type: dataset
 tags: [dataset, manipulation, real-world, diversity, franka, in-the-wild]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DROID
@@ -150,7 +150,7 @@ for episode in ds.take(5):
 - 论文：[Diffusion Policy](../papers/2023-diffusion-policy.md)、[FAST](../papers/2025-fast.md)
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)
 - 代码：[openpi](../code/openpi.md)、[OpenVLA-OFT](../code/openvla-oft.md)
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)
 
 ## 来源
 

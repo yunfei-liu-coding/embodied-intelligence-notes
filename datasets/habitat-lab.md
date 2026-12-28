@@ -6,7 +6,7 @@ year: 2019
 url: "https://github.com/facebookresearch/habitat-lab"
 tags: [benchmark, framework, embodied-ai, navigation, rearrangement, instruction-following, social-navigation, hitl, ppo, imitation-learning, reinforcement-learning, meta, fair, mit]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Habitat-Lab：在 Habitat-Sim 上定义任务、训练与评测具身智能体（导航、重排、指令跟随、人机协作）
@@ -103,7 +103,7 @@ while not terminal:
 - 模型：[VLA 概述](../topics/vla.md)（操作类 VLA 与导航/移动路线对照）
 - 代码/仿真器：[Habitat-Sim](habitat-sim.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[ManiSkill](../code/maniskill.md)、[robosuite](../code/robosuite.md)、[SimplerEnv](../code/simpler-env.md)
 - 数据/基准：[SAPIEN](sapien.md)、[RLBench](rlbench.md)、[CALVIN](calvin.md)、[LIBERO](libero.md)、[LIBERO-Plus](libero-plus.md)、[RoboCasa](robocasa.md)、[RoboTwin 2.0](robotwin-2.md)、[DROID](droid.md)、[AgiBot World](agibot-world.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 专题：[评测](../topics/eval.md)、[Sim2Real](../topics/sim2real.md)、[软件基础设施](../topics/infrastructure.md)、[控制与机器人学基础](../topics/control-foundations.md)
 - 资源：[模拟器选型与仓库清单](../resources/README.md)、[Embodied-AI-Guide 导读](../resources/embodied-ai-guide.md)
 

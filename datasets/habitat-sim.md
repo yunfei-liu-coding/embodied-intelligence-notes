@@ -6,7 +6,7 @@ year: 2019
 url: "https://github.com/facebookresearch/habitat-sim"
 tags: [simulator, embodied-ai, navigation, 3d-scans, rgb-d, bullet, physics, rendering, meta, fair, mit]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Habitat-Sim：为具身 AI 追求极致速度的 3D 仿真器（HM3D、MP3D、ReplicaCAD 等场景 + Bullet 物理）
@@ -99,7 +99,7 @@ python examples/viewer.py --scene /path/to/data/scene_datasets/habitat-test-scen
 
 - 模型：[VLA 概述](../topics/vla.md)（导航/移动操作路线可对照 VLA 操作路线）
 - 代码/仿真器：[Habitat-Lab](habitat-lab.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[ManiSkill](../code/maniskill.md)、[robosuite](../code/robosuite.md)、[SimplerEnv](../code/simpler-env.md)、[SAPIEN](sapien.md)、[RLBench](rlbench.md)、[CALVIN](calvin.md)、[LIBERO](libero.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 专题：[Sim2Real](../topics/sim2real.md)、[评测](../topics/eval.md)、[软件基础设施](../topics/infrastructure.md)、[数据](../topics/data.md)
 - 资源：[模拟器选型与仓库清单](../resources/README.md)、[Embodied-AI-Guide 导读](../resources/embodied-ai-guide.md)
 

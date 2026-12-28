@@ -2,7 +2,7 @@
 type: topic
 tags: [humanoid, whole-body-control, loco-manipulation, system-0, motion-tracking, overview]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # 人形机器人：全身控制、数据、平台与评测
@@ -15,7 +15,7 @@ updated: 2026-12-26
 2. 上层 VLA/规划器怎么和人形控制器对接；
 3. 哪些数字和说法是公开自报、哪些还不能横向比较。
 
-材料来自本仓库已有笔记（[SONIC](../models/sonic.md)、[System 0/1/2](system-0-1-2.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[GR00T 2](../models/groot2.md)、[宇树](../companies/unitree.md)、[智元](../companies/agibot.md) 等）以及 2026-12-26 前的公开论文、厂商页面和媒体报道。**各厂商参数和演示口径差异很大，很多是自报或媒体转述，我没有独立核实，也没有运行任何系统。**
+材料来自本仓库已有笔记（[SONIC](../models/sonic.md)、[System 0/1/2](system-0-1-2.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[GR00T 2](../models/groot2.md)、[宇树](../companies/宇树科技.md)、[智元](../companies/智元机器人.md) 等）以及 2026-12-26 前的公开论文、厂商页面和媒体报道。**各厂商参数和演示口径差异很大，很多是自报或媒体转述，我没有独立核实，也没有运行任何系统。**
 
 ## 一、人形为什么难
 
@@ -104,12 +104,12 @@ updated: 2026-12-26
 | **Figure 03 + Helix 02** | Figure 03：2025-10；Helix 02：2026-01-27 | 约 1.68 m、约 60 kg；6 相机、掌心相机、指尖触觉（约 3 g 力）；无线充电；媒体对自由度口径不一（30 / 41 DoF，手部 16 DoF） | Helix 02：S2 慢推理；S1 200 Hz 全身关节目标；S0 10M 参数、1 kHz；>1,000 小时重定向人体运动 + 20 万并行环境仿真 RL；替代 109,504 行手写 C++ | 真实厨房连续约 4 分钟洗碗机任务；Figure 02 曾在宝马 Spartanburg 部署约 11 个月（媒体称装配 9 万余件、助力 3 万余台 X3）；闭源 | 2026-05 有媒体质疑其 33 小时直播存在人工操控，官方未公开日志；演示需谨慎看待 |
 | **Tesla Optimus Gen-3** | 2026-05 报道启动量产 | 约 173 cm、57 kg、1.2 m/s、最大负载 20 kg；22 自由度手（报道）；2.3 kWh 电池；12 摄像头；HW4.0；第三方汇总另有 73 DoF/25 kg/6.5 km/h 等冲突数字 | 复用 FSD 纯视觉模型，端侧 HW4/AI5 | 弗里蒙特产线改造，设计年产能称 100 万台；上海工厂称投入 50 台内部总装测试；2026 下半年面向企业客户交付、2027 外部场景（媒体口径） | 官方财报/产线信息与媒体转述混杂；量产和部署规模以公司披露为准 |
 | **小鹏 IRON** | 2026-09 产线启用；2026-11 科技日 | 官方：全身 76 DoF、单手 21 DoF、超过 1,500 个触点、核心区域触觉覆盖率 >80%；3 颗图灵 AI 芯片、有效算力 2,250 TOPS | 图灵具身智能架构：S2 认知决策、S1 运动策略、S0 实时执行，与硬件打通；VLA 3.0 / IRON VLM | 2026-08 机器人业务融资超 9 亿美元、投后估值超 63 亿美元；计划 2026 年底规模量产、2027-01 硬件量产、2027 Q1 门店导购 | 官方新闻口径；量产时间和实际可靠性仍需观察 |
-| **宇树 Unitree** | G1 2024；H2 2026 | G1 常用于研究（29 DoF）；H2 约 1.82 m、68 kg、31 DoF（公司笔记）；H2 Plus 与 NVIDIA 合作，配 Sharpa Wave 触觉手 + Jetson AGX Thor | UnifoLM-WMA-0 / VLA-0 / WLA-1.0（6B，64 任务：54 桌面 + 10 全身）；开源 RL/仿真仓库 | 2026-08 科创板上市；2025 年人形出货 5,500+ 台；2026 H1 约 5,900 台（SAG 经媒体转述） | 详见 [宇树](../companies/unitree.md) |
-| **智元 AgiBot** | 2026 | 远征 A2/A3/A3 Ultra（全尺寸双足）、灵犀 X2（轻量双足）、精灵 G2（轮式双臂）、酷拓四足 | GO-1（ViLLA）、GO-2（异步双系统，LIBERO 98.5%，媒体口径）、GO-3 Preview、GE 系列世界动作模型 | 2026 H1 出货 9,700 台、份额约 44%（SAG）；精灵 G2 在龙旗 3C 产线 7×24 双班 | 详见 [智元](../companies/agibot.md)；参数以官网为准 |
-| **优必选 UBTech** | Walker S2：2025-07；U1：2026-06 | Walker S2：52 DoF、176 cm、73 kg、15 kg 负载、2 m/s、3 分钟热插拔换电；U1：88 DoF、消费级超仿生人形 | Thinker（公司称开源）、Thinker-VLM/VLA、Thinker-WM、群脑网络 2.0 + Co-Agent | 2025 年全尺寸人形销量 1,079 台、收入 8.2 亿元；2026 Q3 全球出货份额 19.8% | 详见 [优必选](../companies/ubtech.md)；参数和销量以年报/公司披露为准 |
+| **宇树 Unitree** | G1 2024；H2 2026 | G1 常用于研究（29 DoF）；H2 约 1.82 m、68 kg、31 DoF（公司笔记）；H2 Plus 与 NVIDIA 合作，配 Sharpa Wave 触觉手 + Jetson AGX Thor | UnifoLM-WMA-0 / VLA-0 / WLA-1.0（6B，64 任务：54 桌面 + 10 全身）；开源 RL/仿真仓库 | 2026-08 科创板上市；2025 年人形出货 5,500+ 台；2026 H1 约 5,900 台（SAG 经媒体转述） | 详见 [宇树](../companies/宇树科技.md) |
+| **智元 AgiBot** | 2026 | 远征 A2/A3/A3 Ultra（全尺寸双足）、灵犀 X2（轻量双足）、精灵 G2（轮式双臂）、酷拓四足 | GO-1（ViLLA）、GO-2（异步双系统，LIBERO 98.5%，媒体口径）、GO-3 Preview、GE 系列世界动作模型 | 2026 H1 出货 9,700 台、份额约 44%（SAG）；精灵 G2 在龙旗 3C 产线 7×24 双班 | 详见 [智元](../companies/智元机器人.md)；参数以官网为准 |
+| **优必选 UBTech** | Walker S2：2025-07；U1：2026-06 | Walker S2：52 DoF、176 cm、73 kg、15 kg 负载、2 m/s、3 分钟热插拔换电；U1：88 DoF、消费级超仿生人形 | Thinker（公司称开源）、Thinker-VLM/VLA、Thinker-WM、群脑网络 2.0 + Co-Agent | 2025 年全尺寸人形销量 1,079 台、收入 8.2 亿元；2026 Q3 全球出货份额 19.8% | 详见 [优必选](../companies/优必选.md)；参数和销量以年报/公司披露为准 |
 | 其他 | — | 傅利叶 GR-3、1X NEO、Agility Digit、Boston Dynamics Atlas、小米 CyberOne 等 | — | 各有工业/家庭/科研试点 | 本页未逐一核实参数，读公司材料时注意口径 |
 
-国内其他具身智能公司单篇（2026-12-26 新增）：[银河通用](../companies/galbot.md)、[星海图](../companies/galaxea.md)、[智平方](../companies/ai2-robotics.md)、[千寻智能](../companies/spirit-ai.md)、[自变量机器人](../companies/x-square.md)、[星动纪元](../companies/robotera.md)、[它石智航](../companies/tars.md)、[加速进化](../companies/booster-robotics.md)、[傅利叶](../companies/fourier.md)、[众擎机器人](../companies/engineai.md)、[云深处](../companies/deep-robotics.md)、[小鹏机器人](../companies/xpeng-robotics.md)、[松延动力](../companies/noetix.md)、[逐际动力](../companies/limx-dynamics.md)、[越疆科技](../companies/dobot.md)、[优艾智合](../companies/youibot.md)。
+国内其他具身智能公司单篇（2026-12-26 新增）：[银河通用](../companies/银河通用.md)、[星海图](../companies/星海图.md)、[智平方](../companies/智平方.md)、[千寻智能](../companies/千寻智能.md)、[自变量机器人](../companies/自变量机器人.md)、[星动纪元](../companies/星动纪元.md)、[它石智航](../companies/它石智航.md)、[加速进化](../companies/加速进化.md)、[傅利叶](../companies/傅利叶.md)、[众擎机器人](../companies/众擎机器人.md)、[云深处](../companies/云深处.md)、[小鹏机器人](../companies/小鹏机器人.md)、[松延动力](../companies/松延动力.md)、[逐际动力](../companies/逐际动力.md)、[越疆科技](../companies/越疆科技.md)、[优艾智合](../companies/优艾智合.md)。
 
 **平台侧的三个判断**：
 
@@ -199,7 +199,7 @@ updated: 2026-12-26
 - 模型：[SONIC](../models/sonic.md)、[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[DreamZero](../models/dreamzero.md)、[DreamDojo](../models/dreamdojo.md)、[π1](../models/pi1.md)
 - 数据集/基准：[AgiBot World](../datasets/agibot-world.md)、[ABC-130K](../datasets/abc-130k.md)、[EgoDex](../datasets/egodex.md)、[WorldArena](../datasets/worldarena.md)、[RoboCasa](../datasets/robocasa.md)
 - 代码/引擎：[Isaac Lab](../code/isaac-lab.md)、[MuJoCo](../code/mujoco.md)、[legged_gym](../code/legged-gym.md)、[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)
-- 公司：[宇树](../companies/unitree.md)、[智元](../companies/agibot.md)、[NVIDIA](../companies/nvidia.md)
+- 公司：[宇树](../companies/宇树科技.md)、[智元](../companies/智元机器人.md)、[NVIDIA](../companies/英伟达.md)
 
 ## 来源
 
@@ -215,5 +215,5 @@ updated: 2026-12-26
 - Figure / Helix 02：[Figure 官方 Helix 02](https://www.figure.ai/news/helix-02)（2026-01-27）；[赛迪前瞻分析](https://c.m.163.com/news/a/L0714IM205348OX3.html)（2026-06-24）；[36氪/极客公园](https://m.36kr.com/p/3660015217206145)（2026-01-29）；Figure 03 参数汇总与直播争议见 [Aparobot](https://www.aparobot.com/robots/figure-03)、[网易](https://www.163.com/dy/article/KT4JF5H40556HT7C.html)（2026-05-17）
 - 小鹏 IRON：[小鹏官方新闻](https://www.xiaopeng.com/news/company_news/5592.html)（2026-09-09）、[融资新闻](https://www.xiaopeng.com/news/company_news/5585.html)（2026-08-25）；[中新网](https://www.chinanews.com.cn/cj/2026/11-25/10737811.shtml)（2026-11-25）；[中国经济网](http://www.ce.cn/cysc/newmain/yc/jsxw/202611/t20261126_3306828.shtml)（2026-11-26）
 - Tesla Optimus Gen-3：媒体转述见 [太平洋汽车](http://news.qq.com/rain/a/20260503A0448A00)（2026-05-03）、[网易](https://www.163.com/dy/article/KS6VI926052781GQ.html)（2026-05-05）、[湘财证券周报](http://stock.finance.sina.com.cn/stock/view/paper.php?autocallup=no&isfromsina=no&reportid=831668910492&symbol=sh000001)；第三方参数站 specslib 有冲突口径，未作为事实依据
-- 宇树、智元：本仓库 [宇树笔记](../companies/unitree.md)、[智元笔记](../companies/agibot.md) 及其来源
+- 宇树、智元：本仓库 [宇树笔记](../companies/宇树科技.md)、[智元笔记](../companies/智元机器人.md) 及其来源
 - Ψ0、LocoManiLab 等汇总：[Humanoid Intelligence Research Hub](https://humanoidintel.ai/research/)（2026-12）

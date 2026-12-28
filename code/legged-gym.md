@@ -4,7 +4,7 @@ repo: "leggedrobotics/legged_gym"
 commit: "8fa29acc6fd1910c3d9659eef6310bdd301cde0a"
 tags: [code, rl, locomotion, legged-robot, isaac-gym, ppo, sim-to-real, eth]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # legged_gym（leggedrobotics/legged_gym）
@@ -181,7 +181,7 @@ python legged_gym/scripts/play.py --task=anymal_c_flat
 ## 相关笔记
 
 - 代码：[rsl_rl](rsl-rl.md)（配套 PPO 实现）、[Isaac Lab](isaac-lab.md)（官方继任者）、[unitree_rl_gym](unitree-rl-gym.md)（Unitree 版 legged_gym 风格框架）、[MuJoCo](mujoco.md)
-- 公司：[宇树科技](../companies/unitree.md)、[NVIDIA](../companies/nvidia.md)
+- 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
 - 专题：[VLA 概述](../topics/vla.md)（VLA 之外的传统 locomotion RL 路线）
 
 ## 来源

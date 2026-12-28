@@ -13,62 +13,62 @@ updated: 2026-12-28
 
 - **不是投资建议**；对比的是「公开技术路线与证据」，不是公司估值高低。
 - 公司自报的成功率、开源承诺、订单和融资常有口径差异；本笔记标注了明显未核实项，引用前请回对应公司笔记核对来源。
-- 没有覆盖 Figure、1X、Boston Dynamics、Tesla Optimus、Agility 等海外公司（仓库目前只有 [Physical Intelligence](../companies/physical-intelligence.md) 和 [NVIDIA](../companies/nvidia.md) 两篇海外公司笔记）。
+- 没有覆盖 Figure、1X、Boston Dynamics、Tesla Optimus、Agility 等海外公司（仓库目前只有 [Physical Intelligence](../companies/物理智能.md) 和 [NVIDIA](../companies/英伟达.md) 两篇海外公司笔记）。
 
 ## 一、31 家公司总览
 
 | 公司 | 类型 / 本体 | 模型与算法路线 | 数据路线 | 开源 / 公开程度 | 落地与资本化 |
 |---|---|---|---|---|---|
-| [Physical Intelligence](../companies/physical-intelligence.md) | 模型层，不造硬件 | π0→π0.5→π0.7 流匹配 VLA；π1 转向「动作原生」预训练 | 自采 1 万+ 小时机器人数据（68 任务、9 种配置）；π1 加入互联网/人类视频 | openpi 开源 π0/π0-FAST/π0.5；π0.6 起新模型放 API | 通用操作策略，研究→产品 |
-| [NVIDIA](../companies/nvidia.md) | 平台 / 基础设施，不造机器人 | GR00T 系列 VLA（双系统）；Cosmos 世界模型；GR00T 2 世界动作模型 | Isaac Teleop 遥操 + GR00T-Mimic/Dreams 合成 + 开源数据集 | Isaac Sim 开源；GR00T 1.7 允许商用；Newton 开源 | 工具链 + GPU/Jetson，全行业上游 |
-| [宇树科技](../companies/unitree.md) | 四足 + 人形 + 组件 | UnifoLM 系列：WMA-0 世界模型、VLA-0、WLA-1.0（6B 世界+语言+动作）、ER-1 推理 | UnifoLM-WLA-1.0 约 2,500 小时真机数据；开源 G1/Z1 数据集 | WMA/VLA 等 15+ 仓库开源；自研电机/减速器/雷达 | 硬件出货与科研；科创板 688836.SH（2026-08 上市） |
-| [智元机器人](../companies/agibot.md) | 全形态人形 + 灵巧手 + 四足 + 清洁 | GO-1 ViLLA（VLM+MoE+latent action）→ GO-2 异步双系统 → GO-3 Preview；GE 世界动作模型 | 自建 + 开源 AgiBot World（100 万+ 轨迹、217 任务）；觅蜂数据服务 | GO-1 权重、AgiBot World、Genie Sim/Studio、灵渠 OS | 3C 产线、文旅、租赁；2026 估值超 600 亿元，启动港股流程未递表 |
-| [银河通用](../companies/galbot.md) | 轮式双臂（G1/S1） | 银河星脑、GroceryVLA 零售、LDA-1B 跨本体世界-动作模型 | 星坊合成数据预训练 + 真实数据对齐 | 模型/权重未见成体系开源 | 零售药房太空舱（20 余城 100+ 台）、宁德时代产线（媒体转述） |
-| [星海图](../companies/galaxea.md) | 轮式双臂 R1 系列 + 双足 Kengo + 机械臂 | EFM-1 双系统（慢 VLM + 快 VLA）「一脑多形」；G0 系列 VLA；Fast-WAM 世界模型 | Real2Sim2Real；GOD 开放世界真机数据集；RSR 空间智能引擎 / EDP 平台 | G0 模型与部署代码开源；GOD 数据集开源 | 轮式双臂规模交付，2026 新增双足 |
-| [智平方](../companies/ai2-robotics.md) | 轮式/通用 AlphaBot | RoboMamba、FiS-VLA 快慢双系统（自报 117.7 Hz、超 π0 约 30%）、4D 世界模型、类脑三层架构 | 「正反金字塔」数据观：量产前互联网/仿真/真机，进入场景后回环数据 | 宣称 AlphaBrain Platform 开源社区，2026-12-26 未核实到公开 GitHub/权重 | 工业柔性制造、生物制药、食品、零售；商业化与产能叙事强 |
-| [千寻智能](../companies/spirit-ai.md) | 全尺寸人形 Moz1/Moz2 | Spirit v1.5（自报超 π0.5，RoboChallenge 66.09）→ v1.6 长程记忆；不走逐帧世界模型，用海量互联网视频预训练 | 「数据金字塔 / dirty data is key」：保留失败/扰动/遮挡；可穿戴采集降本约 1/10；20 万小时/10 万小时口径不一 | Spirit v1.5 称开源，未核实 GitHub/权重地址 | 先工业（宁德时代）→商服→家庭 |
-| [自变量机器人](../companies/x-square.md) | 轮式双臂「量子 1/2 号」 | WALL-A VLA+世界模型融合 → WALL-B 世界统一模型 → WALL-WM 事件级世界模型 | 真实数据为主 + 自建数采工厂；XR Zero-G0 / Quanta Zero 无本体采集 | WALL-OSS（2025-09）、WALL-OSS-0.5、X-Tokenizer、XR Zero-G0 开源 | 完全端到端基座路线，不做「先硬件再补模型」 |
-| [星动纪元](../companies/robotera.md) | 全尺寸双足 STAR1/L7 + 半身 + 灵巧手 | ERA-42 原生端到端；Ctrl-World 世界模型；VLAW VLA+世界模型协同；HiRT 分频 VLA、iRe-VLA 在线 RL | 物流与灵巧手真实作业数据回流；公司称灵巧手数据行业最多（未量化） | Humanoid-Gym 开源；模型开源情况未核实 | 物流分拣/供包，3C/汽车/商服；硬件高动态（400 N·m、3.6–4 m/s） |
-| [它石智航](../companies/tars.md) | 工业机器人 + DexHand 灵巧手 | AWE（AI World Engine）3.0：「世界模型 × 动作生成」深度协同 | Human-Centric：自研 SenseHub 采集人的操作、力觉、决策数据；拒绝「遥操+纯仿真」捷径 | 未见官方 GitHub 或模型开源；数据开源仅公司表述 | 柔性线束装配等复杂工业任务 |
-| [优必选](../companies/ubtech.md) | 工业人形 Walker S2 + 商业 + 家用 | Thinker 系列（Thinker-VLM/VLA/WM）；群脑网络 2.0 + Co-Agent 多机协同 | 十多年教育/服务/工业产线实训数据；具体规模未公开 | 称 Thinker 开源但未核实；整体闭源商业化 + 专利护城河 | 车厂搬运/分拣/质检；9880.HK，2023 上市 |
-| [加速进化](../companies/booster-robotics.md) | 科研/竞赛双足 T1 | 不做通用大模型：聚焦 S0 运控 + SDK/ROS/仿真器 + 部分 S1；S1/S2 靠联合研究中心补齐 | 赛事、教育、开发者使用数据；无大规模工业数采工厂 | 支持 ROS/SDK/主流仿真器；Booster Studio 闭源 | 科研教育、足球赛事，定位「物理 AI 基础设施」 |
-| [傅利叶](../companies/fourier.md) | 康复机器人基本盘 + GR 系列人形 | 不做自研 VLA/世界模型；强调主动交互、快慢双路径，大脑依赖外部合作（如极佳视界） | 小规模数采厂 + 开源 Fourier ActionNet（首批 3 万条/约 140 h，LeRobot 格式） | FFTAI 工具链、ActionNet、fourier-lerobot 等 | 康复康养（300 余科室/2,000+ 机构）+ 人形交互 |
-| [众擎机器人](../companies/engineai.md) | 双足 SA/PM 系列 + 全尺寸 T800 | EngineAI Awaken 五层（2 Hz 语义 + 100 Hz 运控）；Awaken-HI 全身移动操作 VLA；BFM 行为基础模型 | 偏人类第一视角：Awaken-Human 约 5 万小时、1,702 万片段；仿真 Awaken-Human-Sim | Awaken-Human 数据公开；Awaken-HI 代码在 GitHub；RL/ROS 框架开源 | 低价走量（SA/PM 3.85–8.8 万元）；2026 才把约 60% 资源转向大脑 |
-| [云深处](../companies/deep-robotics.md) | 四足/轮足/人形 DR 系列 | DEEPRobotics-Brain：DR-WM-1.0、DR-VLA-2.0、DR-Agent、DR-APO、DR-Benchmark | 电力/消防/工业巡检现场数据 + 仿真；未见公开轨迹数据集 | 开源 RL/SDK 工具链（DeepRoboticsLab）；模型未开源 | 行业应用为主（X30 等）；科创板 IPO 在审 |
-| [小鹏机器人](../companies/xpeng-robotics.md) | 双足人形 IRON | 第二代 VLA 2.0 端到端；X-World 世界模型（arXiv 2603.19979）、X-Foresight/X-Cache/X-Mind；VLA 3.0 分 S2/S1/S0 | 广州 5 万㎡数据工厂（250+ 场景、15 类岗位）+ 自动驾驶视觉/世界模型数据 | VLA 2.0「开源」是面向商业伙伴授权；社区代码以研究项目为主 | 复用汽车芯片/供应链；目标 2027 年量产上市 |
-| [松延动力](../companies/noetix.md) | 万元级小尺寸双足 + 仿生人形 | HERON-World Model；HERON-CRA 长时序记忆（>1 分钟，自报叠袜 97.8% vs 基线 38.5%）、HERON-Spatial 3D/4D | 教育/商演/文旅现场 + 仿真；不建大规模数采厂；2026 建独立模型团队 | SDK / RL 环境开源；HERON 模型未见代码 | 教育、文旅、商演、陪伴，先走量 |
-| [逐际动力](../companies/limx-dynamics.md) | 四轮足 + 多形态双足 + 全尺寸人形 | 三层：S0 全身运控；S1 VLA/WAM（FluxVLA Engine、LimX VGM）；S2 具身 Agentic OS「LimX COSA」 | 人类视频零真机训练（LimX VGM）；TRON 2 原生支持 VLA 采数，社区开放真机数据 | FluxVLA/FluxBisim/FluxDAgger 等开源；GMR 重定向；部分 SDK 仓库与官网口径不一致 | 主动不把工厂当主场景，主攻商业服务，最终家庭 |
-| [越疆科技](../companies/dobot.md) | 协作机械臂（10 万台）+ 双足/轮式/多足 | DOBOT-VLA → 空弈 DobotWAM 世界动作模型（自报 LIBERO 99.25%、UNOBench 登顶） | X-Trainer 双臂遥操（25 Hz、±0.05 mm）+ VR 采集；面向教育科研客户 | 机械臂/Atom SDK、ROS2、URDF 较完整；Dobot-VLA/WAM 权重代码未见 | 教育、工业、文娱、家庭；2432.HK（2024 上市） |
-| [优艾智合](../companies/youibot.md) | 工业移动操作机器人 + 「天演」人形 | MAIC 工业具身模型 → FabriX「智合」边端双架构多模态 MoE + 机理先验 + 双回路校验；FabriGym、MOMABase | 工业现场真机遥操/运行数据；无公开轨迹数据集；「50 条数据训练达 90%」为公司口径 | 几乎没有自研开源（GitHub 仅 2 个 fork） | 半导体/工业物流、巡检运维；03671.HK 预期 2026-12-30 挂牌 |
-| [乐聚智能](../companies/leju.md) | 全尺寸夸父 + 中小型鲁班 + 教育 Aelos | 公开模型少；夸父强调高动态双足（可跳跃）；2024 接入开源鸿蒙与华为云 CloudRobo | 主要靠科研教育/数据采集/园区客户；招股书拟投数据集；关节模组 82.82% 来自单一供应商 | 未见公开模型/权重/GitHub | 2025 营收 2.58 亿元、夸父 577 台；创业板 IPO 受理后 2026-09 因财务资料过期中止 |
-| [星尘智能](../companies/astribot.md) | 绳驱人形 S 系列 / T 系列（T1 8.99 万元起） | Lumo 基座 + DuoCore 快慢系统；Lumo-2 面向家庭的隐式世界动作模型 | 视频/人体动捕 + 第一人称触觉、力觉、视觉数据 | 未见公开 GitHub/权重 | 零售、文旅、工业、科研教育；2026-10 估值 150 亿元 |
-| [开普勒](../companies/kepler.md) | 工业人形 K2 大黄蜂 + 四足 + 灵巧手 | 分层 VLA+ 语义执行；强化学习 + 模仿学习运控；主打硬件先行、核心部件自研 | 工业现场实测为主；无公开数据集 | 未见模型/代码开源 | 上汽通用物流、兆丰、纯米；2025 营收 433.72 万元；2026-05 控股权拟以不超过 3 亿元转让给杭州柯林 |
-| [原力灵机](../companies/dexmal.md) | 模型/框架 + 通用本体 Apex + 物流仓储（并购 Atomix） | 「具身原生」DM0（2.4B）→ DM0.5；DW0.5 世界模型；Dexbotic 2.0、DFOL、DexOS、MaaS | 互联网/导航/具身数据平衡 + 高熵采集 + DFOL 现场数据回流；Atomix 物流场景 | 称 DM0 全面开源、Dexbotic 2.0 开源（仓库地址待核实）；MaaS 按 token 售卖 | 物流拆零拣选 Ferrata、3C、重型机械；累计融资超 20 亿元、估值超 200 亿元 |
-| [灵初智能](../companies/psirobot.md) | 轮式双臂 + 五指灵巧手 + 数采手套（「小全栈」） | Psi-R2（WAM，Wan2.2 视频骨干）+ Psi-W0（动作条件世界模型）双系统；数据飞轮 | 人类数据为核心：Psi-SynEngine / 21 自由度外骨骼手套，10 万小时储备；开源首批 1,000 小时 | 开源人类手部操作全模态数据集；模型权重未见公开 | 物流分拣、光模块检测/包装、手机装配；2026-03 融资 20 亿元、2026-08 A 轮超亿美元 |
-| [穹彻智能](../companies/noematrix.md) | 模型层 + 多本体适配（轮式单臂、人形双臂） | Noematrix Brain 2.0「以力为中心」、力位混合后训练；新一代世界模型计划发布 | 外骨骼 CoMiner + 便携 RoboPocket「伴随式采集」；无锡「千企百万小时」联合体 | 未见公开 GitHub/权重/论文 | 零售药房「嵌入式升级」（2.5 ㎡、不改货架）、酒店洗衣、物流分拣；2026 A+A+ 数亿元 |
-| [维他动力](../companies/vbot.md) | 消费级四足 Vbot 超能机器狗 + 人形 ATOM | 模型未公开；提出手足一体世界模型、Agentic OS 方向 | 消费级用户真实场景数据闭环；无公开数据集 | 未见开源 | 机器狗近 1.3 万元，2026-05 首批 500 台下线；2025 营收 4.85 万元 → 2026H1 1,093.72 万元 |
-| [灵心巧手](../companies/linkerbot.md) | 灵巧手 Linker Hand 全系 + 机械臂/人形/数采手套（零部件） | 「灵心造物大模型」细节少；LinkerSkillNet 技能库 + Dex-Serl 真机 RL + Linker Studio | 灵巧手联网数据 + Open TeleDex 遥操 + ETG/FFG 手套 | 未见模型/代码开源（产品参数公开详细） | 称月销超千台、单月超 4,000 台、高自由度灵巧手份额 80%+；2026-04 B+ 轮估值约 200 亿元 |
-| [戴盟机器人](../companies/daimon.md) | 视触觉传感器 + 触觉灵巧手 + 数据与模型（感知零部件） | VTLA 视觉—触觉—语言—动作；Touch-R1 触觉推理（NeurIPS 2026）；Daimon-TWM 触觉锚定世界模型 | Daimon-Infinity 含触觉全模态数据集 + 带力/触觉反馈遥操；开源数据下载超 1,000 万次（口径） | 开源触觉数据集、TouchReason-1M/Bench；权重未核实 | 传感器万片/数万片出货，客户含 OpenAI、Figure、Meta、BMW 等；近半年融资 10 亿元 |
-| [帕西尼感知](../companies/paxini.md) | 多维触觉传感器 + 触觉灵巧手 + TORA 人形 + 数据工厂 | OmniVTLA 全模态大模型（细节少）；霍尔式 ITPU 多维触觉 | 「以人为中心」全模态实采；天津、宿迁、武汉、自贡数据工厂；称具身数据合规出海 | 未见开源 | 比亚迪、京东「客户变股东」；京东分拣、吉利线束；累计融资 35 亿元，2026-09 IPO 辅导备案 |
+| [Physical Intelligence](../companies/物理智能.md) | 模型层，不造硬件 | π0→π0.5→π0.7 流匹配 VLA；π1 转向「动作原生」预训练 | 自采 1 万+ 小时机器人数据（68 任务、9 种配置）；π1 加入互联网/人类视频 | openpi 开源 π0/π0-FAST/π0.5；π0.6 起新模型放 API | 通用操作策略，研究→产品 |
+| [NVIDIA](../companies/英伟达.md) | 平台 / 基础设施，不造机器人 | GR00T 系列 VLA（双系统）；Cosmos 世界模型；GR00T 2 世界动作模型 | Isaac Teleop 遥操 + GR00T-Mimic/Dreams 合成 + 开源数据集 | Isaac Sim 开源；GR00T 1.7 允许商用；Newton 开源 | 工具链 + GPU/Jetson，全行业上游 |
+| [宇树科技](../companies/宇树科技.md) | 四足 + 人形 + 组件 | UnifoLM 系列：WMA-0 世界模型、VLA-0、WLA-1.0（6B 世界+语言+动作）、ER-1 推理 | UnifoLM-WLA-1.0 约 2,500 小时真机数据；开源 G1/Z1 数据集 | WMA/VLA 等 15+ 仓库开源；自研电机/减速器/雷达 | 硬件出货与科研；科创板 688836.SH（2026-08 上市） |
+| [智元机器人](../companies/智元机器人.md) | 全形态人形 + 灵巧手 + 四足 + 清洁 | GO-1 ViLLA（VLM+MoE+latent action）→ GO-2 异步双系统 → GO-3 Preview；GE 世界动作模型 | 自建 + 开源 AgiBot World（100 万+ 轨迹、217 任务）；觅蜂数据服务 | GO-1 权重、AgiBot World、Genie Sim/Studio、灵渠 OS | 3C 产线、文旅、租赁；2026 估值超 600 亿元，启动港股流程未递表 |
+| [银河通用](../companies/银河通用.md) | 轮式双臂（G1/S1） | 银河星脑、GroceryVLA 零售、LDA-1B 跨本体世界-动作模型 | 星坊合成数据预训练 + 真实数据对齐 | 模型/权重未见成体系开源 | 零售药房太空舱（20 余城 100+ 台）、宁德时代产线（媒体转述） |
+| [星海图](../companies/星海图.md) | 轮式双臂 R1 系列 + 双足 Kengo + 机械臂 | EFM-1 双系统（慢 VLM + 快 VLA）「一脑多形」；G0 系列 VLA；Fast-WAM 世界模型 | Real2Sim2Real；GOD 开放世界真机数据集；RSR 空间智能引擎 / EDP 平台 | G0 模型与部署代码开源；GOD 数据集开源 | 轮式双臂规模交付，2026 新增双足 |
+| [智平方](../companies/智平方.md) | 轮式/通用 AlphaBot | RoboMamba、FiS-VLA 快慢双系统（自报 117.7 Hz、超 π0 约 30%）、4D 世界模型、类脑三层架构 | 「正反金字塔」数据观：量产前互联网/仿真/真机，进入场景后回环数据 | 宣称 AlphaBrain Platform 开源社区，2026-12-26 未核实到公开 GitHub/权重 | 工业柔性制造、生物制药、食品、零售；商业化与产能叙事强 |
+| [千寻智能](../companies/千寻智能.md) | 全尺寸人形 Moz1/Moz2 | Spirit v1.5（自报超 π0.5，RoboChallenge 66.09）→ v1.6 长程记忆；不走逐帧世界模型，用海量互联网视频预训练 | 「数据金字塔 / dirty data is key」：保留失败/扰动/遮挡；可穿戴采集降本约 1/10；20 万小时/10 万小时口径不一 | Spirit v1.5 称开源，未核实 GitHub/权重地址 | 先工业（宁德时代）→商服→家庭 |
+| [自变量机器人](../companies/自变量机器人.md) | 轮式双臂「量子 1/2 号」 | WALL-A VLA+世界模型融合 → WALL-B 世界统一模型 → WALL-WM 事件级世界模型 | 真实数据为主 + 自建数采工厂；XR Zero-G0 / Quanta Zero 无本体采集 | WALL-OSS（2025-09）、WALL-OSS-0.5、X-Tokenizer、XR Zero-G0 开源 | 完全端到端基座路线，不做「先硬件再补模型」 |
+| [星动纪元](../companies/星动纪元.md) | 全尺寸双足 STAR1/L7 + 半身 + 灵巧手 | ERA-42 原生端到端；Ctrl-World 世界模型；VLAW VLA+世界模型协同；HiRT 分频 VLA、iRe-VLA 在线 RL | 物流与灵巧手真实作业数据回流；公司称灵巧手数据行业最多（未量化） | Humanoid-Gym 开源；模型开源情况未核实 | 物流分拣/供包，3C/汽车/商服；硬件高动态（400 N·m、3.6–4 m/s） |
+| [它石智航](../companies/它石智航.md) | 工业机器人 + DexHand 灵巧手 | AWE（AI World Engine）3.0：「世界模型 × 动作生成」深度协同 | Human-Centric：自研 SenseHub 采集人的操作、力觉、决策数据；拒绝「遥操+纯仿真」捷径 | 未见官方 GitHub 或模型开源；数据开源仅公司表述 | 柔性线束装配等复杂工业任务 |
+| [优必选](../companies/优必选.md) | 工业人形 Walker S2 + 商业 + 家用 | Thinker 系列（Thinker-VLM/VLA/WM）；群脑网络 2.0 + Co-Agent 多机协同 | 十多年教育/服务/工业产线实训数据；具体规模未公开 | 称 Thinker 开源但未核实；整体闭源商业化 + 专利护城河 | 车厂搬运/分拣/质检；9880.HK，2023 上市 |
+| [加速进化](../companies/加速进化.md) | 科研/竞赛双足 T1 | 不做通用大模型：聚焦 S0 运控 + SDK/ROS/仿真器 + 部分 S1；S1/S2 靠联合研究中心补齐 | 赛事、教育、开发者使用数据；无大规模工业数采工厂 | 支持 ROS/SDK/主流仿真器；Booster Studio 闭源 | 科研教育、足球赛事，定位「物理 AI 基础设施」 |
+| [傅利叶](../companies/傅利叶.md) | 康复机器人基本盘 + GR 系列人形 | 不做自研 VLA/世界模型；强调主动交互、快慢双路径，大脑依赖外部合作（如极佳视界） | 小规模数采厂 + 开源 Fourier ActionNet（首批 3 万条/约 140 h，LeRobot 格式） | FFTAI 工具链、ActionNet、fourier-lerobot 等 | 康复康养（300 余科室/2,000+ 机构）+ 人形交互 |
+| [众擎机器人](../companies/众擎机器人.md) | 双足 SA/PM 系列 + 全尺寸 T800 | EngineAI Awaken 五层（2 Hz 语义 + 100 Hz 运控）；Awaken-HI 全身移动操作 VLA；BFM 行为基础模型 | 偏人类第一视角：Awaken-Human 约 5 万小时、1,702 万片段；仿真 Awaken-Human-Sim | Awaken-Human 数据公开；Awaken-HI 代码在 GitHub；RL/ROS 框架开源 | 低价走量（SA/PM 3.85–8.8 万元）；2026 才把约 60% 资源转向大脑 |
+| [云深处](../companies/云深处.md) | 四足/轮足/人形 DR 系列 | DEEPRobotics-Brain：DR-WM-1.0、DR-VLA-2.0、DR-Agent、DR-APO、DR-Benchmark | 电力/消防/工业巡检现场数据 + 仿真；未见公开轨迹数据集 | 开源 RL/SDK 工具链（DeepRoboticsLab）；模型未开源 | 行业应用为主（X30 等）；科创板 IPO 在审 |
+| [小鹏机器人](../companies/小鹏机器人.md) | 双足人形 IRON | 第二代 VLA 2.0 端到端；X-World 世界模型（arXiv 2603.19979）、X-Foresight/X-Cache/X-Mind；VLA 3.0 分 S2/S1/S0 | 广州 5 万㎡数据工厂（250+ 场景、15 类岗位）+ 自动驾驶视觉/世界模型数据 | VLA 2.0「开源」是面向商业伙伴授权；社区代码以研究项目为主 | 复用汽车芯片/供应链；目标 2027 年量产上市 |
+| [松延动力](../companies/松延动力.md) | 万元级小尺寸双足 + 仿生人形 | HERON-World Model；HERON-CRA 长时序记忆（>1 分钟，自报叠袜 97.8% vs 基线 38.5%）、HERON-Spatial 3D/4D | 教育/商演/文旅现场 + 仿真；不建大规模数采厂；2026 建独立模型团队 | SDK / RL 环境开源；HERON 模型未见代码 | 教育、文旅、商演、陪伴，先走量 |
+| [逐际动力](../companies/逐际动力.md) | 四轮足 + 多形态双足 + 全尺寸人形 | 三层：S0 全身运控；S1 VLA/WAM（FluxVLA Engine、LimX VGM）；S2 具身 Agentic OS「LimX COSA」 | 人类视频零真机训练（LimX VGM）；TRON 2 原生支持 VLA 采数，社区开放真机数据 | FluxVLA/FluxBisim/FluxDAgger 等开源；GMR 重定向；部分 SDK 仓库与官网口径不一致 | 主动不把工厂当主场景，主攻商业服务，最终家庭 |
+| [越疆科技](../companies/越疆科技.md) | 协作机械臂（10 万台）+ 双足/轮式/多足 | DOBOT-VLA → 空弈 DobotWAM 世界动作模型（自报 LIBERO 99.25%、UNOBench 登顶） | X-Trainer 双臂遥操（25 Hz、±0.05 mm）+ VR 采集；面向教育科研客户 | 机械臂/Atom SDK、ROS2、URDF 较完整；Dobot-VLA/WAM 权重代码未见 | 教育、工业、文娱、家庭；2432.HK（2024 上市） |
+| [优艾智合](../companies/优艾智合.md) | 工业移动操作机器人 + 「天演」人形 | MAIC 工业具身模型 → FabriX「智合」边端双架构多模态 MoE + 机理先验 + 双回路校验；FabriGym、MOMABase | 工业现场真机遥操/运行数据；无公开轨迹数据集；「50 条数据训练达 90%」为公司口径 | 几乎没有自研开源（GitHub 仅 2 个 fork） | 半导体/工业物流、巡检运维；03671.HK 预期 2026-12-30 挂牌 |
+| [乐聚智能](../companies/乐聚智能.md) | 全尺寸夸父 + 中小型鲁班 + 教育 Aelos | 公开模型少；夸父强调高动态双足（可跳跃）；2024 接入开源鸿蒙与华为云 CloudRobo | 主要靠科研教育/数据采集/园区客户；招股书拟投数据集；关节模组 82.82% 来自单一供应商 | 未见公开模型/权重/GitHub | 2025 营收 2.58 亿元、夸父 577 台；创业板 IPO 受理后 2026-09 因财务资料过期中止 |
+| [星尘智能](../companies/星尘智能.md) | 绳驱人形 S 系列 / T 系列（T1 8.99 万元起） | Lumo 基座 + DuoCore 快慢系统；Lumo-2 面向家庭的隐式世界动作模型 | 视频/人体动捕 + 第一人称触觉、力觉、视觉数据 | 未见公开 GitHub/权重 | 零售、文旅、工业、科研教育；2026-10 估值 150 亿元 |
+| [开普勒](../companies/开普勒机器人.md) | 工业人形 K2 大黄蜂 + 四足 + 灵巧手 | 分层 VLA+ 语义执行；强化学习 + 模仿学习运控；主打硬件先行、核心部件自研 | 工业现场实测为主；无公开数据集 | 未见模型/代码开源 | 上汽通用物流、兆丰、纯米；2025 营收 433.72 万元；2026-05 控股权拟以不超过 3 亿元转让给杭州柯林 |
+| [原力灵机](../companies/原力灵机.md) | 模型/框架 + 通用本体 Apex + 物流仓储（并购 Atomix） | 「具身原生」DM0（2.4B）→ DM0.5；DW0.5 世界模型；Dexbotic 2.0、DFOL、DexOS、MaaS | 互联网/导航/具身数据平衡 + 高熵采集 + DFOL 现场数据回流；Atomix 物流场景 | 称 DM0 全面开源、Dexbotic 2.0 开源（仓库地址待核实）；MaaS 按 token 售卖 | 物流拆零拣选 Ferrata、3C、重型机械；累计融资超 20 亿元、估值超 200 亿元 |
+| [灵初智能](../companies/灵初智能.md) | 轮式双臂 + 五指灵巧手 + 数采手套（「小全栈」） | Psi-R2（WAM，Wan2.2 视频骨干）+ Psi-W0（动作条件世界模型）双系统；数据飞轮 | 人类数据为核心：Psi-SynEngine / 21 自由度外骨骼手套，10 万小时储备；开源首批 1,000 小时 | 开源人类手部操作全模态数据集；模型权重未见公开 | 物流分拣、光模块检测/包装、手机装配；2026-03 融资 20 亿元、2026-08 A 轮超亿美元 |
+| [穹彻智能](../companies/穹彻智能.md) | 模型层 + 多本体适配（轮式单臂、人形双臂） | Noematrix Brain 2.0「以力为中心」、力位混合后训练；新一代世界模型计划发布 | 外骨骼 CoMiner + 便携 RoboPocket「伴随式采集」；无锡「千企百万小时」联合体 | 未见公开 GitHub/权重/论文 | 零售药房「嵌入式升级」（2.5 ㎡、不改货架）、酒店洗衣、物流分拣；2026 A+A+ 数亿元 |
+| [维他动力](../companies/维他动力.md) | 消费级四足 Vbot 超能机器狗 + 人形 ATOM | 模型未公开；提出手足一体世界模型、Agentic OS 方向 | 消费级用户真实场景数据闭环；无公开数据集 | 未见开源 | 机器狗近 1.3 万元，2026-05 首批 500 台下线；2025 营收 4.85 万元 → 2026H1 1,093.72 万元 |
+| [灵心巧手](../companies/灵心巧手.md) | 灵巧手 Linker Hand 全系 + 机械臂/人形/数采手套（零部件） | 「灵心造物大模型」细节少；LinkerSkillNet 技能库 + Dex-Serl 真机 RL + Linker Studio | 灵巧手联网数据 + Open TeleDex 遥操 + ETG/FFG 手套 | 未见模型/代码开源（产品参数公开详细） | 称月销超千台、单月超 4,000 台、高自由度灵巧手份额 80%+；2026-04 B+ 轮估值约 200 亿元 |
+| [戴盟机器人](../companies/戴盟机器人.md) | 视触觉传感器 + 触觉灵巧手 + 数据与模型（感知零部件） | VTLA 视觉—触觉—语言—动作；Touch-R1 触觉推理（NeurIPS 2026）；Daimon-TWM 触觉锚定世界模型 | Daimon-Infinity 含触觉全模态数据集 + 带力/触觉反馈遥操；开源数据下载超 1,000 万次（口径） | 开源触觉数据集、TouchReason-1M/Bench；权重未核实 | 传感器万片/数万片出货，客户含 OpenAI、Figure、Meta、BMW 等；近半年融资 10 亿元 |
+| [帕西尼感知](../companies/帕西尼感知.md) | 多维触觉传感器 + 触觉灵巧手 + TORA 人形 + 数据工厂 | OmniVTLA 全模态大模型（细节少）；霍尔式 ITPU 多维触觉 | 「以人为中心」全模态实采；天津、宿迁、武汉、自贡数据工厂；称具身数据合规出海 | 未见开源 | 比亚迪、京东「客户变股东」；京东分拣、吉利线束；累计融资 35 亿元，2026-09 IPO 辅导备案 |
 
 ## 二、五条技术路线拆解
 
 ### 1）模型层 vs 本体全栈：谁在卖「大脑」
 
 - **模型层/基础设施**：
-  - [Physical Intelligence](../companies/physical-intelligence.md) 不造硬件，只做跨本体 VLA：从 π0（PaliGemma + 流匹配动作块）到 π0.7（记忆、在线 RL、条件控制），再到 π1（Qwen3-8B 主干、动作/图像/视频/文本「动作原生」预训练）。它的路线问题是**数据全自采、算力自付，但开源只到 π0.5、新模型转 API**。
-  - [NVIDIA](../companies/nvidia.md) 不造机器人，卖「数据采集（Isaac Teleop）→ 仿真（Isaac Sim/Lab/Newton）→ 合成数据（GR00T-Mimic/Dreams）→ 模型（GR00T + Cosmos）→ 部署（Isaac ROS/Jetson）」全栈，靠硬件/生态收费。
-  - **模型/数据 + 轻本体**：[原力灵机](../companies/dexmal.md)（具身原生 DM0/DM0.5 + Dexbotic/DFOL/DexOS，并购 Atomix 拿物流场景，后补 Apex 本体）、[灵初智能](../companies/psirobot.md)（「小全栈」：Psi-R2/Psi-W0 + 人类数据，核心零部件定制而非深度自研）、[穹彻智能](../companies/noematrix.md)（Noematrix Brain 适配轮式单臂/人形双臂等多本体）。它们都强调模型/数据是核心，硬件不是主战场或只做集成。
+  - [Physical Intelligence](../companies/物理智能.md) 不造硬件，只做跨本体 VLA：从 π0（PaliGemma + 流匹配动作块）到 π0.7（记忆、在线 RL、条件控制），再到 π1（Qwen3-8B 主干、动作/图像/视频/文本「动作原生」预训练）。它的路线问题是**数据全自采、算力自付，但开源只到 π0.5、新模型转 API**。
+  - [NVIDIA](../companies/英伟达.md) 不造机器人，卖「数据采集（Isaac Teleop）→ 仿真（Isaac Sim/Lab/Newton）→ 合成数据（GR00T-Mimic/Dreams）→ 模型（GR00T + Cosmos）→ 部署（Isaac ROS/Jetson）」全栈，靠硬件/生态收费。
+  - **模型/数据 + 轻本体**：[原力灵机](../companies/原力灵机.md)（具身原生 DM0/DM0.5 + Dexbotic/DFOL/DexOS，并购 Atomix 拿物流场景，后补 Apex 本体）、[灵初智能](../companies/灵初智能.md)（「小全栈」：Psi-R2/Psi-W0 + 人类数据，核心零部件定制而非深度自研）、[穹彻智能](../companies/穹彻智能.md)（Noematrix Brain 适配轮式单臂/人形双臂等多本体）。它们都强调模型/数据是核心，硬件不是主战场或只做集成。
 - **本体 + 模型全栈**：智元、宇树、星海图、星动纪元、自变量、小鹏、优必选、众擎、逐际、智平方、千寻、它石、银河通用、乐聚、星尘、开普勒、维他动力（消费级四足 + 人形）等。好处是软硬件联合设计（动作空间、相机、灵巧手、运控接口自己定），坏处是模型很难脱离自家硬件独立验证，且同时烧硬件、模型和数据三份钱。
-- **只做本体/平台，不做通用大模型**：[加速进化](../companies/booster-robotics.md)（S0 + SDK/OS，把 S1/S2 留给上层）、[傅利叶](../companies/fourier.md)（康复本体 + 交互，模型靠合作）、[优艾智合](../companies/youibot.md)（工业移动操作项目制 + 场景模型）；以及以核心零部件/感知为主、模型作为配套的 [灵心巧手](../companies/linkerbot.md)（灵巧手 + 技能库）、[戴盟机器人](../companies/daimon.md)（视触觉传感器 + 触觉手 + 触觉模型）、[帕西尼感知](../companies/paxini.md)（触觉传感器 + 灵巧手 + 人形 + 数据工厂）。
+- **只做本体/平台，不做通用大模型**：[加速进化](../companies/加速进化.md)（S0 + SDK/OS，把 S1/S2 留给上层）、[傅利叶](../companies/傅利叶.md)（康复本体 + 交互，模型靠合作）、[优艾智合](../companies/优艾智合.md)（工业移动操作项目制 + 场景模型）；以及以核心零部件/感知为主、模型作为配套的 [灵心巧手](../companies/灵心巧手.md)（灵巧手 + 技能库）、[戴盟机器人](../companies/戴盟机器人.md)（视触觉传感器 + 触觉手 + 触觉模型）、[帕西尼感知](../companies/帕西尼感知.md)（触觉传感器 + 灵巧手 + 人形 + 数据工厂）。
 
 ### 2）VLA 内部：从单模型到双系统/分层
 
 几乎所有公司 2026 年的 VLA 都强调「快慢结合 / 分层」：
 
-- **异步双系统**：[智元 GO-2](../companies/agibot.md)「动作思维链 + 异步双系统：低频规划、高频跟随」；[星海图 EFM-1](../companies/galaxea.md)「慢思考 VLM + 快执行 VLA」；[智平方 FiS-VLA](../companies/ai2-robotics.md) 快慢双系统；[小鹏 VLA 3.0](../companies/xpeng-robotics.md) S2/S1/S0 三层；[逐际 COSA](../companies/limx-dynamics.md) S0/S1/S2 + 具身 Agentic OS；[众擎 Awaken](../companies/engineai.md) 五层、2 Hz 语义 + 100 Hz 运控解耦。
-- **单模型 VLA + 动作块**：[PI π0→π0.7](../companies/physical-intelligence.md)、[宇树 UnifoLM-VLA/WLA](../companies/unitree.md)、[越疆 DOBOT-VLA](../companies/dobot.md)、[云深处 DR-VLA-2.0](../companies/deep-robotics.md)。
-- **2026-12 新增样本**：[原力灵机 DM0→DM0.5](../companies/dexmal.md) 走「具身原生」预训练，强调多源数据混合和跨本体迁移；[灵初 Psi-R2](../companies/psirobot.md) 用视频生成骨干同时输出未来帧和动作，再配 Psi-W0 做评估和 RL；[穹彻 Noematrix Brain](../companies/noematrix.md) 强调「以力为中心」的力位混合后训练；[乐聚](../companies/leju.md)、[星尘](../companies/astribot.md)、[戴盟](../companies/daimon.md)、[帕西尼](../companies/paxini.md) 更多是产品级或论文级描述，系统细节公开有限。
+- **异步双系统**：[智元 GO-2](../companies/智元机器人.md)「动作思维链 + 异步双系统：低频规划、高频跟随」；[星海图 EFM-1](../companies/星海图.md)「慢思考 VLM + 快执行 VLA」；[智平方 FiS-VLA](../companies/智平方.md) 快慢双系统；[小鹏 VLA 3.0](../companies/小鹏机器人.md) S2/S1/S0 三层；[逐际 COSA](../companies/逐际动力.md) S0/S1/S2 + 具身 Agentic OS；[众擎 Awaken](../companies/众擎机器人.md) 五层、2 Hz 语义 + 100 Hz 运控解耦。
+- **单模型 VLA + 动作块**：[PI π0→π0.7](../companies/物理智能.md)、[宇树 UnifoLM-VLA/WLA](../companies/宇树科技.md)、[越疆 DOBOT-VLA](../companies/越疆科技.md)、[云深处 DR-VLA-2.0](../companies/云深处.md)。
+- **2026-12 新增样本**：[原力灵机 DM0→DM0.5](../companies/原力灵机.md) 走「具身原生」预训练，强调多源数据混合和跨本体迁移；[灵初 Psi-R2](../companies/灵初智能.md) 用视频生成骨干同时输出未来帧和动作，再配 Psi-W0 做评估和 RL；[穹彻 Noematrix Brain](../companies/穹彻智能.md) 强调「以力为中心」的力位混合后训练；[乐聚](../companies/乐聚智能.md)、[星尘](../companies/星尘智能.md)、[戴盟](../companies/戴盟机器人.md)、[帕西尼](../companies/帕西尼感知.md) 更多是产品级或论文级描述，系统细节公开有限。
 - **本仓库 [System 0/1/2](system-0-1-2.md)** 提供了统一视角：S0 全身运控、S1 VLA 技能、S2 慢规划/记忆/世界模型。大多数中国公司的差异不在「是否三层」这种口号，而在 S0 是学出来的还是传统控制、S1 数据多少、S2 是否真的闭环。
 
 ### 3）世界模型 / WAM 路线：几乎人人都有，证据差异最大
@@ -80,27 +80,27 @@ updated: 2026-12-28
 
 | 公司 | 世界模型相关模型 | 定位（按公开笔记） |
 |---|---|---|
-| [NVIDIA](../companies/nvidia.md) | Cosmos、GR00T 2 | 世界模型 + VLA 结合的平台化产品，发布与基准成绩为官方口径 |
-| [宇树](../companies/unitree.md) | UnifoLM-WMA-0、WLA-1.0 | WMA 可作为交互式仿真器生成数据或接动作头；WLA 统一世界/语言/动作 |
-| [智元](../companies/agibot.md) | GE 系列世界动作模型、GO-2 | 与 Genie Sim 数据平台和 GO 系列策略协同，细节公开有限 |
-| [星动纪元](../companies/robotera.md) | Ctrl-World、VLAW | 与 Chelsea Finn 团队合作；VLAW 主打 VLA 与世界模型协同进化；WorldArena 排名为公司/媒体转述 |
-| [自变量](../companies/x-square.md) | WALL-B、WALL-WM、WALL-OSS | 从 VLA 转向「世界统一模型」；WALL-WM 强调事件级对齐而非逐帧；有开源代码 |
-| [它石智航](../companies/tars.md) | AWE 3.0 | 「世界模型 × 动作生成」，未公开论文/权重/评测细节 |
-| [银河通用](../companies/galbot.md) | LDA-1B | 跨本体世界-动作模型，公开程度低于开源公司 |
-| [星海图](../companies/galaxea.md) | Fast-WAM | 世界模型方向，与 G0 VLA 并列；论文/仓库待核实 |
-| [智平方](../companies/ai2-robotics.md) | 4D 世界模型、类脑三层 | 叙事完整，论文/权重基本未公开 |
-| [云深处](../companies/deep-robotics.md) | DR-WM-1.0 | 以论文/发布稿公开，未见开源代码 |
-| [小鹏](../companies/xpeng-robotics.md) | X-World、X-Foresight、X-Cache、X-Mind | X-World 有技术报告（arXiv 2603.19979），其余为 CVPR 2026 披露 |
-| [松延动力](../companies/noetix.md) | HERON-World Model、HERON-CRA/Spatial | 自报长时序记忆指标，未见代码/论文 |
-| [越疆](../companies/dobot.md) | 空弈 DobotWAM | 自报 LIBERO/UNOBench 成绩，未见论文与第三方复现 |
-| [逐际动力](../companies/limx-dynamics.md) | X-World、LimX VGM | VGM 用人类视频零真机训练；X-World 是 2026-11 生态计划一部分 |
-| [加速进化](../companies/booster-robotics.md)、[傅利叶](../companies/fourier.md) | 不做自研通用世界模型 | 路线选择不同：聚焦本体/运控或交互/康复 |
-| [原力灵机](../companies/dexmal.md) | DW0.5 | 作为 DFOL 2.0 的高保真仿真器驱动机器人 RL，公司称真机数据需求降 60%、训练成本降 40% |
-| [灵初智能](../companies/psirobot.md) | Psi-W0 | 动作条件世界模型，用于策略评估、人类→机器人数据转换和 RL 训练；公司披露的细节相对多 |
-| [星尘智能](../companies/astribot.md) | Lumo-2 | 面向家庭的「隐式世界动作模型」，仅发布口径，未见论文/权重 |
-| [戴盟机器人](../companies/daimon.md) | Daimon-TWM | 触觉锚定世界模型，强调接触物理；未见论文/权重细节 |
-| [穹彻智能](../companies/noematrix.md) | 未命名 | 2026-06 报道称计划发布新一代具身智能世界模型，截至 2026-12 未见名称或论文 |
-| [乐聚](../companies/leju.md)、[开普勒](../companies/kepler.md)、[维他动力](../companies/vbot.md)、[灵心巧手](../companies/linkerbot.md)、[帕西尼](../companies/paxini.md) | 未见公开自研世界模型 | 分别以本体/工业场景、灵巧手、触觉感知与数据为主（帕西尼有 OmniVTLA 全模态模型，但不是世界模型口径） |
+| [NVIDIA](../companies/英伟达.md) | Cosmos、GR00T 2 | 世界模型 + VLA 结合的平台化产品，发布与基准成绩为官方口径 |
+| [宇树](../companies/宇树科技.md) | UnifoLM-WMA-0、WLA-1.0 | WMA 可作为交互式仿真器生成数据或接动作头；WLA 统一世界/语言/动作 |
+| [智元](../companies/智元机器人.md) | GE 系列世界动作模型、GO-2 | 与 Genie Sim 数据平台和 GO 系列策略协同，细节公开有限 |
+| [星动纪元](../companies/星动纪元.md) | Ctrl-World、VLAW | 与 Chelsea Finn 团队合作；VLAW 主打 VLA 与世界模型协同进化；WorldArena 排名为公司/媒体转述 |
+| [自变量](../companies/自变量机器人.md) | WALL-B、WALL-WM、WALL-OSS | 从 VLA 转向「世界统一模型」；WALL-WM 强调事件级对齐而非逐帧；有开源代码 |
+| [它石智航](../companies/它石智航.md) | AWE 3.0 | 「世界模型 × 动作生成」，未公开论文/权重/评测细节 |
+| [银河通用](../companies/银河通用.md) | LDA-1B | 跨本体世界-动作模型，公开程度低于开源公司 |
+| [星海图](../companies/星海图.md) | Fast-WAM | 世界模型方向，与 G0 VLA 并列；论文/仓库待核实 |
+| [智平方](../companies/智平方.md) | 4D 世界模型、类脑三层 | 叙事完整，论文/权重基本未公开 |
+| [云深处](../companies/云深处.md) | DR-WM-1.0 | 以论文/发布稿公开，未见开源代码 |
+| [小鹏](../companies/小鹏机器人.md) | X-World、X-Foresight、X-Cache、X-Mind | X-World 有技术报告（arXiv 2603.19979），其余为 CVPR 2026 披露 |
+| [松延动力](../companies/松延动力.md) | HERON-World Model、HERON-CRA/Spatial | 自报长时序记忆指标，未见代码/论文 |
+| [越疆](../companies/越疆科技.md) | 空弈 DobotWAM | 自报 LIBERO/UNOBench 成绩，未见论文与第三方复现 |
+| [逐际动力](../companies/逐际动力.md) | X-World、LimX VGM | VGM 用人类视频零真机训练；X-World 是 2026-11 生态计划一部分 |
+| [加速进化](../companies/加速进化.md)、[傅利叶](../companies/傅利叶.md) | 不做自研通用世界模型 | 路线选择不同：聚焦本体/运控或交互/康复 |
+| [原力灵机](../companies/原力灵机.md) | DW0.5 | 作为 DFOL 2.0 的高保真仿真器驱动机器人 RL，公司称真机数据需求降 60%、训练成本降 40% |
+| [灵初智能](../companies/灵初智能.md) | Psi-W0 | 动作条件世界模型，用于策略评估、人类→机器人数据转换和 RL 训练；公司披露的细节相对多 |
+| [星尘智能](../companies/星尘智能.md) | Lumo-2 | 面向家庭的「隐式世界动作模型」，仅发布口径，未见论文/权重 |
+| [戴盟机器人](../companies/戴盟机器人.md) | Daimon-TWM | 触觉锚定世界模型，强调接触物理；未见论文/权重细节 |
+| [穹彻智能](../companies/穹彻智能.md) | 未命名 | 2026-06 报道称计划发布新一代具身智能世界模型，截至 2026-12 未见名称或论文 |
+| [乐聚](../companies/乐聚智能.md)、[开普勒](../companies/开普勒机器人.md)、[维他动力](../companies/维他动力.md)、[灵心巧手](../companies/灵心巧手.md)、[帕西尼](../companies/帕西尼感知.md) | 未见公开自研世界模型 | 分别以本体/工业场景、灵巧手、触觉感知与数据为主（帕西尼有 OmniVTLA 全模态模型，但不是世界模型口径） |
 
 **判断（我的分析）**：到 2026 年底，世界模型已经变成融资与发布会的标准配置；真正能核对的是「有没有论文、权重、代码、第三方基准」。目前可复现证据相对多的是开源倾向较强的宇树、自变量、星海图、逐际、星动（论文/开源框架），而它石、智平方、松延、越疆等主要是公司口径，需要打折看。
 
@@ -116,10 +116,10 @@ updated: 2026-12-28
 
 2026-12-28 新增的 10 家又补充了几条数据路线：
 
-- **人类操作数据 / 穿戴采集**：[灵初](../companies/psirobot.md)（21 自由度外骨骼触觉手套，10 万小时人类数据，开源 1,000 小时）、[穹彻](../companies/noematrix.md)（CoMiner 外骨骼 + RoboPocket 便携采集）、[星尘](../companies/astribot.md)（真实世界视频 + 人体动捕 + 第一人称触觉/力觉数据）。
-- **触觉多模态数据**：[戴盟](../companies/daimon.md)（Daimon-Infinity、TouchReason-1M，开源数据集下载超 1,000 万次）、[帕西尼](../companies/paxini.md)（「以人为中心」全模态实采，天津/宿迁/武汉/自贡数据工厂）。
-- **消费级真实场景闭环**：[维他动力](../companies/vbot.md) 把机器狗直接卖给消费者，用真实使用数据反哺模型。
-- **工业现场与场景数据**：[乐聚](../companies/leju.md)（2025 年数据采集成为夸父第一大应用场景，占 44.94%）、[开普勒](../companies/kepler.md)（工厂实测）、[原力灵机](../companies/dexmal.md)（Atomix 物流场景 + DFOL 数据回流）、[灵心巧手](../companies/linkerbot.md)（联网灵巧手的操作数据）。
+- **人类操作数据 / 穿戴采集**：[灵初](../companies/灵初智能.md)（21 自由度外骨骼触觉手套，10 万小时人类数据，开源 1,000 小时）、[穹彻](../companies/穹彻智能.md)（CoMiner 外骨骼 + RoboPocket 便携采集）、[星尘](../companies/星尘智能.md)（真实世界视频 + 人体动捕 + 第一人称触觉/力觉数据）。
+- **触觉多模态数据**：[戴盟](../companies/戴盟机器人.md)（Daimon-Infinity、TouchReason-1M，开源数据集下载超 1,000 万次）、[帕西尼](../companies/帕西尼感知.md)（「以人为中心」全模态实采，天津/宿迁/武汉/自贡数据工厂）。
+- **消费级真实场景闭环**：[维他动力](../companies/维他动力.md) 把机器狗直接卖给消费者，用真实使用数据反哺模型。
+- **工业现场与场景数据**：[乐聚](../companies/乐聚智能.md)（2025 年数据采集成为夸父第一大应用场景，占 44.94%）、[开普勒](../companies/开普勒机器人.md)（工厂实测）、[原力灵机](../companies/原力灵机.md)（Atomix 物流场景 + DFOL 数据回流）、[灵心巧手](../companies/灵心巧手.md)（联网灵巧手的操作数据）。
 
 ### 5）本体、价格带与落地场景
 
@@ -174,7 +174,7 @@ updated: 2026-12-28
 
 ## 相关笔记
 
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)、[NVIDIA](../companies/nvidia.md)、[宇树科技](../companies/unitree.md)、[智元机器人](../companies/agibot.md)、[银河通用](../companies/galbot.md)、[星海图](../companies/galaxea.md)、[智平方](../companies/ai2-robotics.md)、[千寻智能](../companies/spirit-ai.md)、[自变量机器人](../companies/x-square.md)、[星动纪元](../companies/robotera.md)、[它石智航](../companies/tars.md)、[优必选](../companies/ubtech.md)、[加速进化](../companies/booster-robotics.md)、[傅利叶](../companies/fourier.md)、[众擎机器人](../companies/engineai.md)、[云深处](../companies/deep-robotics.md)、[小鹏机器人](../companies/xpeng-robotics.md)、[松延动力](../companies/noetix.md)、[逐际动力](../companies/limx-dynamics.md)、[越疆科技](../companies/dobot.md)、[优艾智合](../companies/youibot.md)、[乐聚智能](../companies/leju.md)、[星尘智能](../companies/astribot.md)、[开普勒](../companies/kepler.md)、[原力灵机](../companies/dexmal.md)、[灵初智能](../companies/psirobot.md)、[穹彻智能](../companies/noematrix.md)、[维他动力](../companies/vbot.md)、[灵心巧手](../companies/linkerbot.md)、[戴盟机器人](../companies/daimon.md)、[帕西尼感知](../companies/paxini.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)、[NVIDIA](../companies/英伟达.md)、[宇树科技](../companies/宇树科技.md)、[智元机器人](../companies/智元机器人.md)、[银河通用](../companies/银河通用.md)、[星海图](../companies/星海图.md)、[智平方](../companies/智平方.md)、[千寻智能](../companies/千寻智能.md)、[自变量机器人](../companies/自变量机器人.md)、[星动纪元](../companies/星动纪元.md)、[它石智航](../companies/它石智航.md)、[优必选](../companies/优必选.md)、[加速进化](../companies/加速进化.md)、[傅利叶](../companies/傅利叶.md)、[众擎机器人](../companies/众擎机器人.md)、[云深处](../companies/云深处.md)、[小鹏机器人](../companies/小鹏机器人.md)、[松延动力](../companies/松延动力.md)、[逐际动力](../companies/逐际动力.md)、[越疆科技](../companies/越疆科技.md)、[优艾智合](../companies/优艾智合.md)、[乐聚智能](../companies/乐聚智能.md)、[星尘智能](../companies/星尘智能.md)、[开普勒](../companies/开普勒机器人.md)、[原力灵机](../companies/原力灵机.md)、[灵初智能](../companies/灵初智能.md)、[穹彻智能](../companies/穹彻智能.md)、[维他动力](../companies/维他动力.md)、[灵心巧手](../companies/灵心巧手.md)、[戴盟机器人](../companies/戴盟机器人.md)、[帕西尼感知](../companies/帕西尼感知.md)
 - 其他专题：[VLA 概述](vla.md)、[WAM 概述](wam.md)、[世界模型与 WAM 的关系](world-model-wam.md)、[System 0/1/2](system-0-1-2.md)、[数据](data.md)、[评测](eval.md)、[仿真到现实](sim2real.md)、[灵巧操作与双臂](dexterous-bimanual.md)、[硬件与传感器](hardware.md)、[控制基础](control-foundations.md)、[软件基础设施](infrastructure.md)
 - 参考资源：[Embodied-AI-Guide 导读](../resources/embodied-ai-guide.md)、[资源清单 README](../resources/README.md)
 

@@ -2,7 +2,7 @@
 type: model
 tags: [vla, flow-matching, openpi, action-expert, pretraining]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # π0
@@ -178,7 +178,7 @@ updated: 2026-12-25
 
 ## 相关笔记
 
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)
 - 论文：[π0 论文](https://arxiv.org/abs/2410.24164)，RSS 2025；[FAST 动作分词器](../papers/2025-fast.md)
 - 代码：[openpi](../code/openpi.md)（[GitHub](https://github.com/Physical-Intelligence/openpi)）；[LeRobot](../code/lerobot.md)
 - 模型：[π0.5](pi05.md)、[π*0.6](pistar06.md)、[π0.7](pi07.md)、[π1](pi1.md)

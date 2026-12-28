@@ -2,7 +2,7 @@
 type: model
 tags: [vla, flow-matching, nvidia, dit, cross-embodiment]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # GR00T N1.7
@@ -132,7 +132,7 @@ Orin 上只对动作头用了 TensorRT，因为当时的 TensorRT 10.3 不支持
 
 ## 相关笔记
 
-- 公司：[英伟达](../companies/nvidia.md)
+- 公司：[英伟达](../companies/英伟达.md)
 - 论文：[GR00T N1 白皮书](https://arxiv.org/abs/2503.14734)；EgoScale（arXiv:2602.16710）
 - 代码：[Isaac-GR00T](../code/isaac-groot.md)
 - 模型：[GR00T 2](groot2.md)，NVIDIA 的下一代模型，改为世界动作模型；[π0.5](pi05.md)

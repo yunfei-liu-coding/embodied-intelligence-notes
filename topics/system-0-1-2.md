@@ -2,7 +2,7 @@
 type: topic
 tags: [embodied-ai, system-0, system-1, system-2, dual-system, hierarchical, whole-body-control, vla, overview]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # 具身智能的 System 0/1/2：从双过程理论到三层控制架构
@@ -320,7 +320,7 @@ Physical Intelligence 的 π 系列很少直接使用 System 0/1/2 的名字，�
 - 模型：[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)、[π1](../models/pi1.md)、[SONIC](../models/sonic.md)、[SmolVLA](../models/smolvla.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)、[SayCan](../papers/2022-saycan.md)、[Inner Monologue](../papers/2022-innermonologue.md)、[Gemini Robotics](../papers/2025-gemini-robotics.md)
 - 代码：[openpi](../code/openpi.md)、[Isaac-GR00T](../code/isaac-groot.md)、[LeRobot](../code/lerobot.md)、[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)、[legged_gym](../code/legged-gym.md)
-- 公司：[NVIDIA](../companies/nvidia.md)、[Physical Intelligence](../companies/physical-intelligence.md)、[智元](../companies/agibot.md)、[宇树](../companies/unitree.md)
+- 公司：[NVIDIA](../companies/英伟达.md)、[Physical Intelligence](../companies/物理智能.md)、[智元](../companies/智元机器人.md)、[宇树](../companies/宇树科技.md)
 
 ## 来源
 

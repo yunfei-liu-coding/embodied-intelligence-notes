@@ -4,7 +4,7 @@ repo: "unitreerobotics/unitree_rl_lab"
 commit: "4960b84732b0c2ec593dccbfe963fda1bcd7b1e3"
 tags: [code, rl, locomotion, humanoid, mimic, unitree, isaac-lab, onnxruntime, sim2real]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # unitree_rl_lab（unitreerobotics/unitree_rl_lab）
@@ -235,7 +235,7 @@ cd unitree_rl_lab/deploy/robots/g1_29dof && mkdir build && cd build && cmake .. 
 ## 相关笔记
 
 - 代码：[unitree_rl_gym](unitree-rl-gym.md)（上一代）、[Isaac Lab](isaac-lab.md)（基础框架）、[rsl_rl](rsl-rl.md)（PPO 实现）、[MuJoCo](mujoco.md)、[Isaac-GR00T](isaac-groot.md)
-- 公司：[宇树科技](../companies/unitree.md)、[NVIDIA](../companies/nvidia.md)
+- 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
 - 专题：[VLA 概述](../topics/vla.md)（与操作类 VLA 互补的运动控制路线）
 
 ## 来源

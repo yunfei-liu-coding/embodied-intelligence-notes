@@ -2,7 +2,7 @@
 type: model
 tags: [vla, flow-matching, world-model, rl, reasoning, closed-source]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # π1
@@ -217,7 +217,7 @@ updated: 2026-12-25
 
 ## 相关笔记
 
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)
 - 论文：*π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control*，2026-12-17 提交
 - 代码：未开源
 - 模型：[π0.5](pi05.md)；π0、π0.6、π0.7（笔记待写）

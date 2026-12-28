@@ -2,7 +2,7 @@
 type: topic
 tags: [world-model, vla, overview, video-generation]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # WAM（世界动作模型）概述
@@ -148,7 +148,7 @@ NVIDIA 的 DreamZero 让一个视频扩散 Transformer 同时预测未来的视�
 
 ### 近期的其他模型
 
-- **GR00T 2**（2026-11，NVIDIA）：基于 DreamZero 的研究路线，见 [英伟达](../companies/nvidia.md)。
+- **GR00T 2**（2026-11，NVIDIA）：基于 DreamZero 的研究路线，见 [英伟达](../companies/英伟达.md)。
 - **Cosmos 3 Policy**（2026-08，NVIDIA）：Cosmos 3 Policy 的 DROID 版本有 16B 的 Nano 和 4B 的 Edge 两种规格，4B 版本可以在 Jetson Thor 上以 15 Hz 运行。
 - **Kairos 3.2**（2026-12，商汤等）：细节待查。
 - **AWAM-0**（2026-12，OpenSpace Lab）：由推理模块和世界动作模块组成。
@@ -255,4 +255,4 @@ WAM 需要同时学习状态变化、动作的作用和直观物理。综述总�
 - arXiv:2612.09718（DexWAM）；机器之心：[让人类经验成为灵巧手的训练教材](https://cj.sina.com.cn/articles/view/3996876140/ee3b7d6c027018d4b)，2026-12-23
 - arXiv:2511.17502（RynnVLA-002），2025-11-25
 - NVIDIA 技术博客：[Beyond VLAs](https://developer.nvidia.com/blog/beyond-vlas-how-world-action-models-reshape-robot-manipulation)，2026-08-04
-- 本库已有笔记：[英伟达](../companies/nvidia.md)、[π1](../models/pi1.md)
+- 本库已有笔记：[英伟达](../companies/英伟达.md)、[π1](../models/pi1.md)

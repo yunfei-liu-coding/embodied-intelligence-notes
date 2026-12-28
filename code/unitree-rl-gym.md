@@ -4,7 +4,7 @@ repo: "unitreerobotics/unitree_rl_gym"
 commit: "276801e46c5d433564f24658bac64f254b7d2d4b"
 tags: [code, rl, locomotion, humanoid, unitree, isaac-gym, sim2real, legged-gym]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # unitree_rl_gym（unitreerobotics/unitree_rl_gym）
@@ -184,7 +184,7 @@ mkdir build && cd build && cmake .. && make -j4
 ## 相关笔记
 
 - 代码：[legged_gym](legged-gym.md)（框架基础）、[rsl_rl](rsl-rl.md)（PPO 实现）、[unitree_rl_lab](unitree-rl-lab.md)（官方继任者）、[MuJoCo](mujoco.md)、[Isaac Lab](isaac-lab.md)
-- 公司：[宇树科技](../companies/unitree.md)、[NVIDIA](../companies/nvidia.md)
+- 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
 - 专题：[VLA 概述](../topics/vla.md)（操作类 VLA 之外的运动控制路线）
 
 ## 来源

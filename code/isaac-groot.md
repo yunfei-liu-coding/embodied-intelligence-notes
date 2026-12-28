@@ -4,7 +4,7 @@ repo: "NVIDIA/Isaac-GR00T"
 commit: "83485ee431d67abd90f3d7032e917df368bef05f"
 tags: [code, vla, groot, nvidia, humanoid, finetune, flow-matching, dit, tensorrt, lerobot]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Isaac-GR00T（NVIDIA/Isaac-GR00T）
@@ -257,7 +257,7 @@ uv run torchrun --nproc_per_node=8 --master_port=29500 \
 ## 相关笔记
 
 - 模型：[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 代码：[Isaac Lab](isaac-lab.md)、[LeRobot](lerobot.md)、[openpi](openpi.md)、[OpenVLA-OFT](openvla-oft.md)、[SimplerEnv](simpler-env.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)

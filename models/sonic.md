@@ -2,7 +2,7 @@
 type: model
 tags: [humanoid, whole-body-control, motion-tracking, ppo, fsq, sim2real, open-source]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SONIC（GEAR-SONIC）
@@ -191,11 +191,11 @@ Unitree G1 上部署 124 条动作：
 
 ## 相关笔记
 
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 模型：[GR00T N1.7](groot-n17.md)、[GR00T 2](groot2.md)（上层 VLA，SONIC 对接的是 GR00T N1.5/N1.7）
 - 论文：[FAST](../papers/2025-fast.md)（动作 token 化的思路对照）
 - 代码：[Isaac Lab](../code/isaac-lab.md)（训练环境）、[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)、[legged_gym](../code/legged-gym.md)（G1 和运动控制的 RL 基础）
-- 公司：[宇树科技](../companies/unitree.md)（Unitree G1 硬件）
+- 公司：[宇树科技](../companies/宇树科技.md)（Unitree G1 硬件）
 - 项目页：[GEAR-SONIC](https://nvlabs.github.io/GEAR-SONIC/)；代码：[NVlabs/GR00T-WholeBodyControl](https://github.com/NVlabs/GR00T-WholeBodyControl)
 
 ## 来源

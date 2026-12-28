@@ -4,7 +4,7 @@ repo: https://github.com/Physical-Intelligence/openpi
 commit: 215abfb
 tags: [vla, pi0, flow-matching, finetune, serving]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # openpi
@@ -246,7 +246,7 @@ PyTorch 实现和 JAX 实现共用配置和推理接口。区别在于：
 - 方向概述：[VLA 概述](../topics/vla.md)
 - 代码：[LeRobot](lerobot.md)（openpi 用它的数据集格式）
 - 数据集：[LIBERO](../datasets/libero.md)、DROID（笔记待写）
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)
 
 ## 来源
 

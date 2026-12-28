@@ -2,7 +2,7 @@
 type: model
 tags: [wam, vla, flow-matching, nvidia, cosmos, cross-embodiment]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # GR00T 2
@@ -230,7 +230,7 @@ NVIDIA 博客称，GR00T 2 在 RoboCasa365、RoboLab、RoboDojo 和 MolmoSpaces 
 
 ## 相关笔记
 
-- 公司：[英伟达](../companies/nvidia.md)
+- 公司：[英伟达](../companies/英伟达.md)
 - 论文：白皮书 *GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation*（没有读到）
 - 代码：尚未发布
 - 数据集：[Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)（笔记待写）

@@ -2,7 +2,7 @@
 type: topic
 tags: [vla, overview, training, finetune]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # VLA（视觉-语言-动作模型）概述
@@ -50,7 +50,7 @@ p(a | o, l)
 - **π0.7**（2026-04）：用结构化的条件信息描述每条训练轨迹，包括执行质量、速度和失误情况。
 - **GR00T N1.7**（2026-07）和 **Xiaomi-Robotics-0** 等：在数据规模和训练配方上继续改进。
 - **GEN-0 / GEN-1**（Generalist AI）：用大规模可穿戴设备采集的第一人称数据训练。
-- **GR00T 2**（2026-11-09，NVIDIA）：改为基于世界动作模型的结构，见 [英伟达](../companies/nvidia.md)。
+- **GR00T 2**（2026-11-09，NVIDIA）：改为基于世界动作模型的结构，见 [英伟达](../companies/英伟达.md)。
 - **π1**（2026-12-16，Physical Intelligence）：不再从预训练 VLM 起步，改为以纯语言模型为起点，视觉和动作联合预训练。详见 [π1](../models/pi1.md)。
 - **UniVLA、Qwen-VLA** 等通用模型：同时处理操作和导航。
 
@@ -206,4 +206,4 @@ LIBERO、CALVIN 等仿真基准的分数已接近饱和。有证据显示，基�
 - Voxel51：[VLA models compared](https://voxel51.com/blog/vla-models-compared)，2026-11-03
 - arXiv:2509.09372（VLA-Adapter 论文及其模型卡的对比表）
 - ETRI：[VLM/VLA 기반 피지컬 AI 로봇 행동·이동지능 기술 동향](https://ettrends.etri.re.kr/ettrends/223/0905223012/)，2026-12
-- 本库已有笔记：[π0.5](../models/pi05.md)、[π1](../models/pi1.md)、[英伟达](../companies/nvidia.md)
+- 本库已有笔记：[π0.5](../models/pi05.md)、[π1](../models/pi1.md)、[英伟达](../companies/英伟达.md)

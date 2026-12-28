@@ -2,7 +2,7 @@
 type: dataset
 tags: [benchmark, simulation, kitchen, mobile-manipulation, robocasa, data-generation]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # RoboCasa
@@ -158,7 +158,7 @@ run_random_rollouts(env, num_rollouts=3, num_steps=100, video_path="/tmp/test.mp
 
 - 基准：[LIBERO](libero.md)、[LIBERO-Plus](libero-plus.md)、[RoboTwin 2.0](robotwin-2.md)；代码：[SimplerEnv](../code/simpler-env.md)
 - 模型：[Cosmos Policy](../models/cosmos-policy.md)（在 RoboCasa 上报 67.1%）、[π0.5](../models/pi05.md)、[GR00T 2](../models/groot2.md)、[π0](../models/pi0.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 代码：[robosuite](../code/robosuite.md)、[ManiSkill](../code/maniskill.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)
 - 专题：[VLA 概述](../topics/vla.md)
 

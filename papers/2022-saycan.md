@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2204.01691"
 tags: [rua, llm, planning, affordance, value-function, saycan]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SayCan：用机器人可行性给 LLM 规划落地
@@ -135,7 +135,7 @@ s* = argmax_s  p(s | instruction, history) × p(success | state, s)
 - 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
 - 论文：[Code as Policies](2022-code-as-policies.md)、[Inner Monologue](2022-innermonologue.md)、[ProgPrompt](2022-progprompt.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)、[RT-2](2023-rt2.md)
 - 模型：[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)（高层子任务策略对照）
-- 公司：[Physical Intelligence](../companies/physical-intelligence.md)
+- 公司：[Physical Intelligence](../companies/物理智能.md)
 
 ## 来源
 

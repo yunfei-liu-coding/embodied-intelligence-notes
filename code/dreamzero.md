@@ -4,7 +4,7 @@ repo: https://github.com/dreamzero0/dreamzero
 commit: ab790c198fbce33503358efbbd4187ce9a89adf3
 tags: [wam, video-model, flow-matching, nvidia, le-robot, training, inference]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # DreamZero 代码笔记
@@ -163,7 +163,7 @@ CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.run --standalone --nproc_pe
 - 方向：[WAM 概述](../topics/wam.md)、[世界模型与 WAM 的关系](../topics/world-model-wam.md)、[System 0/1/2](../topics/system-0-1-2.md)
 - 数据集：[DROID](../datasets/droid.md)、[AgiBot World](../datasets/agibot-world.md)
 - 代码：[LeRobot](../code/lerobot.md)、[LeRobot 深度阅读](../code/lerobot-deep.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 
 ## 来源
 

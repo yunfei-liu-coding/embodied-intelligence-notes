@@ -4,7 +4,7 @@ repo: "google-deepmind/mujoco"
 commit: "f282b94579a3818c7aa13b42f30fad1e9f0b97ef"
 tags: [code, simulation, physics, mujoco, physics-engine]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # MuJoCo（google-deepmind/mujoco）
@@ -201,7 +201,7 @@ renderer.close()
 
 - 代码：[Isaac Lab](isaac-lab.md)、[LeRobot](lerobot.md)、[openpi](openpi.md)
 - 数据集：[LIBERO](../datasets/libero.md)（基于 robosuite + MuJoCo）、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 公司：[NVIDIA](../companies/nvidia.md)
+- 公司：[NVIDIA](../companies/英伟达.md)
 - 模型：[SmolVLA](../models/smolvla.md)、[π0.5](../models/pi05.md)
 - 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
 
