@@ -6,7 +6,7 @@ year: 2018
 url: "https://arxiv.org/abs/1804.02717"
 tags: [locomotion, motion-imitation, reinforcement-learning, ppo, physics-based-animation, mocap, humanoid, deepmimic]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DeepMimic：用 PPO + 参考动作奖励，让物理仿真角色学会翻跟头、回旋踢和受扰恢复
@@ -125,7 +125,7 @@ DeepMimic 的答案：**用参考动作作为 imitation reward 的引导，用 P
 - 论文/模型：[SuperMimic](2026-supermimic.md)、[SONIC](../models/sonic.md)、[Dyna](1991-dyna.md)、[DAgger](2010-dagger.md)、[Dreamer](2020-dreamer.md)、[DayDreamer](2022-daydreamer.md)
 - 代码：[unitree-rl-gym](../code/unitree-rl-gym.md)、[unitree-rl-lab](../code/unitree-rl-lab.md)、[mujoco](../code/mujoco.md)、[legged-gym](../code/legged-gym.md)
 - 数据：[UMI](../datasets/umi.md)
-- 专题：[WAM 概述](../topics/wam.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

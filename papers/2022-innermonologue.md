@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2207.05608"
 tags: [rua, llm, planning, closed-loop, feedback, affordance]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Inner Monologue：把环境反馈写回 LLM 的提示里
@@ -136,7 +136,7 @@ Robot thought: The red block is picked up. I still need to put it in the red bow
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[SayCan](2022-saycan.md)、[Code as Policies](2022-code-as-policies.md)、[ProgPrompt](2022-progprompt.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)、[RT-2](2023-rt2.md)
 - 模型：[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)（分层 VLA 对照）
 

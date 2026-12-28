@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2206.14176"
 tags: [wam, world-model, model-based-rl, dreamer, real-robot, online-learning, quadruped, manipulation]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DayDreamer：把 Dreamer 世界模型直接搬到真实机器人上在线学习
@@ -100,7 +100,7 @@ DayDreamer 要回答三个问题：
 
 - 论文：[DreamerV3](2023-dreamerv3.md)、[DreamerV2](2021-dreamerv2.md)、[PlaNet](2019-planet.md)、[Dreamer](2020-dreamer.md)
 - 现代 WAM：[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Cosmos Policy](../models/cosmos-policy.md)、[Kairos](../models/kairos.md)、[UniPi](../models/unipi.md)、[GR-1](../models/gr1.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

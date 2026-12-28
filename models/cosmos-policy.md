@@ -15,7 +15,7 @@ Cosmos Policy 是 NVIDIA 的 Cosmos Lab 与斯坦福、哥伦比亚大学等合�
 
 ## 解决什么问题
 
-视频模型已经能生成符合物理规律的未来画面，把这种时空先验拿来做机器人策略是 2025 年后的一条新路线（即 [WAM（世界动作模型）](../topics/wam.md) 方向）。但已有做法通常有这些麻烦：
+视频模型已经能生成符合物理规律的未来画面，把这种时空先验拿来做机器人策略是 2025 年后的一条新路线（即 [WAM（世界动作模型）](../topics/WAM概述.md) 方向）。但已有做法通常有这些麻烦：
 
 - **多阶段后训练**：先拿视频模型做世界模型，再单独训练动作头或逆动力学模型，流程复杂。
 - **新增结构**：需要加动作编码器、动作解码器、专门的 action expert，破坏原视频模型的预训练结构。
@@ -155,7 +155,7 @@ Cosmos Policy 的问题是：能不能只靠一次后训练，把视频模型本
 - 论文：[Cosmos Policy](https://arxiv.org/abs/2601.16163)，2026-01-22
 - 代码：[NVlabs/cosmos-policy](https://github.com/NVlabs/cosmos-policy)；权重和数据：[Hugging Face](https://huggingface.co/collections/nvidia/cosmos-policy)
 - 模型：[DreamZero](dreamzero.md)、[GR00T 2](groot2.md)（WAM 同类工作）、[π0.7](pi07.md)（世界模型生成子目标）、[π0](pi0.md)（动作专家路线）
-- 专题：[WAM 概述](../topics/wam.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[RoboCasa](../datasets/robocasa.md)
 
 ## 来源

@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2503.20020"
 tags: [vla, gemini, embodied-reasoning, google-deepmind, aloha, dexterity, safety]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Gemini Robotics（含 Gemini Robotics-ER）
@@ -95,7 +95,7 @@ DeepMind 在博客里专门讲了分层安全：
 
 ## 相关笔记
 
-- 专题：[VLA 概述](../topics/vla.md)、[RUA 概述](../topics/rua.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[RUA 概述](../topics/RUA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 论文：[RT-2](2023-rt2.md)、[Code as Policies](2022-code-as-policies.md)、[VoxPoser](2023-voxposer.md)
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.6](../models/pistar06.md)、[MolmoAct 2](../models/molmoact2.md)、[SmolVLA](../models/smolvla.md)
 - 代码：[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[Octo](../code/octo.md)

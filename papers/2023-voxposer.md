@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2307.05973"
 tags: [rua, llm, vlm, value-map, motion-planning, zero-shot, mpc]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # VoxPoser：LLM 写代码拼 3D 值地图，运动规划生成轨迹
@@ -135,7 +135,7 @@ VoxPoser 是斯坦福大学（Wenlong Huang、Chen Wang、Ruohan Zhang、Yunzhu 
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 论文：[Code as Policies](2022-code-as-policies.md)、[SayCan](2022-saycan.md)、[Inner Monologue](2022-innermonologue.md)、[ProgPrompt](2022-progprompt.md)、[ReKep](2024-rekep.md)、[RT-2](2023-rt2.md)、[Diffusion Policy](2023-diffusion-policy.md)
 - 代码：[OpenVLA](../code/openvla.md)（VLA 路线对照）
 

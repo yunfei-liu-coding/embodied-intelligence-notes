@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2409.01652"
 tags: [rua, llm, vlm, keypoint, constraint, optimization, bimanual, zero-shot]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ReKep：用关系关键点约束描述操作任务
@@ -157,7 +157,7 @@ def rekep(keypoints):
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[VoxPoser](2023-voxposer.md)、[Code as Policies](2022-code-as-policies.md)、[SayCan](2022-saycan.md)、[Inner Monologue](2022-innermonologue.md)、[Diffusion Policy](2023-diffusion-policy.md)
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)（端到端 VLA 对照）
 

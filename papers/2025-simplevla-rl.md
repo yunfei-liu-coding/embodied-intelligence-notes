@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2509.09674"
 tags: [vla, rl, grpo, verl, open-source, robotwin, libero]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SimpleVLA-RL：用 GRPO 做 VLA 的在线强化学习
@@ -208,7 +208,7 @@ bash examples/run_openvla_oft_rl_twin2.sh
 - 代码：[OpenVLA-OFT](../code/openvla-oft.md)（被 RL 的模型）、[OpenVLA](../code/openvla.md)、[LIBERO](../datasets/libero.md)
 - 模型：[π0](../models/pi0.md)、[π*0.6](../models/pistar06.md)（另一种 RL 后训练路线，优势条件 + 真机数据）
 - 论文：[FAST](2025-fast.md)、[RT-2](2023-rt2.md)、[Diffusion Policy](2023-diffusion-policy.md)
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

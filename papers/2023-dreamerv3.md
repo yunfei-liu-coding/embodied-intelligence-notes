@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2301.04104"
 tags: [wam, world-model, model-based-rl, dreamer, rssm, minecraft, scaling]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DreamerV3：一套配置征服 150+ 任务的世界模型强化学习
@@ -104,7 +104,7 @@ DreamerV3 沿用 Dreamer 系列框架（世界模型 + 想象中训练 actor-cri
 
 - 模型/论文：[PlaNet](2019-planet.md)、[Dreamer](2020-dreamer.md)、[DreamerV2](2021-dreamerv2.md)、[DayDreamer](2022-daydreamer.md)
 - 现代 WAM：[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Cosmos Policy](../models/cosmos-policy.md)、[Kairos](../models/kairos.md)、[LingBot-VA](../models/lingbot-va.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

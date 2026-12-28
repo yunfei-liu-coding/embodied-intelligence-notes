@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2605.02881"
 tags: [vla, action-reasoning, flow-matching, kv-cache, open-source, bimanual, dataset, tokenizer]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # MolmoAct 2
@@ -177,7 +177,7 @@ Cortex AI 在多个双臂任务上系统性地做多次试验，评测 5 个策�
 - 模型：[π0](pi0.md)、[π0.5](pi05.md)、[π0.6](pistar06.md)、[Cosmos Policy](cosmos-policy.md)、[Xiaomi-Robotics-1](xiaomi-robotics-1.md)、[SmolVLA](smolvla.md)
 - 动作 tokenizer：[FAST](../papers/2025-fast.md)
 - 数据：[DROID](../datasets/droid.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、[AgiBot World](../datasets/agibot-world.md)
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 代码：[OpenVLA-OFT](../code/openvla-oft.md)（第三方评测对比基线）
 
 ## 来源

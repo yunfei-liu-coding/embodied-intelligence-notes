@@ -5,7 +5,7 @@
 > 覆盖：NVIDIA、AMD、沐曦 MetaX、摩尔线程 Moore Threads；附地平线/地瓜、高通作为参照。
 > 说明：用户口述的「沐熙」按 **沐曦（MetaX）** 整理。
 
-相关笔记：[具身智能 / 物理 AI 入门宣传参考资料清单](embodied-ai-promo-references.md)、[英伟达（NVIDIA）](../companies/英伟达.md)、[优必选（UBTECH）](../companies/优必选.md)、[VLA](../topics/vla.md)、[Sim2Real](../topics/sim2real.md)、[世界模型与 WAM](../topics/world-model-wam.md)。
+相关笔记：[具身智能 / 物理 AI 入门宣传参考资料清单](embodied-ai-promo-references.md)、[英伟达（NVIDIA）](../companies/英伟达.md)、[优必选（UBTECH）](../companies/优必选.md)、[VLA](../topics/VLA概述.md)、[Sim2Real](../topics/仿真到现实.md)、[世界模型与 WAM](../topics/世界模型与WAM的关系.md)。
 
 ---
 

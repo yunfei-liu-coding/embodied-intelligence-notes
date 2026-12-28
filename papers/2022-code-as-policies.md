@@ -6,14 +6,14 @@ year: 2022
 url: "https://arxiv.org/abs/2209.07753"
 tags: [rua, llm, code-generation, hierarchical-codegen, few-shot]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Code as Policies（CaP）
 
 Code as Policies 是 Google 在 2022-09-16 发布的工作（arXiv:2209.07753，v4 2023-05-25），发表在 ICRA 2023。作者包括 Jacky Liang、Wenlong Huang、Fei Xia、Peng Xu、Karol Hausman、Brian Ichter 等。
 
-核心想法：**让写代码的大语言模型直接生成机器人策略程序**。给定几条"语言指令 → Python 策略代码"的 few-shot 示例，LLM 把新指令重组成对感知输出、控制原语和第三方库（NumPy、Shapely）的调用。它把 [RUA（机器人智能体）](../topics/rua.md) 从"用 LLM 做规划"推进到"用 LLM 写可执行控制代码"。
+核心想法：**让写代码的大语言模型直接生成机器人策略程序**。给定几条"语言指令 → Python 策略代码"的 few-shot 示例，LLM 把新指令重组成对感知输出、控制原语和第三方库（NumPy、Shapely）的调用。它把 [RUA（机器人智能体）](../topics/RUA概述.md) 从"用 LLM 做规划"推进到"用 LLM 写可执行控制代码"。
 
 本笔记依据论文 v4 和项目页写成，我没有运行过代码。
 
@@ -110,7 +110,7 @@ for block_name, pt in zip(block_names, line_pts):
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[SayCan](2022-saycan.md)、[ProgPrompt](2022-progprompt.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)、[Inner Monologue](2022-innermonologue.md)
 - 模型：[RT-2](2023-rt2.md)、[π0](../models/pi0.md)（端到端 VLA 对照）
 

@@ -92,7 +92,7 @@ updated: 2026-12-28
 **数据复用**：
 - openpi 的 `docs/norm_stats.md` 给出 9 种机器人配置（ALOHA、DROID 版 Franka、UR5e、ARX 等），动作空间定义一致时可复用预训练统计量；自己数据则应使用自己的 stats，别混用。
 - OpenVLA/OFT 的 `unnorm_key` 与数据统计量存在 checkpoint 里，换数据集会直接导致动作尺度错误。
-- 微调数据量：小任务通常 **10–100 条演示**即可（ACT/DP/SmolVLA/OFT 的 LIBERO/ALOHA 流程），但跨本体/长程/多语言泛化需要大规模预训练（π0.5 1 万小时级、GR00T N1.7 2,160 万数据点/13 数据集）；数据规模与多样性关系见 [数据专题](data.md)。
+- 微调数据量：小任务通常 **10–100 条演示**即可（ACT/DP/SmolVLA/OFT 的 LIBERO/ALOHA 流程），但跨本体/长程/多语言泛化需要大规模预训练（π0.5 1 万小时级、GR00T N1.7 2,160 万数据点/13 数据集）；数据规模与多样性关系见 [数据专题](数据.md)。
 
 ## 六、许可证：代码 ≠ 权重，商用前逐项核对
 
@@ -116,14 +116,14 @@ updated: 2026-12-28
 
 1. **先确定硬约束**：目标本体（单臂夹爪 / 双臂 / 人形 / 灵巧手）、控制频率（通常 10–50 Hz，动态任务更高）、推理延迟预算、显卡显存、是否必须商用闭源分发。
 2. **数据量与格式**：少于 100 条演示的单任务 → ACT/DP/SmolVLA/OFT 小数据微调；已有 LeRobot 数据集 → SmolVLA/GR00T/openpi/MolmoAct 2/π0.5；HDF5 自采 → RDT-1B 或 ACT；需要跨本体泛化 → π0.5/GR00T N1.7/OFT（多本体数据预训练）。
-3. **任务结构**：单臂桌面 → π0.5/OFT/OpenVLA（理解结构）；双臂 → OFT ALOHA、RDT-1B、π0.5、MolmoAct 2；带记忆/世界模型 → 另看 [WAM 专题](world-model-wam.md)（LingBot-VA 等），别把 WAM 当普通 VLA 的性能/延迟口径比较。
+3. **任务结构**：单臂桌面 → π0.5/OFT/OpenVLA（理解结构）；双臂 → OFT ALOHA、RDT-1B、π0.5、MolmoAct 2；带记忆/世界模型 → 另看 [WAM 专题](世界模型与WAM的关系.md)（LingBot-VA 等），别把 WAM 当普通 VLA 的性能/延迟口径比较。
 4. **算力账**：算推理下限、LoRA 训练显存、全量训练显存；留 20–30% 余量；考虑 TensorRT/torch.compile、动作块长度、异步/延迟补偿（LeRobot RTC）。
 5. **许可与可复现性**：查代码 + 权重 + 数据 + 底模四层许可；确认论文/仓库版本、commit、依赖；看有没有第三方复现或统一评测结果，别只看论文表。
 
 ## 八、复现和评测注意事项
 
 - **固定环境**：OpenVLA 明确依赖 Python 3.10.13 / PyTorch 2.2.0 / flash-attn 2.5.5 等；OFT 提醒同卡训练同卡评测；这些仓库的版本锁死很重要。
-- **动作/归一化/预处理**：动作范围、通道顺序、图像旋转（LIBERO 第三人称图可能上下翻转）、相机命名、`unnorm_key`、数据集 stats 是最高频的报错来源；参见 [评测专题](eval.md) 的 8 条「基准分数不能直接对应真机」。
+- **动作/归一化/预处理**：动作范围、通道顺序、图像旋转（LIBERO 第三人称图可能上下翻转）、相机命名、`unnorm_key`、数据集 stats 是最高频的报错来源；参见 [评测专题](评测.md) 的 8 条「基准分数不能直接对应真机」。
 - **延迟测量要写清**：batch、相机数、分辨率、去噪步数、是否编译/TensorRT、是否包含通信与前后处理、块长、是否异步/RTC；不然数字没有可比性。
 - **小模型冒烟再上大模型**：先用 SmolVLA + LeRobot 的 SO100 任务或 openpi 的 LIBERO 配置跑通环境，再换自己的机器人；节省踩依赖坑的时间。
 - **检查训练数据泄漏**：`openvla-7b` 预训练数据已包含 LIBERO，LIBERO 微调/评测要开图像增强并谨慎解读高分。
@@ -141,8 +141,8 @@ updated: 2026-12-28
 
 - 模型：[SmolVLA](../models/smolvla.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)、[π1](../models/pi1.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[MolmoAct 2](../models/molmoact2.md)、[LingBot-VA](../models/lingbot-va.md)、[OpenVLA 论文](../papers/2024-openvla.md)
 - 代码：[openpi](../code/openpi.md)、[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[Isaac-GR00T](../code/isaac-groot.md)、[Octo](../code/octo.md)、[RDT-1B](../code/rdt.md)、[ACT](../code/act.md)、[LeRobot](../code/lerobot.md)、[LeRobot 深度阅读](../code/lerobot-deep.md)
-- 数据集与评测：[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)、[SimplerEnv](../code/simpler-env.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)、[评测专题](eval.md)
-- 其他专题：[VLA 概述](vla.md)、[VLA 的动作输出方式](action-output.md)、[数据](data.md)、[世界模型与 WAM 的关系](world-model-wam.md)、[公司技术路线对比](company-routes.md)
+- 数据集与评测：[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)、[SimplerEnv](../code/simpler-env.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)、[评测专题](评测.md)
+- 其他专题：[VLA 概述](VLA概述.md)、[VLA 的动作输出方式](动作输出方式.md)、[数据](数据.md)、[世界模型与 WAM 的关系](世界模型与WAM的关系.md)、[公司技术路线对比](公司技术路线对比.md)
 
 ## 来源
 

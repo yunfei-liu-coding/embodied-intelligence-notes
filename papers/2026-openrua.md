@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2610.02459"
 tags: [rua, code-as-policy, ros2, coding-agent, zero-shot, harness, visuomotor-policy]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # OpenRUA：只给 ROS 2 和终端，编码智能体就是零样本视觉运动策略
@@ -107,7 +107,7 @@ OpenRUA 来自 **伦敦大学学院（UCL）和卡内基梅隆大学（CMU）**�
 
 ## 相关笔记
 
-- 方向：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)、[System 0/1/2](../topics/system-0-1-2.md)
+- 方向：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)、[System 0/1/2](../topics/System-0-1-2三层架构.md)
 - 同期工作：[uni-robot-agent](2026-uni-robot-agent.md)、[Fast-RUA](2026-fast-rua.md)、[PEAR](2026-pear.md)、[X-Harness](2026-x-harness.md)
 - 前身：[SayCan](2022-saycan.md)、[Code as Policies](2022-code-as-policies.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)
 - 基准：[RoboDojo](../datasets/robodojo.md)、[RoboWild](../datasets/robowild.md)、[LIBERO](../datasets/libero.md)、[RoboCasa](../datasets/robocasa.md)

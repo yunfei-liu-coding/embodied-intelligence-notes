@@ -90,17 +90,17 @@ python examples/viewer.py --scene /path/to/data/scene_datasets/habitat-test-scen
 ## 我的判断
 
 - **定位清晰**：Habitat-Sim 是「室内导航 + 大规模 3D 扫描 + 高吞吐渲染/物理」的首选底座，VLN、ObjectNav、重排、社交导航方向的论文和 RL/IL 训练大量基于它；仓库性能数字（>10,000 FPS 渲染、>8,000 SPS Fetch）至今仍有竞争力。
-- **与操作类仿真器分工**：做桌面操作、VLA 微调、精细接触，通常用 [SAPIEN](sapien.md)/[ManiSkill](../code/maniskill.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[LIBERO](libero.md)、[RoboTwin 2.0](robotwin-2.md)；做移动操作/导航/人机协作再回到 Habitat。仓库现有 [软件基础设施](../topics/infrastructure.md) 也建议按「操作看 SAPIEN/MuJoCo，运动控制看 Isaac Lab」选型。
+- **与操作类仿真器分工**：做桌面操作、VLA 微调、精细接触，通常用 [SAPIEN](sapien.md)/[ManiSkill](../code/maniskill.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[LIBERO](libero.md)、[RoboTwin 2.0](robotwin-2.md)；做移动操作/导航/人机协作再回到 Habitat。仓库现有 [软件基础设施](../topics/软件基础设施.md) 也建议按「操作看 SAPIEN/MuJoCo，运动控制看 Isaac Lab」选型。
 - **2026 年使用要接受维护风险**：Meta 停止官方维护且 sim 已归档，但 Habitat 3.0 生态、数据与社区 fork 仍在；新项目应固定 commit/版本，别追 nightly；若要长期维护，评估社区 fork 或自建补丁。
 - **许可先看数据**：研究复现可用 HM3D/MP3D（非商业），但商用或对外服务要仔细核对每个场景数据集的条款。
 - **对工程师**：即使不做导航，Habitat 的 episode 配置、VectorEnv、Gym 接口和 headless 集群仿真方式也值得参考；代码演示 `examples/` 是学习「任务定义与仿真器解耦」的好样本。
 
 ## 相关笔记
 
-- 模型：[VLA 概述](../topics/vla.md)（导航/移动操作路线可对照 VLA 操作路线）
+- 模型：[VLA 概述](../topics/VLA概述.md)（导航/移动操作路线可对照 VLA 操作路线）
 - 代码/仿真器：[Habitat-Lab](habitat-lab.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[ManiSkill](../code/maniskill.md)、[robosuite](../code/robosuite.md)、[SimplerEnv](../code/simpler-env.md)、[SAPIEN](sapien.md)、[RLBench](rlbench.md)、[CALVIN](calvin.md)、[LIBERO](libero.md)
 - 公司：[NVIDIA](../companies/英伟达.md)
-- 专题：[Sim2Real](../topics/sim2real.md)、[评测](../topics/eval.md)、[软件基础设施](../topics/infrastructure.md)、[数据](../topics/data.md)
+- 专题：[Sim2Real](../topics/仿真到现实.md)、[评测](../topics/评测.md)、[软件基础设施](../topics/软件基础设施.md)、[数据](../topics/数据.md)
 - 资源：[模拟器选型与仓库清单](../resources/README.md)、[Embodied-AI-Guide 导读](../resources/embodied-ai-guide.md)
 
 ## 来源

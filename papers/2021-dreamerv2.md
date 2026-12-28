@@ -6,7 +6,7 @@ year: 2021
 url: "https://arxiv.org/abs/2010.02193"
 tags: [wam, world-model, model-based-rl, dreamer, rssm, discrete-latents, atari]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DreamerV2：离散世界模型达到 Atari 人类水平
@@ -125,7 +125,7 @@ RSSM 包含：
 - 论文：[PlaNet](2019-planet.md)、[Dreamer](2020-dreamer.md)、[DayDreamer](2022-daydreamer.md)、[DreamerV3](2023-dreamerv3.md)
 - 模型：[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Cosmos Policy](../models/cosmos-policy.md)、[Kairos](../models/kairos.md)
 - 生成式规划：[Diffuser](2022-diffuser.md)、[Diffusion Policy](2023-diffusion-policy.md)、[UniPi](../models/unipi.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

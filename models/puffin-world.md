@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2609.04196"
 tags: [world-model, wam, unified-multimodal, 3d-world-state, camera-control, gravity, depth, reconstruction]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Puffin-World：用「物理-几何-外观」三种原生 3D 世界状态统一理解、模拟与生成
@@ -161,7 +161,7 @@ Puffin-World 的答案：**一个统一模型 + 物理/几何/外观三种原生
 - 世界模型：[Mundo](mundo.md)、[Genie](genie.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[DreamDojo](dreamdojo.md)
 - WAM：[UniPi](unipi.md)、[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Kairos](kairos.md)、[GR-1](gr1.md)
 - 论文：[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Diffuser](../papers/2022-diffuser.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

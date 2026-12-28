@@ -260,7 +260,7 @@ uv run torchrun --nproc_per_node=8 --master_port=29500 \
 - 公司：[NVIDIA](../companies/英伟达.md)
 - 代码：[Isaac Lab](isaac-lab.md)、[LeRobot](lerobot.md)、[openpi](openpi.md)、[OpenVLA-OFT](openvla-oft.md)、[SimplerEnv](simpler-env.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

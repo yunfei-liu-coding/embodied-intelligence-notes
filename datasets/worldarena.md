@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2602.08971"
 tags: [benchmark, world-model, embodied, evaluation, video-generation, robottwin, ewmscore, human-evaluation, tsinghua]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # WorldArena：统一评测具身世界模型的「感知质量」与「功能效用」（16 指标 + 数据引擎/策略评估器/动作规划器 + EWMScore）
@@ -132,7 +132,7 @@ EWMScore 与各维度的 Pearson 相关：
 - 数据集：[RoboTwin 2.0](robotwin-2.md)、[ABC-130K](abc-130k.md)、[Agibot World](agibot-world.md)、[LIBERO-Plus](libero-plus.md)
 - 模型：[π0.5](../models/pi05.md)、[π0](../models/pi0.md)、[GR00T N1](../models/gr00t-n1.md)、[EgoScale](../models/egoscale.md)
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[DP3](../papers/2024-dp3.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

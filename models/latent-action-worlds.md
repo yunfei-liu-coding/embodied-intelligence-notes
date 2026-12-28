@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2601.05230"
 tags: [lam, world-model, latent-action, v-jepa, meta, fair, in-the-wild-video, yt-temporal-1b, planning, cem]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Learning Latent Action World Models In The Wild：在野生视频上学 latent action 世界模型
@@ -113,7 +113,7 @@ In-the-wild 视频（YouTube / Kinetics / RECON）带来新的挑战：
 - WAM/世界模型：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[UniPi](unipi.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)、[Puffin-World](puffin-world.md)
 - 论文：[Dyna](../papers/1991-dyna.md)、[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Diffuser](../papers/2022-diffuser.md)、[ACVP](../papers/2015-acvp.md)
 - VLA：[π0](pi0.md)、[π0.7](pi07.md)、[π*0.6](pistar06.md)、[OpenVLA 代码笔记](../code/openvla.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

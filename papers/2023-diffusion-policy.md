@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2303.04137"
 tags: [imitation-learning, diffusion, action-chunking, receding-horizon]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Diffusion Policy：用扩散模型生成动作序列
@@ -103,7 +103,7 @@ Diffusion Policy 是哥伦比亚大学 Shuran Song 组和 Toyota Research Instit
 
 - **和 [ACT](../code/act.md) 并列**。两者都把"一次预测动作块 + 滚动执行"作为解决高频控制的手段。ACT 用 CVAE 加动作块，训练推理都只前向一次；Diffusion Policy 用扩散，能显式建模多模态，但要多次去噪。act-plus-plus 仓库把两者放在同一个训练框架里，见 [ACT 代码笔记](../code/act.md)。
 - **和 [π0](../models/pi0.md) 的关系**。π0 的动作专家用流匹配（flow matching），本质上是扩散的连续时间版本：更少的去噪步（10 步）、更简单的线性概率路径、插在预训练 VLM 上。π0 的动作块长度 50、前缀 KV 缓存，就是 Diffusion Policy 的"序列预测 + 滚动时域"在大模型上的延续。
-- **动作输出方式的谱系**。离散 token、扩散、流匹配三条路线的对比见 [VLA 的动作输出方式](../topics/action-output.md)。
+- **动作输出方式的谱系**。离散 token、扩散、流匹配三条路线的对比见 [VLA 的动作输出方式](../topics/动作输出方式.md)。
 
 ## 对我的启发
 
@@ -115,7 +115,7 @@ Diffusion Policy 是哥伦比亚大学 Shuran Song 组和 Toyota Research Instit
 
 ## 相关笔记
 
-- 专题：[VLA 的动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[VLA 的动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 - 代码：[ACT / act-plus-plus](../code/act.md)（同仓库的 Diffusion Policy 实现）、[LeRobot](../code/lerobot.md)（现代 PyTorch 实现）
 - 模型：[π0](../models/pi0.md)（流匹配动作专家）、[SmolVLA](../models/smolvla.md)（流匹配动作头）
 - 论文：[RT-2](2023-rt2.md)、[OpenVLA](2024-openvla.md)

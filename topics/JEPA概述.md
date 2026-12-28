@@ -2,7 +2,7 @@
 type: topic
 tags: [world-model, self-supervised, overview, representation-learning]
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # JEPA（联合嵌入预测架构）概述
@@ -147,9 +147,9 @@ INTACT 官方称规划延迟比搜索方法降低约 300 倍；LeWAM 自称规�
 
 | 方向 | 和 JEPA 的关系 |
 |---|---|
-| [WAM](wam.md) | 两者都是世界模型。WAM 联合预测未来的视觉表示和动作，起点多是视频生成模型；JEPA 在表示空间预测未来，通常不生成像素。2026 年的 LeWAM、JEPA Dots 把 JEPA 世界模型和动作头联合训练，成为 JEPA 式世界动作模型，边界开始变模糊；选型见 [世界模型与 WAM 的关系](world-model-wam.md) |
-| [VLA](vla.md) | JEPA 可以作为 VLA 的视觉编码器预训练方法，也可以单独作为规划用的世界模型；VL-JEPA 把 JEPA 用到视觉语言；JEPA Dots 这类 JEPA 原生策略直接与 VLA 比较 |
-| [RUA](rua.md) | 目前没有直接关系：RUA 研究通用大模型通过工具接口控制机器人，JEPA 研究预测表征与规划。若未来 RUA 调用 JEPA 世界模型来预测动作后果，才产生交集 |
+| [WAM](WAM概述.md) | 两者都是世界模型。WAM 联合预测未来的视觉表示和动作，起点多是视频生成模型；JEPA 在表示空间预测未来，通常不生成像素。2026 年的 LeWAM、JEPA Dots 把 JEPA 世界模型和动作头联合训练，成为 JEPA 式世界动作模型，边界开始变模糊；选型见 [世界模型与 WAM 的关系](世界模型与WAM的关系.md) |
+| [VLA](VLA概述.md) | JEPA 可以作为 VLA 的视觉编码器预训练方法，也可以单独作为规划用的世界模型；VL-JEPA 把 JEPA 用到视觉语言；JEPA Dots 这类 JEPA 原生策略直接与 VLA 比较 |
+| [RUA](RUA概述.md) | 目前没有直接关系：RUA 研究通用大模型通过工具接口控制机器人，JEPA 研究预测表征与规划。若未来 RUA 调用 JEPA 世界模型来预测动作后果，才产生交集 |
 
 ## 延伸阅读
 

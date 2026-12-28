@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2503.14734"
 tags: [vla, lam, humanoid, nvidia, dual-system, flow-matching, dit, latent-action, foundation-model, open]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # GR00T N1：NVIDIA 的开源人形机器人基础模型（双系统 VLA + 数据金字塔）
@@ -148,7 +148,7 @@ GR00T N1 是 NVIDIA 的工作（作者按字母序，项目 lead 为 Linxi "Jim"
 - 世界模型：[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)、[UWM](uwm.md)、[UVAM / UVA](uvam.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[Sonic](sonic.md)
 - 数据：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[AgiBot World](../datasets/agibot-world.md)、[DROID](../datasets/droid.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

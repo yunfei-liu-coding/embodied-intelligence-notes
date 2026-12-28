@@ -2,12 +2,12 @@
 type: topic
 tags: [world-model, wam, vla, jepa, video-model, overview]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # 世界模型与 WAM 的关系：概念、边界和选型
 
-[WAM 概述](wam.md) 已经给出 WAM（World Action Model，世界动作模型）的定义、发展脉络和模型清单。本篇不再重复模型列表，而是专门厘清一个经常被混用的问题：**世界模型、WAM、VLA、JEPA、视频生成、数据引擎/评测器之间到底是什么关系，边界在哪里，工程上怎么选。**
+[WAM 概述](WAM概述.md) 已经给出 WAM（World Action Model，世界动作模型）的定义、发展脉络和模型清单。本篇不再重复模型列表，而是专门厘清一个经常被混用的问题：**世界模型、WAM、VLA、JEPA、视频生成、数据引擎/评测器之间到底是什么关系，边界在哪里，工程上怎么选。**
 
 先说结论（本笔记的判断，不是统一标准）：
 
@@ -31,7 +31,7 @@ updated: 2026-12-26
 | **JEPA**（Joint-Embedding Predictive Architecture） | 在特征/表示空间做预测，不生成像素 | 是（潜空间） | 不一定（可接规划器或动作头） | V-JEPA 2、DINO-WM、LeWM、INTACT；带动作头的 LeWAM、JEPA Dots |
 | **视频生成 / 世界模拟器** | 以视频扩散/自回归生成未来画面，可带文本或动作条件 | 是（像素/视频） | 不一定 | Sora 类视频模型、Wan、Veo、Cosmos-Predict、Genie、DreamDojo |
 
-> 说明：WAM 和 VLA 的定义引用综述 arXiv:2605.12090 及 [WAM 概述](wam.md)；VLA 的“不显式预测未来”指部署时通常不生成未来视频，不代表训练时不能用未来预测作为辅助目标。JEPA 是预测架构/训练目标，本身不等于 WAM；是否算 WAM 要看它是否把潜空间未来预测与动作生成联合成策略，见下文对 LeWAM、JEPA Dots 的讨论。
+> 说明：WAM 和 VLA 的定义引用综述 arXiv:2605.12090 及 [WAM 概述](WAM概述.md)；VLA 的“不显式预测未来”指部署时通常不生成未来视频，不代表训练时不能用未来预测作为辅助目标。JEPA 是预测架构/训练目标，本身不等于 WAM；是否算 WAM 要看它是否把潜空间未来预测与动作生成联合成策略，见下文对 LeWAM、JEPA Dots 的讨论。
 
 ### 2）三个判断维度
 
@@ -115,7 +115,7 @@ updated: 2026-12-26
 **DreamerV3 / TD-MPC2**：
 
 - 它们有显式的潜空间世界模型，并在想象中训练 actor（Dreamer）或用 MPC 规划（TD-MPC2）；动作策略和世界模型通常是分开的模块（或 actor 共享表示但推理时不由世界模型直接生成动作）。
-- 它们一般不被叫作 WAM，但在 [System 0/1/2](system-0-1-2.md) 语境里，世界模型+规划器可以承担 S2 的一部分。WAM 与它们的关系是：**WAM 把“预测未来”和“输出动作”收紧到同一个生成过程/模型里**。
+- 它们一般不被叫作 WAM，但在 [System 0/1/2](System-0-1-2三层架构.md) 语境里，世界模型+规划器可以承担 S2 的一部分。WAM 与它们的关系是：**WAM 把“预测未来”和“输出动作”收紧到同一个生成过程/模型里**。
 
 **LeWAM / JEPA Dots：JEPA 式 WAM 的边界**
 
@@ -146,7 +146,7 @@ updated: 2026-12-26
 | [Cosmos](../models/cosmos.md) / [Cosmos 3](../models/cosmos3.md) | 世界基础模型 | 视频/物理世界生成 | 是 | 否 | 世界模拟器/数据与评测基础 |
 | [Genie](../models/genie.md) | 交互式世界模型 | 可交互视频 | 是 | 否 | 世界模拟器/环境 |
 | [DreamerV3](../papers/2023-dreamerv3.md) / [DayDreamer](../papers/2022-daydreamer.md) | 潜空间世界模型 + actor | 潜状态/奖励/价值 | 想象中 rollout | actor 单独输出 | RL 世界模型/策略 |
-| [JEPA 概述](jepa.md)（V-JEPA 2、DINO-WM、LeWM、INTACT） | 潜空间世界模型 | 特征表示 | 潜空间 rollout | 规划器/搜索或动作头 | 世界模型/规划器（纯 JEPA） |
+| [JEPA 概述](JEPA概述.md)（V-JEPA 2、DINO-WM、LeWM、INTACT） | 潜空间世界模型 | 特征表示 | 潜空间 rollout | 规划器/搜索或动作头 | 世界模型/规划器（纯 JEPA） |
 | [LeWAM](https://arxiv.org/abs/2610.12818) / [JEPA Dots](https://arxiv.org/abs/2611.24062) | JEPA 式世界动作模型 | 潜空间未来表示 + 动作（流匹配） | 规划模式是（潜空间）；直接模式否 | 是 | S1 策略 / S1-S2 边界案例 |
 | [UniPi](../models/unipi.md) / [GR-1](../models/gr1.md) / [UWM](../models/uwm.md) | 早期视频-动作模型 | 视频/联合扩散 | 是 | 视方法 | WAM 前身或早期形态 |
 
@@ -162,7 +162,7 @@ updated: 2026-12-26
 
 - **WAM 常横跨 S1 和 S2**：未来预测（视频/潜变量）慢，动作生成相对快；DreamZero 用“预测和执行异步 + 用真实画面替换生成画面”把两者解耦。因此“WAM 是 S2”或“WAM 是 S1”都只说对了一半。
 - **世界模型作为数据引擎/评测器时，不属于任何一层控制回路**：它离线给 S1/S2 造数据或打分；WorldArena 的“感知-功能差距”提示：视频画质好不代表策略强（EWMScore 与人类判断 r=0.825，但与数据合成 r=0.600、与动作规划 r=0.360）。
-- **WAM 与 S0 的衔接仍需普通全身控制器**：人形/移动操作里，WAM 输出的是动作块/运动 token，最终要由 PD/MPC/SONIC 类控制器执行；见 [人形机器人](humanoid.md) 和 [System 0/1/2](system-0-1-2.md)。
+- **WAM 与 S0 的衔接仍需普通全身控制器**：人形/移动操作里，WAM 输出的是动作块/运动 token，最终要由 PD/MPC/SONIC 类控制器执行；见 [人形机器人](人形机器人.md) 和 [System 0/1/2](System-0-1-2三层架构.md)。
 
 ## 六、工程取舍
 
@@ -194,7 +194,7 @@ updated: 2026-12-26
 
 ### 4）数据与评测
 
-- **WAM 的数据优势**是能利用无动作标注的大规模视频（人类第一视角、网络视频）；但纯视频没有动作标签，需要动作标注数据、latent action 或人类→机器人对齐（见 [DreamDojo](../models/dreamdojo.md)、[DreamZero](../models/dreamzero.md)、[人形机器人](humanoid.md) 的 HumanVerse）。
+- **WAM 的数据优势**是能利用无动作标注的大规模视频（人类第一视角、网络视频）；但纯视频没有动作标签，需要动作标注数据、latent action 或人类→机器人对齐（见 [DreamDojo](../models/dreamdojo.md)、[DreamZero](../models/dreamzero.md)、[人形机器人](人形机器人.md) 的 HumanVerse）。
 - **评测要分层**：视觉保真度（PSNR/SSIM/LPIPS/FVD）+ 物理常识 + 动作合理性/任务成功 + 下游功能（数据引擎、策略评估器、动作规划器）。[WorldArena](../datasets/worldarena.md) 的结论是：高视觉质量与强具身功能之间存在显著 gap，不能只看生成视频好不好看。
 - **比较不同 WAM 时要核对**：基座模型/参数量、是否用机器人视频预训练、是否用目标机器人数据、推理时是否想象未来、动作空间/动作块长度、评测任务和 trial 数。
 
@@ -222,7 +222,7 @@ updated: 2026-12-26
 
 ## 相关笔记
 
-- 专题：[WAM 概述](wam.md)、[JEPA 概述](jepa.md)、[VLA 概述](vla.md)、[System 0/1/2](system-0-1-2.md)、[人形机器人](humanoid.md)、[评测](eval.md)、[仿真到现实](sim2real.md)
+- 专题：[WAM 概述](WAM概述.md)、[JEPA 概述](JEPA概述.md)、[VLA 概述](VLA概述.md)、[System 0/1/2](System-0-1-2三层架构.md)、[人形机器人](人形机器人.md)、[评测](评测.md)、[仿真到现实](仿真到现实.md)
 - 模型：[DreamZero](../models/dreamzero.md)、[GR00T 2](../models/groot2.md)、[Cosmos Policy](../models/cosmos-policy.md)、[Fast-WAM](../models/fast-wam.md)、[LingBot-VA](../models/lingbot-va.md)、[DreamDojo](../models/dreamdojo.md)、[Cosmos](../models/cosmos.md)、[Cosmos 3](../models/cosmos3.md)、[Genie](../models/genie.md)、[π1](../models/pi1.md)、[π0.7](../models/pi07.md)
 - 基准：[WorldArena](../datasets/worldarena.md)
 - 论文：[DreamerV3](../papers/2023-dreamerv3.md)、[DayDreamer](../papers/2022-daydreamer.md)
@@ -240,5 +240,5 @@ updated: 2026-12-26
 - DreamDojo 论文：[DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949)，v1 2026-02-06
 - WorldArena 论文：[WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models](https://arxiv.org/abs/2602.08971)，v1 2026-02-09
 - π1 技术报告：*π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control*，2026-12-16（本仓库笔记 [π1](../models/pi1.md)）
-- JEPA 相关：V-JEPA 2（2025-06）、DINO-WM、LeWM、INTACT 等，见 [JEPA 概述](jepa.md) 及其实验来源；JEPA 式世界动作模型：[LeWAM (UCSD)](https://arxiv.org/abs/2610.12818)、[LeWAM (NVIDIA)](https://arxiv.org/abs/2610.12407)、[JEPA Dots](https://arxiv.org/abs/2611.24062)、[JEPA Dots 2](https://arxiv.org/abs/2612.36972)
-- 本仓库相关笔记：[WAM 概述](wam.md)、[System 0/1/2](system-0-1-2.md)、[DreamZero](../models/dreamzero.md)、[Fast-WAM](../models/fast-wam.md)、[LingBot-VA](../models/lingbot-va.md)、[Cosmos Policy](../models/cosmos-policy.md)、[DreamDojo](../models/dreamdojo.md)、[WorldArena](../datasets/worldarena.md)
+- JEPA 相关：V-JEPA 2（2025-06）、DINO-WM、LeWM、INTACT 等，见 [JEPA 概述](JEPA概述.md) 及其实验来源；JEPA 式世界动作模型：[LeWAM (UCSD)](https://arxiv.org/abs/2610.12818)、[LeWAM (NVIDIA)](https://arxiv.org/abs/2610.12407)、[JEPA Dots](https://arxiv.org/abs/2611.24062)、[JEPA Dots 2](https://arxiv.org/abs/2612.36972)
+- 本仓库相关笔记：[WAM 概述](WAM概述.md)、[System 0/1/2](System-0-1-2三层架构.md)、[DreamZero](../models/dreamzero.md)、[Fast-WAM](../models/fast-wam.md)、[LingBot-VA](../models/lingbot-va.md)、[Cosmos Policy](../models/cosmos-policy.md)、[DreamDojo](../models/dreamdojo.md)、[WorldArena](../datasets/worldarena.md)

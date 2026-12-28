@@ -6,7 +6,7 @@ year: 2021
 url: "https://arxiv.org/abs/2112.03227"
 tags: [benchmark, dataset, language-conditioned, long-horizon, manipulation, simulation, pybullet, play-data, imitation-learning, freiburg]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # CALVIN：24 小时遥操作「玩耍」数据 + 1,158 条 5 步子任务链的长程语言条件操作基准
@@ -148,7 +148,7 @@ Baseline：**MCIL（multi-context imitation learning）**——用 relabeling �
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[GR00T N1](../models/gr00t-n1.md)、[OpenVLA](../code/openvla.md)、[Octo](../code/octo.md)、[LAPA](../models/lapa.md)
 - 代码：[robosuite](../code/robosuite.md)、[simpler-env](../code/simpler-env.md)、[ManiSkill](../code/maniskill.md)、[OpenVLA-OFT](../code/openvla-oft.md)
 - 论文：[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[PerAct](../papers/2022-peract.md)、[RT-1](../papers/2022-rt1.md)、[DAgger](../papers/2010-dagger.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

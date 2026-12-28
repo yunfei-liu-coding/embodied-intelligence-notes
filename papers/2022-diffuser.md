@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2205.09991"
 tags: [diffuser, diffusion-planning, world-model, trajectory-diffusion, model-based-planning, offline-rl]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Diffuser（Planning with Diffusion）：用去噪扩散直接做轨迹规划
@@ -129,7 +129,7 @@ Diffuser 采样时可以用两类条件，不需要重新训练模型：
 
 - 论文：[Diffusion Policy](2023-diffusion-policy.md)、[3D-VLA](2024-3d-vla.md)
 - 模型：[UniPi](../models/unipi.md)、[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Cosmos Policy](../models/cosmos-policy.md)、[Kairos](../models/kairos.md)、[GR-1](../models/gr1.md)、[π0](../models/pi0.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

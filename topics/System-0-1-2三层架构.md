@@ -316,7 +316,7 @@ Physical Intelligence 的 π 系列很少直接使用 System 0/1/2 的名字，�
 
 ## 相关笔记
 
-- 专题：[VLA 概述](vla.md)、[WAM 概述](wam.md)、[世界模型与 WAM 的关系](world-model-wam.md)、[人形机器人](humanoid.md)、[VLA 的动作输出方式](action-output.md)、[仿真到现实](sim2real.md)、[评测](eval.md)
+- 专题：[VLA 概述](VLA概述.md)、[WAM 概述](WAM概述.md)、[世界模型与 WAM 的关系](世界模型与WAM的关系.md)、[人形机器人](人形机器人.md)、[VLA 的动作输出方式](动作输出方式.md)、[仿真到现实](仿真到现实.md)、[评测](评测.md)
 - 模型：[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)、[GR00T 2](../models/groot2.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)、[π1](../models/pi1.md)、[SONIC](../models/sonic.md)、[SmolVLA](../models/smolvla.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)、[SayCan](../papers/2022-saycan.md)、[Inner Monologue](../papers/2022-innermonologue.md)、[Gemini Robotics](../papers/2025-gemini-robotics.md)
 - 代码：[openpi](../code/openpi.md)、[Isaac-GR00T](../code/isaac-groot.md)、[LeRobot](../code/lerobot.md)、[unitree_rl_gym](../code/unitree-rl-gym.md)、[unitree_rl_lab](../code/unitree-rl-lab.md)、[legged_gym](../code/legged-gym.md)

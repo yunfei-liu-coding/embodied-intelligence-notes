@@ -2,7 +2,7 @@
 type: topic
 tags: [agent, vlm, overview, tool-use, closed-source]
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # RUA（Robot-Use Agent）概述
@@ -129,9 +129,9 @@ Harness 决定模型能看到什么、能做什么。uni-robot-agent 把系统�
 
 | 方向 | 和 RUA 的关系 |
 |---|---|
-| [VLA](vla.md) | 分工不同：VLA 在训练分布内动作快而平滑；RUA 擅长新指令、新场景、长程推理和失败恢复。混合系统让 RUA 做规划，VLA 做执行 |
-| [WAM](wam.md) | 同上，WAM 可以作为 RUA 调用的操作技能。指令含糊时，WAM 的成功率下降明显 |
-| [JEPA](jepa.md) | 目前没有直接关系 |
+| [VLA](VLA概述.md) | 分工不同：VLA 在训练分布内动作快而平滑；RUA 擅长新指令、新场景、长程推理和失败恢复。混合系统让 RUA 做规划，VLA 做执行 |
+| [WAM](WAM概述.md) | 同上，WAM 可以作为 RUA 调用的操作技能。指令含糊时，WAM 的成功率下降明显 |
+| [JEPA](JEPA概述.md) | 目前没有直接关系 |
 
 ## 延伸阅读
 

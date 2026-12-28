@@ -182,7 +182,7 @@ env.close()
 - 代码：[MuJoCo](mujoco.md)、[Isaac Lab](isaac-lab.md)、[SimplerEnv](simpler-env.md)、[LeRobot](lerobot.md)
 - 数据集：[LIBERO](../datasets/libero.md)（基于 robosuite + MuJoCo 的操作基准）
 - 公司：[NVIDIA](../companies/英伟达.md)（GEAR 参与维护）
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

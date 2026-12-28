@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2410.18647"
 tags: [policy, imitation-learning, data-scaling, diffusion-policy, umi, generalization, empirical-study]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Data Scaling Laws：模仿学习中「环境/物体多样性 > 堆演示数量」
@@ -107,7 +107,7 @@ NLP/CV 有 scaling law：数据越多、模型越大、算力越大，性能可�
 - 论文：[Diffusion Policy](2023-diffusion-policy.md)
 - 模型/代码：[π0](../models/pi0.md)、[π0.7](../models/pi07.md)、[OpenVLA 代码笔记](../code/openvla.md)、[Octo 代码笔记](../code/octo.md)、[ACT 代码笔记](../code/act.md)、[RDT 代码笔记](../code/rdt.md)
 - 数据/硬件：[UMI](../datasets/umi.md)、[DROID](../datasets/droid.md)、[AgiBot World](../datasets/agibot-world.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

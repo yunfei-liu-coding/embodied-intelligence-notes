@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2503.00200"
 tags: [uvam, wam, video-generation, action-prediction, diffusion, latent-representation, forward-dynamics, inverse-dynamics, umi]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # UVAM / UVA（Unified Video Action Model）
@@ -149,7 +149,7 @@ L_video  = E[ Σ_i || ε_i − ε_φ(O_i^(k) | k, z_i) ||² ]  # 每个视觉 to
 - 模型：[UWM](uwm.md)、[Cosmos Policy](cosmos-policy.md)、[Cosmos 3](cosmos3.md)、[Kairos](kairos.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[π0](pi0.md)
 - 论文：[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 数据/硬件：[UMI](../datasets/umi.md)、[DROID](../datasets/droid.md)、[LIBERO](../datasets/libero.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 基线：[Diffusion Policy](../papers/2023-diffusion-policy.md)（DP/DP-UMI 对比）
 
 ## 来源

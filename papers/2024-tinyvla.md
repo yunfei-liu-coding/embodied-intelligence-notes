@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2409.12514"
 tags: [vla, tiny, efficient, diffusion-policy, lora, pythia, data-efficient]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # TinyVLA：小而快的 VLA
@@ -160,7 +160,7 @@ A6000 单 GPU 单次动作预测：
 
 ## 相关笔记
 
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 论文：[Diffusion Policy](2023-diffusion-policy.md)、[RT-2](2023-rt2.md)
 - 模型：[π0](../models/pi0.md)、[SmolVLA](../models/smolvla.md)、[π0.6](../models/pistar06.md)
 - 代码：[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[ACT](../code/act.md)

@@ -6,7 +6,7 @@ year: 2019
 url: "https://arxiv.org/abs/1903.00374"
 tags: [wam, world-model, video-prediction, model-based-rl, atari, simple]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SimPLe：用视频预测模型做低数据 Atari 强化学习
@@ -104,7 +104,7 @@ SimPLe（Simulated Policy Learning）来自 Google、UC Berkeley、University of
 
 - 论文：[World Models](2018-world-models.md)、[PlaNet](2019-planet.md)、[Dreamer](2020-dreamer.md)、[DreamerV2](2021-dreamerv2.md)、[DayDreamer](2022-daydreamer.md)、[DreamerV3](2023-dreamerv3.md)、[Diffuser](2022-diffuser.md)
 - 模型：[UniPi](../models/unipi.md)、[GR-1](../models/gr1.md)、[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

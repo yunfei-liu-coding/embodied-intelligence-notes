@@ -4,7 +4,7 @@ repo: "octo-models/octo"
 commit: "241fb3514b7c40957a86d869fecb7c7fc353f540"
 tags: [code, vla, octo, jax, diffusion, action-chunk, oxe, finetune]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Octo（octo-models/octo）
@@ -161,7 +161,7 @@ action = model.sample_actions(observation, task, rng=jax.random.PRNGKey(0))
 - **Token 即接口（ModuleSpec + tokenizer）**：图像相机、语言、目标图像都写成 tokenizer，主干只认 token 组和注意力规则。新观测/新本体只需加 tokenizer，这是比"改模型代码"更清晰的扩展方式。
 - **BlockTransformer 的注意力规则表**：把"谁能看谁"编码成 `AttentionRule`（任务与任务、时间步内、跨时间步因果、readout 隔离），配合 `pretty_print_attention_mask` 可视化，比手工拼 mask 更不容易出错。这套思路后来也被 GR00T 等模型借鉴（交替注意力）。
 - **readout token 解耦多任务头**：动作头只读 `readout_action` 对应的一个 token，换动作头（连续/离散/扩散）不影响主干。
-- **扩散动作头做成可插拔组件**：`DiffusionActionHead` 与 `MSEActionHead`、`TokenPerDimActionHead` 并列，同一套接口下对比不同动作建模方式，是研究 VLA 动作输出形式（见 [动作输出方式](../topics/action-output.md)）的好实验田。
+- **扩散动作头做成可插拔组件**：`DiffusionActionHead` 与 `MSEActionHead`、`TokenPerDimActionHead` 并列，同一套接口下对比不同动作建模方式，是研究 VLA 动作输出形式（见 [动作输出方式](../topics/动作输出方式.md)）的好实验田。
 - **数据增强和任务条件化策略配置化**：`delete_task_conditioning`（按概率丢掉语言/图像条件）、`delete_and_rephrase`（GPT-3.5 改写指令）、`goal_relabeling_strategy="uniform"` 都写在配置里，方便消融。
 - **1.5 版本的改进细节**：每个时间步重复任务 token 以增强视觉-语言跨模态注意力；关闭扩散头 dropout；修复注意力 mask 的 off-by-one。这些是读多模态 Transformer 实现时的实用经验。
 - **独立 PyTorch dataloader 示例**：`examples/06_pytorch_oxe_dataloader.ipynb` 说明 OXE/RLDS 数据加载可以脱离 JAX 复用到 PyTorch 项目（OpenVLA 后来正是这么做的）。
@@ -171,7 +171,7 @@ action = model.sample_actions(observation, task, rng=jax.random.PRNGKey(0))
 - 代码：[OpenVLA](openvla.md)（把 Octo 作为基线，并沿用 OXE/RLDS 数据管线）、[OpenVLA-OFT](openvla-oft.md)、[Isaac-GR00T](isaac-groot.md)、[LeRobot](lerobot.md)
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[LIBERO](../datasets/libero.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[OpenVLA](../papers/2024-openvla.md)
 
 ## 来源

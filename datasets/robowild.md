@@ -6,7 +6,7 @@ year: 2026
 url: "https://robowild.xlang.ai/"
 tags: [benchmark, rua, robowild, xlang, isaac-sim, long-horizon, articulated, cross-embodiment, safety]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # RoboWild：在密集、功能化的“野外”场景里考通用模型的机器人使用
@@ -111,7 +111,7 @@ RoboWild 由 **香港大学 XLANG Lab**（OSWorld / OSWorld 2.0 的团队）推�
 ## 相关笔记
 
 - RUA 论文：[OpenRUA](../papers/2026-openrua.md)、[uni-robot-agent](../papers/2026-uni-robot-agent.md)、[Fast-RUA](../papers/2026-fast-rua.md)、[PEAR](../papers/2026-pear.md)、[X-Harness](../papers/2026-x-harness.md)
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[评测](../topics/eval.md)、[人形机器人](../topics/humanoid.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[评测](../topics/评测.md)、[人形机器人](../topics/人形机器人.md)
 - 其他基准：[RoboDojo](robodojo.md)、[WorldArena](worldarena.md)、[LIBERO](libero.md)、[RoboCasa](robocasa.md)、[RoboTwin 2.0](robotwin-2.md)、[RoboArena](roboarena.md)
 - 代码/仿真：[Isaac Lab](../code/isaac-lab.md)
 

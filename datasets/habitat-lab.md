@@ -100,11 +100,11 @@ while not terminal:
 
 ## 相关笔记
 
-- 模型：[VLA 概述](../topics/vla.md)（操作类 VLA 与导航/移动路线对照）
+- 模型：[VLA 概述](../topics/VLA概述.md)（操作类 VLA 与导航/移动路线对照）
 - 代码/仿真器：[Habitat-Sim](habitat-sim.md)、[MuJoCo](../code/mujoco.md)、[Isaac Lab](../code/isaac-lab.md)、[ManiSkill](../code/maniskill.md)、[robosuite](../code/robosuite.md)、[SimplerEnv](../code/simpler-env.md)
 - 数据/基准：[SAPIEN](sapien.md)、[RLBench](rlbench.md)、[CALVIN](calvin.md)、[LIBERO](libero.md)、[LIBERO-Plus](libero-plus.md)、[RoboCasa](robocasa.md)、[RoboTwin 2.0](robotwin-2.md)、[DROID](droid.md)、[AgiBot World](agibot-world.md)
 - 公司：[NVIDIA](../companies/英伟达.md)
-- 专题：[评测](../topics/eval.md)、[Sim2Real](../topics/sim2real.md)、[软件基础设施](../topics/infrastructure.md)、[控制与机器人学基础](../topics/control-foundations.md)
+- 专题：[评测](../topics/评测.md)、[Sim2Real](../topics/仿真到现实.md)、[软件基础设施](../topics/软件基础设施.md)、[控制与机器人学基础](../topics/控制与机器人学基础.md)
 - 资源：[模拟器选型与仓库清单](../resources/README.md)、[Embodied-AI-Guide 导读](../resources/embodied-ai-guide.md)
 
 ## 来源

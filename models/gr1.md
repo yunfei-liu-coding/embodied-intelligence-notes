@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2312.13139"
 tags: [wam, world-model, video-prediction, gpt-style, pretraining, calvin, bytedance, ego4d]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # GR-1：用大规模视频生成预训练提升视觉操作
@@ -152,7 +152,7 @@ CALVIN 包含 34 个语言条件操作任务、4 个不同环境 A/B/C/D，用 F
 - 模型：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[π0](pi0.md)、[TinyVLA](../papers/2024-tinyvla.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)（RT-1 见 RT-2 笔记中的回顾）
 - 数据：[Open X-Embodiment](../datasets/open-x-embodiment.md)、CALVIN（future 列表）
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 公司：ByteDance Research（暂无单独公司笔记）
 
 ## 来源

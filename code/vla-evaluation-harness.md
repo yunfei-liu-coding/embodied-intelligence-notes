@@ -4,7 +4,7 @@ repo: "allenai/vla-evaluation-harness"
 commit: "6d76f0e68201686ed8d88b9d8892b77a3e3827e4"
 tags: [code, evaluation, benchmark, vla, harness, docker, websocket, ai2, libero, simpler-env]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # vla-evaluation-harness（allenai/vla-evaluation-harness）
@@ -226,7 +226,7 @@ docker/build.sh behavior1k --accept-license behavior1k   # 许可受限（Isaac 
 - 代码：[SimplerEnv](simpler-env.md)、[OpenVLA](openvla.md)、[OpenVLA-OFT](openvla-oft.md)、[Isaac-GR00T](isaac-groot.md)、[openpi](openpi.md)、[LeRobot](lerobot.md)、[Isaac Lab](isaac-lab.md)、[Robosuite](robosuite.md)、[ManiSkill](maniskill.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)、[SmolVLA](../models/smolvla.md)
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

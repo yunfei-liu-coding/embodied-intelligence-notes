@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2611.34778"
 tags: [rua, vla, agentic-robotics, harness, vlm, policy-code, benchmark, large-scale]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # X-Harness：机器人 Agent 的"策略框架"设计大研究
@@ -29,7 +29,7 @@ X-Harness 来自 Google 与 Emory、USC、UF、UChicago、UCSB、OSU、UAB、BU 
 | 类型 | 强项 | 短板 |
 |---|---|---|
 | VLM robot-use agent | 理解多样场景、任务推理、写策略代码和调工具 | 预测 3D 夹爪位姿差，即使延长推理也很难做精细操作 |
-| [VLA](../topics/vla.md)（π0.5、π0 等） / [WAM](../topics/wam.md) | 执行快、平滑、在训练任务上精度高 | 领域偏移下失效；需要长程记忆和推理的任务做不了 |
+| [VLA](../topics/VLA概述.md)（π0.5、π0 等） / [WAM](../topics/WAM概述.md) | 执行快、平滑、在训练任务上精度高 | 领域偏移下失效；需要长程记忆和推理的任务做不了 |
 
 自然想法是"VLM 做高层、VLA/WAM 做低层"，但中间怎么连（harness）一直是拍脑袋：动作接口怎么设计、让 VLM 写自由代码还是填模板、要不要让 VLM 在测试时持续参与、失败了怎么补救——每个选择都有无数种配置。作者说仅 harness 配置就有上千种，同一组模型换配置成功率会变几十分；而测试一个配置需要成千上万次 rollout，VLM API 和 GPU 成本都很高，所以之前的工作通常只从少数可选方案里挑一个。这篇论文就是系统性回答**harness 该怎么设计**。
 
@@ -126,7 +126,7 @@ base policy 重跑 vs X-Harness 的成功率（括号内为提升）：
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 - 论文：[Code as Policies](2022-code-as-policies.md)、[ReKep](2024-rekep.md)、[ProgPrompt](2022-progprompt.md)、[SayCan](2022-saycan.md)、[RT-2](2023-rt2.md)
 - 模型：[π0.5](../models/pi05.md)、[π0](../models/pi0.md)、[π0.7](../models/pi07.md)
 - 评测：[LIBERO-Plus](../datasets/libero-plus.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)、[RoboCasa](../datasets/robocasa.md)

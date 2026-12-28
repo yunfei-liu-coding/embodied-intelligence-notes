@@ -150,7 +150,7 @@ Stage 3  Action Expert：扩散动作专家，以 VLM、潜在规划器输出、
 - 数据集：[DROID](droid.md)、[Open X-Embodiment](open-x-embodiment.md)、[LIBERO](libero.md)、[RoboTwin 2.0](robotwin-2.md)
 - 模型：[LingBot-VA](../models/lingbot-va.md)（预训练用了 AgiBot World）、[π0.5](../models/pi05.md)、[RDT-1B](../code/rdt.md)（论文对照组）
 - 代码：[LeRobot](../code/lerobot.md)（数据格式和训练框架）、[vla-evaluation-harness](../code/vla-evaluation-harness.md)
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

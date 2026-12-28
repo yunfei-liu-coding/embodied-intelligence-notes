@@ -4,7 +4,7 @@ repo: "mani-skill/ManiSkill"
 commit: "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3"
 tags: [code, simulation, manipulation, sapien, gpu-parallel, benchmark, imitation-learning, rl, sim2real, raytracing]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ManiSkill 3（mani-skill/ManiSkill）
@@ -231,7 +231,7 @@ bash examples/baselines/ppo/baselines.sh
 - 代码：[SimplerEnv](simpler-env.md)（基于 ManiSkill2/ManiSkill3 的 real2sim 评测）、[Robosuite](robosuite.md)、[Isaac Lab](isaac-lab.md)、[MuJoCo](mujoco.md)、[RDT-1B](rdt.md)、[Octo](octo.md)、[ACT / act-plus-plus](act.md)、[LeRobot](lerobot.md)、[Isaac-GR00T](isaac-groot.md)
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)、[SmolVLA](../models/smolvla.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

@@ -236,7 +236,7 @@ cd unitree_rl_lab/deploy/robots/g1_29dof && mkdir build && cd build && cmake .. 
 
 - 代码：[unitree_rl_gym](unitree-rl-gym.md)（上一代）、[Isaac Lab](isaac-lab.md)（基础框架）、[rsl_rl](rsl-rl.md)（PPO 实现）、[MuJoCo](mujoco.md)、[Isaac-GR00T](isaac-groot.md)
 - 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
-- 专题：[VLA 概述](../topics/vla.md)（与操作类 VLA 互补的运动控制路线）
+- 专题：[VLA 概述](../topics/VLA概述.md)（与操作类 VLA 互补的运动控制路线）
 
 ## 来源
 

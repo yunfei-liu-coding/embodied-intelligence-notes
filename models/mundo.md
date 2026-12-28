@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2611.37932"
 tags: [world-model, wam, scene-program, physics-simulation, mujoco, video-diffusion, controllable, real-to-sim]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Mundo：把几张场景照片变成可编辑、可执行、可渲染的场景程序
@@ -160,7 +160,7 @@ Mundo 把世界模型定义为 `(S, A, T, O)`：
 - 世界模型：[Genie](genie.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[DreamDojo](dreamdojo.md)、[Puffin-World](puffin-world.md)
 - WAM：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Kairos](kairos.md)、[Cosmos Policy](cosmos-policy.md)、[UniPi](unipi.md)、[GR-1](gr1.md)
 - 论文：[Dyna](../papers/1991-dyna.md)、[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Diffuser](../papers/2022-diffuser.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

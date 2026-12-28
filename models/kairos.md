@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2606.16533"
 tags: [wam, world-model, regret, hybrid-linear-attention, diffusion-transformer, action-dit, technical-report]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Kairos：Regret-Aware 的原生世界-动作模型栈
@@ -162,7 +162,7 @@ Deployment-Aware 系统协同设计（runtime、量化、token streaming 等）
 - 模型：[Cosmos 3](cosmos3.md)、[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[Xiaomi-Robotics-1](xiaomi-robotics-1.md)、[VLANeXt](vlanext.md)
 - 论文：[PEAR](../papers/2026-pear.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 评测：[LIBERO-Plus](../datasets/libero-plus.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)、[RoboCasa](../datasets/robocasa.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 代码：[unitree-rl-lab](../code/unitree-rl-lab.md)（部署/运行时对照）
 
 ## 来源

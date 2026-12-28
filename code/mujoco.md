@@ -203,7 +203,7 @@ renderer.close()
 - 数据集：[LIBERO](../datasets/libero.md)（基于 robosuite + MuJoCo）、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 公司：[NVIDIA](../companies/英伟达.md)
 - 模型：[SmolVLA](../models/smolvla.md)、[π0.5](../models/pi05.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

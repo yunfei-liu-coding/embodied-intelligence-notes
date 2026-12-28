@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2302.00111"
 tags: [wam, world-model, video-generation, diffusion, inverse-dynamics, language-conditioned, universal-policy]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # UniPi：把策略学成文本条件视频生成
@@ -127,7 +127,7 @@ UniPi 提出用 UPDP 替代 MDP：
 - 模型：[GR-1](gr1.md)、[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Cosmos Policy](cosmos-policy.md)、[Cosmos 3](cosmos3.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[Kairos](kairos.md)
 - 论文：[3D-VLA](../papers/2024-3d-vla.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 数据：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[UMI](../datasets/umi.md)、[DROID](../datasets/droid.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2501.03575"
 tags: [world-model, wam, video-diffusion, autoregressive, tokenizer, nvidia, physical-ai, open-weight]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Cosmos（Predict1）：面向 Physical AI 的世界基础模型平台
@@ -115,7 +115,7 @@ NVIDIA 的核心论点：**Physical AI（机器人、自动驾驶）需要先在
 - 世界模型：[Cosmos 3](cosmos3.md)、[DreamDojo](dreamdojo.md)、[Mundo](mundo.md)、[Puffin-World](puffin-world.md)、[Genie](genie.md)
 - WAM：[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[Lingbot-VA](lingbot-va.md)、[UWM](uwm.md)、[UVAM / UVA](uvam.md)
 - 论文：[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Diffuser](../papers/2022-diffuser.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

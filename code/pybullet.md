@@ -4,7 +4,7 @@ repo: "bulletphysics/bullet3"
 commit: "d3afe76132fc76b0f9b2359cbaef47a3766e7fbb"
 tags: [code, simulation, physics, physics-engine, bullet, pybullet, python, reinforcement-learning]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # PyBullet / Bullet Physics SDK（bulletphysics/bullet3）
@@ -86,7 +86,7 @@ PyBullet 是 **Bullet Physics SDK** 的 **Python 绑定**，由 Erwin Coumans �
 - 论文：[DeepMimic](../papers/2018-deepmimic.md)、[SuperMimic](../papers/2026-supermimic.md)、[DAgger](../papers/2010-dagger.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)
 - 代码：[robosuite](robosuite.md)、[simpler-env](simpler-env.md)、[ManiSkill](maniskill.md)、[ROS](ros.md)、[ACT](act.md)
 - 软件/硬件：[ROS](ros.md)、[UMI](../datasets/umi.md)、[ALOHA / ACT](act.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

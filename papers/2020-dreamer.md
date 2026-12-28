@@ -6,7 +6,7 @@ year: 2019
 url: "https://arxiv.org/abs/1912.01603"
 tags: [wam, world-model, model-based-rl, dreamer, rssm, latent-imagination, dmcontrol]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Dreamer（Dream to Control）：在 latent 想象中直接反传价值梯度
@@ -102,7 +102,7 @@ Dreamer 想回答：**世界模型学到之后，如何高效地从它导出长�
 
 - 论文：[PlaNet](2019-planet.md)、[DreamerV2](2021-dreamerv2.md)、[DayDreamer](2022-daydreamer.md)、[DreamerV3](2023-dreamerv3.md)、[SimPLe](2019-simple.md)、[World Models](2018-world-models.md)
 - 模型：[UniPi](../models/unipi.md)、[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Kairos](../models/kairos.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

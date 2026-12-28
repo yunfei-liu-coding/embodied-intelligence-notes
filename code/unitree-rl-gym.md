@@ -185,7 +185,7 @@ mkdir build && cd build && cmake .. && make -j4
 
 - 代码：[legged_gym](legged-gym.md)（框架基础）、[rsl_rl](rsl-rl.md)（PPO 实现）、[unitree_rl_lab](unitree-rl-lab.md)（官方继任者）、[MuJoCo](mujoco.md)、[Isaac Lab](isaac-lab.md)
 - 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
-- 专题：[VLA 概述](../topics/vla.md)（操作类 VLA 之外的运动控制路线）
+- 专题：[VLA 概述](../topics/VLA概述.md)（操作类 VLA 之外的运动控制路线）
 
 ## 来源
 

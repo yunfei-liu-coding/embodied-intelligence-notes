@@ -160,7 +160,7 @@ CUDA_VISIBLE_DEVICES=0,1 python -m torch.distributed.run --standalone --nproc_pe
 ## 相关笔记
 
 - 论文/模型：[DreamZero](../models/dreamzero.md)
-- 方向：[WAM 概述](../topics/wam.md)、[世界模型与 WAM 的关系](../topics/world-model-wam.md)、[System 0/1/2](../topics/system-0-1-2.md)
+- 方向：[WAM 概述](../topics/WAM概述.md)、[世界模型与 WAM 的关系](../topics/世界模型与WAM的关系.md)、[System 0/1/2](../topics/System-0-1-2三层架构.md)
 - 数据集：[DROID](../datasets/droid.md)、[AgiBot World](../datasets/agibot-world.md)
 - 代码：[LeRobot](../code/lerobot.md)、[LeRobot 深度阅读](../code/lerobot-deep.md)
 - 公司：[NVIDIA](../companies/英伟达.md)

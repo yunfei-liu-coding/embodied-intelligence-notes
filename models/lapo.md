@@ -6,7 +6,7 @@ year: 2023
 url: "https://arxiv.org/abs/2312.10812"
 tags: [lam, latent-action, unsupervised, world-model, inverse-dynamics, rl, procgen, vq, iclr]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # LAPO（Latent Action Policies）：只从视频的「观测变化」里恢复动作空间、世界模型和策略
@@ -99,7 +99,7 @@ LAPO 是 Dominik Schmidt（Weco AI / UCL）与 Minqi Jiang（FAIR at Meta AI）�
 - LAM：[LAPA](lapa.md)、[Genie](genie.md)、[GR00T N1](gr00t-n1.md)、[DreamDojo](dreamdojo.md)
 - 世界模型/WAM：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[UniPi](unipi.md)、[Mundo](mundo.md)、[Cosmos](cosmos.md)
 - 论文：[Dyna](../papers/1991-dyna.md)、[DAgger](../papers/2010-dagger.md)、[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

@@ -13,7 +13,7 @@ updated: 2026-12-28
 
 SayCan（Do As I Can, Not As I Say）是 Google Robotics 与 Everyday Robots 合作的工作，2022-04-04 放到 arXiv（2204.01691，v2 2022-08-16 加入 PaLM 版本结果），发表在 CoRL 2022。作者按姓氏字母排序，包括 Michael Ahn、Anthony Brohan、Noah Brown、Yevgen Chebotar、Chelsea Finn、Karol Hausman、Brian Ichter、Sergey Levine、Fei Xia、Ted Xiao、Andy Zeng 等。
 
-它第一次系统给出 **LLM + 预训练技能 + 可行性打分** 的分层机器人智能体配方：LLM 负责"下一步该做什么才有用"（Say），学到的价值函数负责"现在能不能做到"（Can），两者相乘选出下一步技能。后续大量 LLM 驱动机器人工作和 RUA 路线都从它出发，见 [RUA 概述](../topics/rua.md)。
+它第一次系统给出 **LLM + 预训练技能 + 可行性打分** 的分层机器人智能体配方：LLM 负责"下一步该做什么才有用"（Say），学到的价值函数负责"现在能不能做到"（Can），两者相乘选出下一步技能。后续大量 LLM 驱动机器人工作和 RUA 路线都从它出发，见 [RUA 概述](../topics/RUA概述.md)。
 
 本笔记依据论文 v2 和项目页写成，我没有运行过真实机器人版本。
 
@@ -132,7 +132,7 @@ s* = argmax_s  p(s | instruction, history) × p(success | state, s)
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[Code as Policies](2022-code-as-policies.md)、[Inner Monologue](2022-innermonologue.md)、[ProgPrompt](2022-progprompt.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)、[RT-2](2023-rt2.md)
 - 模型：[π0.5](../models/pi05.md)、[π0.7](../models/pi07.md)（高层子任务策略对照）
 - 公司：[Physical Intelligence](../companies/物理智能.md)

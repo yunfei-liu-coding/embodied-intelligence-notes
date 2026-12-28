@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2606.07100"
 tags: [lam, latent-action, vla, representation-alignment, diffusion-transformer, dit, bigai, joint-training]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # LARA：把 latent action 和扩散 VLA 的 DiT 中间特征对齐，联合训练互相纠偏
@@ -135,7 +135,7 @@ LARA（Latent Action Representation Alignment）是 BIGAI（北京通用人工�
 - WAM/世界模型：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[UniPi](unipi.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)
 - VLA：[π0](pi0.md)、[π0.7](pi07.md)、[π*0.6](pistar06.md)、[OpenVLA 代码笔记](../code/openvla.md)、[OpenVLA-OFT 代码笔记](../code/openvla-oft.md)、[Isaac-GR00T 代码笔记](../code/isaac-groot.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[DAgger](../papers/2010-dagger.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

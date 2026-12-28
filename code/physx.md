@@ -4,7 +4,7 @@ repo: "NVIDIA-Omniverse/PhysX"
 commit: "f87feb8a733d81fe168e427656bdcc11be104187"
 tags: [code, simulation, physics, physics-engine, nvidia, physx, gpu, omniverse]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # NVIDIA PhysX（NVIDIA-Omniverse/PhysX）
@@ -89,7 +89,7 @@ PhysX 是 **NVIDIA** 的物理仿真 SDK：面向 CPU 与 GPU 的可扩展多平
 - 代码：[robosuite](robosuite.md)、[ManiSkill](maniskill.md)、[isaac-groot](isaac-groot.md)、[simpler-env](simpler-env.md)、[mujoco](mujoco.md)
 - 软件/硬件：[ROS](ros.md)、[ALOHA / ACT](act.md)、[UMI](../datasets/umi.md)
 - 模型：[Cosmos](../models/cosmos.md)、[DreamDojo](../models/dreamdojo.md)、[GR00T N1](../models/gr00t-n1.md)、[EgoScale](../models/egoscale.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

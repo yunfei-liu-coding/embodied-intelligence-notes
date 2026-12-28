@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2201.07207"
 tags: [rua, llm, planning, zero-shot, virtualhome, prompt]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Language Models as Zero-Shot Planners（LM-ZSP）
@@ -100,7 +100,7 @@ VirtualHome（模拟家庭环境，含人物/家具/物品和固定动作空间�
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[SayCan](2022-saycan.md)、[Inner Monologue](2022-innermonologue.md)、[Code as Policies](2022-code-as-policies.md)、[ProgPrompt](2022-progprompt.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)
 
 ## 来源

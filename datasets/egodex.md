@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2505.11709"
 tags: [dataset, egocentric, human-video, apple, vision-pro, dexterous-manipulation, hand-pose, benchmark, imitation-learning]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # EgoDex：Apple 用 Vision Pro 采集的 829 小时第一人称灵巧操作数据集与手部轨迹预测基准
@@ -177,7 +177,7 @@ EgoDex 来自 **Apple**：Ryan Hoque*、Peide Huang*、David J. Yoon、Mouli Siv
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[GR00T N1](../models/gr00t-n1.md)、[DreamDojo](../models/dreamdojo.md)
 - 论文：[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[PerAct](../papers/2022-peract.md)、[RT-1](../papers/2022-rt1.md)
 - 代码：[ACT](../code/act.md)、[OpenVLA](../code/openvla.md)、[GR00T](../code/isaac-groot.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

@@ -1,6 +1,6 @@
 # Embodied-AI-Guide 导读与本仓库对应
 
-来源：[TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)（社区维护的中文具身智能指南，GitHub Stars 约 1.7 万，2026-12-25 查看；2026-01-15 完成内容重组）。本页是**摘要与索引**：保留对本仓库有用的术语、学习路线、FAQ、社区/会议/论文列表和趋势报告链接，不整段复制原文；原文采用**非商业使用**许可，引用时保留出处。详细技术内容见本仓库新整理的三篇专题：[硬件与传感器](../topics/hardware.md)、[控制与机器人学基础](../topics/control-foundations.md)、[软件基础设施 2026 更新](../topics/infrastructure.md)。
+来源：[TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)（社区维护的中文具身智能指南，GitHub Stars 约 1.7 万，2026-12-25 查看；2026-01-15 完成内容重组）。本页是**摘要与索引**：保留对本仓库有用的术语、学习路线、FAQ、社区/会议/论文列表和趋势报告链接，不整段复制原文；原文采用**非商业使用**许可，引用时保留出处。详细技术内容见本仓库新整理的三篇专题：[硬件与传感器](../topics/硬件与传感器.md)、[控制与机器人学基础](../topics/控制与机器人学基础.md)、[软件基础设施 2026 更新](../topics/软件基础设施.md)。
 
 ## 这份指南怎么用
 
@@ -48,7 +48,7 @@
 
 ## 新人常见问题（原指南 6 问摘要）
 
-- **前置基础**：会 Python、了解深度学习、能在 Linux 装环境即可；机器人学与控制论不是前置条件，按需补（见[控制与机器人学基础](../topics/control-foundations.md)）。
+- **前置基础**：会 Python、了解深度学习、能在 Linux 装环境即可；机器人学与控制论不是前置条件，按需补（见[控制与机器人学基础](../topics/控制与机器人学基础.md)）。
 - **没有真机器人**：大多数人从仿真 + 公开数据集开始；真机有助于发现标定、延迟、接触不确定性。低成本真机可看 LeRobot 的 SO-101 主从臂。
 - **显卡要求**：ACT/Diffusion Policy 轻量策略 16 GB 显存够（RoboTwin 教程约 12 GB）；微调 π0/GR00T 等基座通常需 40 GB 以上或 LoRA；仅推理部署要求低得多。
 - **先操作还是运动**：CV/深度学习背景上手操作更快（像带动作输出的监督学习）；控制/自动化背景在运动控制更有优势（依赖仿真 RL 与 Sim2Real）。技术栈差异大，建议先选一个做深。
@@ -97,18 +97,18 @@
 | 指南章节 | 本仓库对应笔记 |
 |---|---|
 | 第 2 章 动手教程（RoboTwin 2.0 + XPolicyLab） | [RoboTwin 2.0](../datasets/robotwin-2.md)、[ACT](../code/act.md)、[RoboDojo](../datasets/robodojo.md) |
-| 算法篇 · Common Tools / Vision FM / Robot Learning / LLM | [VLA 概述](../topics/vla.md)、[数据](../topics/data.md)、[动作输出方式](../topics/action-output.md)、仓库 `models/`、`papers/` |
-| 算法篇 · VLA 2026 进展与评测变严 | [VLA 概述](../topics/vla.md)（2026 训练路线分支）、[评测](../topics/eval.md) |
-| 基础设施篇 · 仿真器 / 基准 / 数据集 / 工具链 | [软件基础设施 2026 更新](../topics/infrastructure.md)、[评测](../topics/eval.md)、[数据](../topics/data.md)、[Sim2Real](../topics/sim2real.md) |
-| 控制篇 · 控制论 / 机器人学 / SLAM / WBC | [控制与机器人学基础](../topics/control-foundations.md)、[人形机器人与全身控制](../topics/humanoid.md)、[System 0/1/2](../topics/system-0-1-2.md) |
-| 硬件篇 · 传感器 / 触觉 / 数采硬件 / 厂商生态 | [硬件与传感器](../topics/hardware.md)、[灵巧操作与双臂](../topics/dexterous-bimanual.md)、[数据](../topics/data.md) |
+| 算法篇 · Common Tools / Vision FM / Robot Learning / LLM | [VLA 概述](../topics/VLA概述.md)、[数据](../topics/数据.md)、[动作输出方式](../topics/动作输出方式.md)、仓库 `models/`、`papers/` |
+| 算法篇 · VLA 2026 进展与评测变严 | [VLA 概述](../topics/VLA概述.md)（2026 训练路线分支）、[评测](../topics/评测.md) |
+| 基础设施篇 · 仿真器 / 基准 / 数据集 / 工具链 | [软件基础设施 2026 更新](../topics/软件基础设施.md)、[评测](../topics/评测.md)、[数据](../topics/数据.md)、[Sim2Real](../topics/仿真到现实.md) |
+| 控制篇 · 控制论 / 机器人学 / SLAM / WBC | [控制与机器人学基础](../topics/控制与机器人学基础.md)、[人形机器人与全身控制](../topics/人形机器人.md)、[System 0/1/2](../topics/System-0-1-2三层架构.md) |
+| 硬件篇 · 传感器 / 触觉 / 数采硬件 / 厂商生态 | [硬件与传感器](../topics/硬件与传感器.md)、[灵巧操作与双臂](../topics/灵巧操作与双臂.md)、[数据](../topics/数据.md) |
 
 ## 相关资源
 
 - [GitHub 仓库清单](README.md)：按分类收录的具身智能、世界模型、仿真器与训练框架仓库及 star 数。
 - [学习路线](../roadmap.md)：本仓库的阶段划分与进度。
-- [人形机器人专题](../topics/humanoid.md)、[数据专题](../topics/data.md)、[评测专题](../topics/eval.md)
+- [人形机器人专题](../topics/人形机器人.md)、[数据专题](../topics/数据.md)、[评测专题](../topics/评测.md)
 
 ## 来源
 
-- [TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)（首页、[算法篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/algorithm.md)、[基础设施篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/infrastructure.md)、[控制篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/control.md)、[硬件篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/hardware.md)），2026-12-26 查看
+- [TianxingChen/Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)（首页、[算法篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/algorithm.md)、[基础设施篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/软件基础设施.md)、[控制篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/control.md)、[硬件篇](https://github.com/TianxingChen/Embodied-AI-Guide/blob/main/topics/硬件与传感器.md)），2026-12-26 查看

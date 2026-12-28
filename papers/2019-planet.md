@@ -6,7 +6,7 @@ year: 2018
 url: "https://arxiv.org/abs/1811.04551"
 tags: [wam, world-model, model-based-rl, planet, rssm, latent-planning, cem, dmcontrol]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # PlaNet（Deep Planning Network）：从像素学 RSSM，在 latent 空间用 CEM 在线规划
@@ -121,7 +121,7 @@ PlaNet 的答案：**RSSM（确定性循环状态 + 随机状态）+ latent over
 
 - 论文：[Dreamer](2020-dreamer.md)、[DreamerV2](2021-dreamerv2.md)、[DayDreamer](2022-daydreamer.md)、[DreamerV3](2023-dreamerv3.md)、[SimPLe](2019-simple.md)、[World Models](2018-world-models.md)、[Diffuser](2022-diffuser.md)
 - 模型：[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Kairos](../models/kairos.md)、[Cosmos Policy](../models/cosmos-policy.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

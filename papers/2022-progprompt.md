@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2209.11302"
 tags: [rua, llm, task-planning, programmatic-prompt, virtualhome]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ProgPrompt：用程序化提示让 LLM 生成可执行任务计划
@@ -131,7 +131,7 @@ def task_plan():
 
 ## 相关笔记
 
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 论文：[SayCan](2022-saycan.md)、[Code as Policies](2022-code-as-policies.md)、[Inner Monologue](2022-innermonologue.md)、[VoxPoser](2023-voxposer.md)、[ReKep](2024-rekep.md)
 
 ## 来源

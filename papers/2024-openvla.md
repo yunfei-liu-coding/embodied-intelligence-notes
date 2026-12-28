@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2406.09246"
 tags: [vla, open-source, discrete-token, llm, finetune]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # OpenVLA: An Open-Source Vision-Language-Action Model
@@ -288,7 +288,7 @@ torchrun --standalone --nnodes 1 --nproc-per-node 1 vla-scripts/finetune.py \
 
 ## 相关笔记
 
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 - 模型：[π0.5](../models/pi05.md)（另一种动作输出路线：流匹配动作专家加动作块）
 - 论文：[RT-2](2023-rt2.md)
 - 代码：[openvla/openvla](../code/openvla.md)；[OpenVLA-OFT](../code/openvla-oft.md)；[Octo](../code/octo.md)；[LeRobot](../code/lerobot.md)

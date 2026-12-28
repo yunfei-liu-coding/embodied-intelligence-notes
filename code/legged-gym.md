@@ -182,7 +182,7 @@ python legged_gym/scripts/play.py --task=anymal_c_flat
 
 - 代码：[rsl_rl](rsl-rl.md)（配套 PPO 实现）、[Isaac Lab](isaac-lab.md)（官方继任者）、[unitree_rl_gym](unitree-rl-gym.md)（Unitree 版 legged_gym 风格框架）、[MuJoCo](mujoco.md)
 - 公司：[宇树科技](../companies/宇树科技.md)、[NVIDIA](../companies/英伟达.md)
-- 专题：[VLA 概述](../topics/vla.md)（VLA 之外的传统 locomotion RL 路线）
+- 专题：[VLA 概述](../topics/VLA概述.md)（VLA 之外的传统 locomotion RL 路线）
 
 ## 来源
 

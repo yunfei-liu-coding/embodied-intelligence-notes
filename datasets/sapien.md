@@ -6,7 +6,7 @@ year: 2020
 url: "https://arxiv.org/abs/2003.08515"
 tags: [simulator, physics, part-based, articulated-objects, partnet-mobility, physx, ray-tracing, embodied-ai, ucsd, cvpr]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SAPIEN：面向「关节物体/部件级交互」的物理仿真环境 + PartNet-Mobility 数据集（2,346 个关节物体、1.4 万可动部件）
@@ -144,7 +144,7 @@ SAPIEN 是 **UC San Diego、Stanford、Simon Fraser University、Google Research
 - 数据集：[ABC-130K](abc-130k.md)、[DROID](droid.md)、[AgiBot World](agibot-world.md)、[Open X-Embodiment](open-x-embodiment.md)
 - 模型：[π0](../models/pi0.md)、[GR00T N1](../models/gr00t-n1.md)、[EgoScale](../models/egoscale.md)
 - 论文：[DAgger](../papers/2010-dagger.md)、[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

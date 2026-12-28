@@ -4,7 +4,7 @@ repo: "thu-ml/RoboticsDiffusionTransformer"
 commit: "cd79363a1387e8f81c7724d070ef7e45fd23150f"
 tags: [code, vla, rdt, diffusion-transformer, bimanual, aloha, pytorch, deepspeed, oxe]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # RDT-1B（thu-ml/RoboticsDiffusionTransformer）
@@ -229,7 +229,7 @@ python -m eval_sim.eval_rdt_maniskill --pretrained_path PATH_TO_PRETRAINED_MODEL
 - 代码：[OpenVLA](openvla.md)、[OpenVLA-OFT](openvla-oft.md)、[Octo](octo.md)、[ACT / act-plus-plus](act.md)、[Isaac-GR00T](isaac-groot.md)、[ManiSkill](maniskill.md)、[LeRobot](lerobot.md)
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[LIBERO](../datasets/libero.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

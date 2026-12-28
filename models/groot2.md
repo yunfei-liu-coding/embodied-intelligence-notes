@@ -234,7 +234,7 @@ NVIDIA 博客称，GR00T 2 在 RoboCasa365、RoboLab、RoboDojo 和 MolmoSpaces 
 - 论文：白皮书 *GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation*（没有读到）
 - 代码：尚未发布
 - 数据集：[Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K)（笔记待写）
-- 方向概述：[WAM 概述](../topics/wam.md)
+- 方向概述：[WAM 概述](../topics/WAM概述.md)
 - 模型：[DreamZero](dreamzero.md)，同一研究路线的前一代；[GR00T N1.7](groot-n17.md)，同一产品线的 VLA 版本；[π0.5](pi05.md)，对比基线
 
 ## 来源

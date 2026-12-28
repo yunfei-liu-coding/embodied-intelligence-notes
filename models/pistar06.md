@@ -151,7 +151,7 @@ RECAP 把整个过程拆成三个可以反复执行的子程序：
 - 公司：[Physical Intelligence](../companies/物理智能.md)
 - 论文：[π*0.6](https://arxiv.org/abs/2511.14759)，2025-11-17
 - 模型：[π0.5](pi05.md)、[π0](pi0.md)、[π0.7](pi07.md)、[π1](pi1.md)
-- 专题：[VLA 的动作输出方式](../topics/action-output.md)
+- 专题：[VLA 的动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

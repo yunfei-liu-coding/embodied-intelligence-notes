@@ -2,7 +2,7 @@
 type: model
 tags: [vla, flow-matching, open-source, lerobot, small-model]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SmolVLA
@@ -376,7 +376,7 @@ lerobot-rollout \
 
 ## 相关笔记
 
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 - 模型：[π0.5](pi05.md)（流匹配动作专家加大模型路线）；[DreamZero](dreamzero.md)（世界动作模型）
 - 论文：[OpenVLA](../papers/2024-openvla.md)（离散 token 路线，用于对比）；[SmolVLA 论文](https://arxiv.org/abs/2506.01844)
 - 代码：[LeRobot](../code/lerobot.md)（SmolVLA 实现在 `src/lerobot/policies/smolvla/`）；[GitHub](https://github.com/huggingface/lerobot)

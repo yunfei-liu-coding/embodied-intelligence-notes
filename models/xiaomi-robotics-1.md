@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2607.15330"
 tags: [vla, umi, pretraining, scaling, qwen3-vl, dit, flow-matching, auto-labeling]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Xiaomi-Robotics-1（XR-1）
@@ -165,7 +165,7 @@ L = L_Flow + L_Regression + 0.1 × L_NTP
 - 模型：[π0](pi0.md)、[π0.5](pi05.md)、[π0.6](pistar06.md)、[LingBot-VA](lingbot-va.md)、[Cosmos Policy](cosmos-policy.md)
 - 数据采集：[UMI](../datasets/umi.md)、[AgiBot World](../datasets/agibot-world.md)、[DROID](../datasets/droid.md)
 - 评测：[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)、[LIBERO-Plus](../datasets/libero-plus.md)
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2604.09860"
 tags: [benchmark, simulation, isaaclab, nvidia, generalization, vla, evaluation, sensitivity-analysis, llm-generation]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # RoboLab：NVIDIA 的高保真仿真评测框架（RoboLab-120）+ 敏感度分析，专测真机训练的通用策略与场景/任务泛化
@@ -156,7 +156,7 @@ RoboLab 是 **NVIDIA、University of Toronto、University of Sydney** 的合作�
 - 代码：[simpler-env](../code/simpler-env.md)、[robosuite](../code/robosuite.md)、[isaac-groot](../code/isaac-groot.md)、[ManiSkill](../code/maniskill.md)
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[GR00T N1](../models/gr00t-n1.md)、[GR00T N1.7](../models/groot-n17.md)、[Cosmos-Policy](../models/cosmos-policy.md)、[OpenVLA-OFT](../code/openvla-oft.md)
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[DP3](../papers/2024-dp3.md)、[RT-1](../papers/2022-rt1.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

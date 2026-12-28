@@ -4,7 +4,7 @@ repo: "openvla/openvla"
 commit: "c8f03f48af692657d3060c19588038c7220e9af9"
 tags: [code, vla, openvla, finetune, lora, rlds, pytorch]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # OpenVLA（openvla/openvla）
@@ -190,7 +190,7 @@ python experiments/robot/libero/run_libero_eval.py \
 - 代码：[OpenVLA-OFT](openvla-oft.md)（同作者的改进微调配方）、[LeRobot](lerobot.md)、[openpi](openpi.md)
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

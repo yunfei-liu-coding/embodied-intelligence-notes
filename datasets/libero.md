@@ -2,7 +2,7 @@
 type: dataset
 tags: [dataset, benchmark, simulation, manipulation, libero, vla-eval]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # LIBERO
@@ -143,7 +143,7 @@ env.close()
 
 - 模型：[π0.5](../models/pi05.md)（`pi05_libero`）、[SmolVLA](../models/smolvla.md)、[GR00T N1.7](../models/groot-n17.md)（GR00T-N1.7-LIBERO）
 - 论文：[OpenVLA](../papers/2024-openvla.md)（附录 E 记录了 LIBERO 实验设置和失败示范过滤）
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 代码：[openpi](../code/openpi.md)、[LeRobot](../code/lerobot.md)
 - 数据：[Open X-Embodiment](open-x-embodiment.md)、[RoboTwin 2.0](robotwin-2.md)（双臂评测基准对照）、[LIBERO-Plus](libero-plus.md)（鲁棒性扰动基准）
 

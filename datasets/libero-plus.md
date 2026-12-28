@@ -2,7 +2,7 @@
 type: dataset
 tags: [benchmark, robustness, libero, vla-eval, perturbation]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # LIBERO-Plus
@@ -138,7 +138,7 @@ pip install -e .
 - 数据集/基准：[LIBERO](libero.md)、[RoboTwin 2.0](robotwin-2.md)、[RoboCasa](robocasa.md)、[Open X-Embodiment](open-x-embodiment.md)
 - 模型：[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)
 - 代码：[robosuite](../code/robosuite.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)、[SimplerEnv](../code/simpler-env.md)
-- 专题：[VLA 概述](../topics/vla.md)、[VLA 的动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[VLA 的动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 

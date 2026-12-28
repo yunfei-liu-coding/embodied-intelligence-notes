@@ -4,7 +4,7 @@ repo: "ros/ros_comm"
 commit: "30483a9f218f1545eec16d3934bf3cb042e2cb5b"
 tags: [code, middleware, ros, ros2, robotics, framework, dds, dds-rmw, ros1-eol]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ROS / ROS 2（Robot Operating System）
@@ -96,7 +96,7 @@ ROS（Robot Operating System）不是操作系统，而是一套**机器人软�
 - 软件/硬件：[UMI](../datasets/umi.md)、[ALOHA / ACT](act.md)
 - 数据：[ABC-130K](../datasets/abc-130k.md)、[DROID](../datasets/droid.md)、[AgiBot World](../datasets/agibot-world.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
 - 模型：[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[GR00T N1](../models/gr00t-n1.md)、[EgoScale](../models/egoscale.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

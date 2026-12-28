@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2602.06949"
 tags: [world-model, wam, latent-action, human-video, egocentric, video-diffusion, distillation, real-time, nvidia]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DreamDojo：用 44k 小时第一人称人类视频预训练通用机器人世界模型
@@ -18,7 +18,7 @@ DreamDojo 是 NVIDIA 等机构的工作（第一作者 Shenyuan Gao，合作者�
 - 论文：[DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos](https://arxiv.org/abs/2602.06949)（[HTML v1](https://arxiv.org/html/2602.06949v1)）
 - 项目页：[dreamdojo-world.github.io](https://dreamdojo-world.github.io)
 - 代码：[NVIDIA/DreamDojo](https://github.com/NVIDIA/DreamDojo)（2026-12-25 查 `HEAD` 为 `02f119b`）
-- 另见：[UMI](../datasets/umi.md)（第一人称/手持数据采集）、[WAM 概述](../topics/wam.md)
+- 另见：[UMI](../datasets/umi.md)（第一人称/手持数据采集）、[WAM 概述](../topics/WAM概述.md)
 
 本笔记依据论文 HTML v1 和项目页写成，我没有运行代码或复现实验。
 
@@ -152,7 +152,7 @@ DreamDojo 是 NVIDIA 等机构的工作（第一作者 Shenyuan Gao，合作者�
 - 世界模型：[Mundo](mundo.md)、[Puffin-World](puffin-world.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Genie](genie.md)
 - WAM：[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[Lingbot-VA](lingbot-va.md)、[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Kairos](kairos.md)
 - 论文/模型：[GR-1](gr1.md)、[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Dyna](../papers/1991-dyna.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

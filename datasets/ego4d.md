@@ -6,7 +6,7 @@ year: 2021
 url: "https://arxiv.org/abs/2110.07058"
 tags: [dataset, egocentric, human-video, benchmark, facebook-ai, fair, episodic-memory, hands-and-objects, forecasting, narrations]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Ego4D：3,670 小时、74 地 9 国、931 位佩戴者的第一人称日常生活视频 + 五大基准
@@ -116,7 +116,7 @@ Ego4D 的两大贡献：
 - 模型/世界模型：[DreamDojo](../models/dreamdojo.md)、[Cosmos](../models/cosmos.md)、[LAPA](../models/lapa.md)、[LARA](../models/lara.md)、[Genie](../models/genie.md)
 - 论文：[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[PerAct](../papers/2022-peract.md)
 - 代码：[ACT](../code/act.md)、[OpenVLA](../code/openvla.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

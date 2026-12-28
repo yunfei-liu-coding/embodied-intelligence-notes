@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2606.27375"
 tags: [dataset, bimanual, teleoperation, behavior-cloning, open-source, dit, vla, sim-to-real, dagger, amazon-far, berkeley]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ABC-130K：3,553 小时、134,806 条、195 个任务的双手遥操作数据集 + 全开源 BC 技术栈
@@ -130,7 +130,7 @@ ABC-130K 是 **UC Berkeley、MIT、Amazon FAR、XDOF、CMU** 的合作项目：A
 - 模型：[GR00T N1](../models/gr00t-n1.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[MolmoAct2](../models/molmoact2.md)、[EgoScale](../models/egoscale.md)、[Pi*0.6](../models/pistar06.md)
 - 论文：[DAgger](../papers/2010-dagger.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[DP3](../papers/2024-dp3.md)、[RT-1](../papers/2022-rt1.md)
 - 代码：[ACT / ALOHA](../code/act.md)、[robosuite](../code/robosuite.md)、[OpenVLA](../code/openvla.md)、[Octo](../code/octo.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

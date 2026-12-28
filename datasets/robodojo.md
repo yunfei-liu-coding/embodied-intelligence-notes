@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2607.04434"
 tags: [benchmark, manipulation, sim-and-real, robodojo, xpolicylab, rua, isaac-sim, mmlab]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # RoboDojo：统一仿真与真机的双臂操作评测基准
@@ -96,7 +96,7 @@ RoboDojo 由 **香港大学多媒体实验室（MMLab）牵头**，联合 UC Ber
 ## 相关笔记
 
 - RUA 论文：[OpenRUA](../papers/2026-openrua.md)、[uni-robot-agent](../papers/2026-uni-robot-agent.md)、[Fast-RUA](../papers/2026-fast-rua.md)、[PEAR](../papers/2026-pear.md)、[X-Harness](../papers/2026-x-harness.md)
-- 专题：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[评测](../topics/eval.md)、[数据](../topics/data.md)
+- 专题：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[评测](../topics/评测.md)、[数据](../topics/数据.md)
 - 其他基准：[RoboWild](robowild.md)、[WorldArena](worldarena.md)、[LIBERO](libero.md)、[LIBERO-Plus](libero-plus.md)、[RoboTwin 2.0](robotwin-2.md)、[RoboCasa](robocasa.md)、[RoboArena](roboarena.md)、[RoboLab](robolab.md)
 - 代码/基础设施：[Isaac Lab](../code/isaac-lab.md)、[LeRobot](../code/lerobot.md)（XPolicyLab 支持官方 LeRobot 转换）
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)、[Fast-WAM](../models/fast-wam.md)、[DreamZero](../models/dreamzero.md)

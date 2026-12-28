@@ -4,7 +4,7 @@ repo: "moojink/openvla-oft"
 commit: "e4287e94541f459edc4feabc4e181f537cd569a8"
 tags: [code, vla, openvla, oft, finetune, lora, action-chunk, film, diffusion, libero]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # OpenVLA-OFT（moojink/openvla-oft）
@@ -189,7 +189,7 @@ ALOHA 用 server–client 结构，机器人本机不必有能跑模型的 GPU�
 - 论文：[OpenVLA](../papers/2024-openvla.md)、[SimpleVLA-RL](../papers/2025-simplevla-rl.md)（在 OpenVLA-OFT 上做 GRPO 强化学习）
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)、[GR00T N1.7](../models/groot-n17.md)
 - 数据集：[LIBERO](../datasets/libero.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

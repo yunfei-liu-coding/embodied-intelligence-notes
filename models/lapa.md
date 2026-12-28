@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2410.11758"
 tags: [lam, latent-action, vla, pretraining, vq-vae, human-video, actionless, lwm, microsoft]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # LAPA：用 VQ-VAE 在无动作标签视频里学 latent action，再预训练 VLA
@@ -136,7 +136,7 @@ VLA 预训练需要**动作标签**，而机器人动作标签通常靠人类遥
 - VLA：[OpenVLA 代码笔记](../code/openvla.md)、[OpenVLA-OFT 代码笔记](../code/openvla-oft.md)、[π0](pi0.md)、[π0.7](pi07.md)、[π*0.6](pistar06.md)
 - WAM/世界模型：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[UniPi](unipi.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[Dagger](../papers/2010-dagger.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

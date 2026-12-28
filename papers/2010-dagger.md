@@ -6,7 +6,7 @@ year: 2010
 url: "https://arxiv.org/abs/1011.0686"
 tags: [policy, imitation-learning, dagger, interactive-learning, no-regret, covariate-shift, classic]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # DAgger：把模仿学习变成「在线 no-regret 学习」，解决 compounding error
@@ -109,7 +109,7 @@ for i = 1..N:
 - 论文：[Data Scaling Laws](2024-data-scaling-laws.md)、[Diffusion Policy](2023-diffusion-policy.md)、[RT-1](2022-rt1.md)、[RT-2](2023-rt2.md)、[PerAct](2022-peract.md)、[DP3](2024-dp3.md)、[HPT](2024-hpt.md)、[Dyna](1991-dyna.md)
 - 代码/模型：[ACT](../code/act.md)、[RDT](../code/rdt.md)、[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[π0](../models/pi0.md)、[π0.7](../models/pi07.md)、[π*0.6](../models/pistar06.md)
 - 数据：[UMI](../datasets/umi.md)、[DROID](../datasets/droid.md)、[AgiBot World](../datasets/agibot-world.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

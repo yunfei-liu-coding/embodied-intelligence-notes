@@ -2,7 +2,7 @@
 type: dataset
 tags: [dataset, pretraining, cross-embodiment, oxe, rlds, vla]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Open X-Embodiment（OXE）
@@ -125,7 +125,7 @@ print(step["observation"].get("natural_language_instruction"))
 - 数据集：[LIBERO](libero.md)
 - 论文：[OpenVLA](../papers/2024-openvla.md)
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)、[GR00T N1.7](../models/groot-n17.md)
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 代码：[openpi](../code/openpi.md)、[LeRobot](../code/lerobot.md)
 
 ## 来源

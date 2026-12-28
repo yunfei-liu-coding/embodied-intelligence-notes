@@ -6,7 +6,7 @@ year: 2022
 url: "https://arxiv.org/abs/2209.05451"
 tags: [policy, vla, transformer, perceiver, voxel, 6dof, behavior-cloning, multi-task, language-conditioned]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # PerAct（Perceiver-Actor）：把 6-DoF 操作变成「在 100³ 体素里检测下一个最佳动作」
@@ -120,7 +120,7 @@ PerAct 的主张：**体素化的 3D 观测 + 动作空间是一个很强的结�
 - 代码：[ACT](../code/act.md)、[OpenVLA](../code/openvla.md)、[Octo](../code/octo.md)
 - 模型：[π0](../models/pi0.md)、[π0.7](../models/pi07.md)、[Mundo](../models/mundo.md)
 - 数据：[UMI](../datasets/umi.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

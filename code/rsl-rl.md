@@ -187,7 +187,7 @@ runner.export_policy_to_onnx("exports", "policy.onnx")
 
 - 代码：[legged_gym](legged-gym.md)（经典使用方，锁 v1.0.2）、[Isaac Lab](isaac-lab.md)（新版主要使用方）、[unitree_rl_gym](unitree-rl-gym.md)、[unitree_rl_lab](unitree-rl-lab.md)、[MuJoCo](mujoco.md)
 - 公司：[NVIDIA](../companies/英伟达.md)、[宇树科技](../companies/宇树科技.md)
-- 专题：[VLA 概述](../topics/vla.md)（VLA 之外的传统 RL 路线）
+- 专题：[VLA 概述](../topics/VLA概述.md)（VLA 之外的传统 RL 路线）
 
 ## 来源
 

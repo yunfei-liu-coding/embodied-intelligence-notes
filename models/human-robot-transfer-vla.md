@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2512.22414"
 tags: [vla, hap, human-video, emergent, co-training, pi05, physical-intelligence, embodiment-agnostic, generalization]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Emergence of Human to Robot Transfer in VLA：把人类视频当「另一个机器人本体」一起 co-finetune
@@ -140,7 +140,7 @@ VLA 需要大量多样数据；人类视频易得、覆盖广，但用起来难�
 - 世界模型：[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)、[Puffin-World](puffin-world.md)
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[RT-2](../papers/2023-rt2.md)、[DAgger](../papers/2010-dagger.md)
 - 数据：[EgoDex](../datasets/egodex.md)、[Ego4D](../datasets/ego4d.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、[DROID](../datasets/droid.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

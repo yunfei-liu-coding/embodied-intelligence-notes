@@ -6,7 +6,7 @@ year: 2019
 url: "https://arxiv.org/abs/1909.12271"
 tags: [benchmark, simulation, manipulation, demonstrations, few-shot, multi-task, vrep, pyrep, imperial-college]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # RLBench：100 个手工任务、无限演示（waypoint + 运动规划）、首个大型少样本操作挑战
@@ -122,7 +122,7 @@ RLBench 是 **Imperial College London（Dyson Robotics Lab）** 的工作：Step
 - 论文：[PerAct](../papers/2022-peract.md)、[HPT](../papers/2024-hpt.md)、[DP3](../papers/2024-dp3.md)、[DAgger](../papers/2010-dagger.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)
 - 数据集：[ABC-130K](abc-130k.md)、[DROID](droid.md)、[AgiBot World](agibot-world.md)、[Open X-Embodiment](open-x-embodiment.md)
 - 模型/代码：[ACT](../code/act.md)、[robosuite](../code/robosuite.md)、[ManiSkill](../code/maniskill.md)、[simpler-env](../code/simpler-env.md)、[OpenVLA](../code/openvla.md)、[π0](../models/pi0.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

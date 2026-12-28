@@ -6,7 +6,7 @@ year: 2017
 url: "https://arxiv.org/abs/1706.04261"
 tags: [dataset, egocentric, human-video, action-recognition, physical-common-sense, crowd-sourcing, twentybn, qualcomm, benchmark]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Something-Something（v1/v2）：十几万条众包短视频，考「物理常识」的细粒度人-物交互动作数据集
@@ -126,7 +126,7 @@ Something-Something 是 **TwentyBN（Raghav Goyal、Samira Ebrahimi Kahou、Vinc
 - 世界模型 / 视频模型：[DreamDojo](../models/dreamdojo.md)、[Genie](../models/genie.md)、[Cosmos](../models/cosmos.md)、[Mundo](../models/mundo.md)、[Puffin-World](../models/puffin-world.md)
 - 论文：[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[PerAct](../papers/2022-peract.md)、[RT-1](../papers/2022-rt1.md)
 - 代码：[ACT](../code/act.md)、[OpenVLA](../code/openvla.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

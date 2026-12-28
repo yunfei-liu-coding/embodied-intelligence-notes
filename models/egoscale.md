@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2602.16710"
 tags: [vla, hap, human-video, egocentric, dexterous-manipulation, scaling-law, flow-matching, nvidia, human-to-robot]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # EgoScale：用 20,854 小时第一人称人类视频 scaling 灵巧操作 VLA
@@ -140,7 +140,7 @@ EgoScale 是 **NVIDIA、UC Berkeley、University of Maryland** 的工作：Ruiji
 - 世界模型：[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)、[Puffin-World](puffin-world.md)
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[RT-2](../papers/2023-rt2.md)、[Dagger](../papers/2010-dagger.md)、[SuperMimic](../papers/2026-supermimic.md)
 - 数据/评测：[UMI](../datasets/umi.md)、[EgoDex](../datasets/egodex.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、[DROID](../datasets/droid.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

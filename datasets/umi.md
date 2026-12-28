@@ -2,7 +2,7 @@
 type: dataset
 tags: [umi, data-collection, hardware, gripper, slam, diffusion-policy, imitation-learning]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # UMI（Universal Manipulation Interface）
@@ -190,7 +190,7 @@ python eval_real.py --robot_config=example/eval_robots_config.yaml \
 - 论文：[Diffusion Policy](../papers/2023-diffusion-policy.md)（UMI 用的策略）、[ACT](../code/act.md)
 - 数据集：[DROID](droid.md)、[AgiBot World](agibot-world.md)、[Open X-Embodiment](open-x-embodiment.md)
 - 模型：[LingBot-VA](../models/lingbot-va.md)（预训练用了 UMI 数据）、[π0](../models/pi0.md)
-- 专题：[VLA 的动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[VLA 的动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 - 路线：[roadmap.md](../roadmap.md)
 
 ## 来源

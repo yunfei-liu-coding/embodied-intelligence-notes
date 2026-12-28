@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2602.18532"
 tags: [vla, design-study, recipe, libero, libero-plus, flow-matching, world-action-model, latent-action]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # VLANeXt（VLANeXt Family）
@@ -193,7 +193,7 @@ Franka 单臂 + Aloha 双臂，每个任务 20 次试验，**每个任务 50 条
 
 ## 相关笔记
 
-- 专题：[VLA 概述](../topics/vla.md)、[World Action Models 概述](../topics/wam.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[World Action Models 概述](../topics/WAM概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 模型：[π0](pi0.md)、[π0.5](pi05.md)、[OpenVLA](../code/openvla.md)、[OpenVLA-OFT](../code/openvla-oft.md)、[SmolVLA](smolvla.md)、[MolmoAct 2](molmoact2.md)、[Xiaomi-Robotics-1](xiaomi-robotics-1.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)
 - 评测：[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)
 - 论文：[RT-2](../papers/2023-rt2.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)、[FAST](../papers/2025-fast.md)

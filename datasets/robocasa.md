@@ -160,7 +160,7 @@ run_random_rollouts(env, num_rollouts=3, num_steps=100, video_path="/tmp/test.mp
 - 模型：[Cosmos Policy](../models/cosmos-policy.md)（在 RoboCasa 上报 67.1%）、[π0.5](../models/pi05.md)、[GR00T 2](../models/groot2.md)、[π0](../models/pi0.md)
 - 公司：[NVIDIA](../companies/英伟达.md)
 - 代码：[robosuite](../code/robosuite.md)、[ManiSkill](../code/maniskill.md)、[vla-evaluation-harness](../code/vla-evaluation-harness.md)
-- 专题：[VLA 概述](../topics/vla.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

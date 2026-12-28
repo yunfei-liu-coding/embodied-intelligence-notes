@@ -57,24 +57,24 @@
 
 已有：
 
-- [x] [VLA 概述](topics/vla.md)
-- [x] [WAM 概述](topics/wam.md)
-- [x] [RUA 概述](topics/rua.md)
-- [x] [JEPA 概述](topics/jepa.md)
-- [x] [System 0/1/2 三层架构](topics/system-0-1-2.md)
+- [x] [VLA 概述](topics/VLA概述.md)
+- [x] [WAM 概述](topics/WAM概述.md)
+- [x] [RUA 概述](topics/RUA概述.md)
+- [x] [JEPA 概述](topics/JEPA概述.md)
+- [x] [System 0/1/2 三层架构](topics/System-0-1-2三层架构.md)
 
 待写，按价值排序：
 
-- [x] [VLA 的动作输出方式](topics/action-output.md)：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5、SmolVLA。
-- [x] [**数据**](topics/data.md)：采集成本、遥操作方案、清洗与混合配比、跨本体泛化（Open X-Embodiment、DROID）。
-- [x] [**评测**](topics/eval.md)：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
-- [x] [**仿真到现实**](topics/sim2real.md)：四条通道、gap 来源、域随机化/real-to-sim/延迟匹配/混合训练与可信度。
-- [x] [**灵巧操作与双臂**](topics/dexterous-bimanual.md)：任务、手型与平台、真机/人类/合成数据、方法与评测口径。
-- [x] [**人形机器人**](topics/humanoid.md)：全身控制、数据、平台与评测。
-- [x] [**世界模型和 WAM 的关系**](topics/world-model-wam.md)：在 [WAM 概述](topics/wam.md) 基础上细化。
-- [x] [**硬件与传感器**](topics/hardware.md)：深度相机、力觉、触觉（含 2026 触觉基础模型 FTP-1/𝒩₀）、数采硬件与厂商生态（据 Embodied-AI-Guide 硬件篇整理）。
-- [x] [**控制与机器人学基础**](topics/control-foundations.md)：PID/LQR/MPC/阻抗、FK/IK、SLAM、ROS 2、WBC 入门路径与动作重定向（据 Embodied-AI-Guide 控制篇整理）。
-- [x] [**软件基础设施 2026 更新**](topics/infrastructure.md)：Newton / MuJoCo Warp / mjlab 物理后端洗牌、2026 新基准与数据集、LeRobot / XPolicyLab 工具链（据 Embodied-AI-Guide 基础设施篇整理）。
+- [x] [VLA 的动作输出方式](topics/动作输出方式.md)：离散 token、diffusion、flow matching，串联 RT-2、OpenVLA、Octo、π0、π0.5、SmolVLA。
+- [x] [**数据**](topics/数据.md)：采集成本、遥操作方案、清洗与混合配比、跨本体泛化（Open X-Embodiment、DROID）。
+- [x] [**评测**](topics/评测.md)：LIBERO、SimplerEnv、真机评测的差异，以及为什么基准分数不能直接对应真机。
+- [x] [**仿真到现实**](topics/仿真到现实.md)：四条通道、gap 来源、域随机化/real-to-sim/延迟匹配/混合训练与可信度。
+- [x] [**灵巧操作与双臂**](topics/灵巧操作与双臂.md)：任务、手型与平台、真机/人类/合成数据、方法与评测口径。
+- [x] [**人形机器人**](topics/人形机器人.md)：全身控制、数据、平台与评测。
+- [x] [**世界模型和 WAM 的关系**](topics/世界模型与WAM的关系.md)：在 [WAM 概述](topics/WAM概述.md) 基础上细化。
+- [x] [**硬件与传感器**](topics/硬件与传感器.md)：深度相机、力觉、触觉（含 2026 触觉基础模型 FTP-1/𝒩₀）、数采硬件与厂商生态（据 Embodied-AI-Guide 硬件篇整理）。
+- [x] [**控制与机器人学基础**](topics/控制与机器人学基础.md)：PID/LQR/MPC/阻抗、FK/IK、SLAM、ROS 2、WBC 入门路径与动作重定向（据 Embodied-AI-Guide 控制篇整理）。
+- [x] [**软件基础设施 2026 更新**](topics/软件基础设施.md)：Newton / MuJoCo Warp / mjlab 物理后端洗牌、2026 新基准与数据集、LeRobot / XPolicyLab 工具链（据 Embodied-AI-Guide 基础设施篇整理）。
 
 入门导读与资源：[Embodied-AI-Guide 导读](resources/embodied-ai-guide.md)（术语速查、按背景学习路线、新人 FAQ、社区/会议/论文列表/趋势报告）。
 
@@ -104,8 +104,8 @@
 ## 阶段 6：输出
 
 - [ ] 选一个小数据集微调一个开源 VLA，记录完整过程和踩坑。
-- [x] [**开源 VLA 选型对比**](topics/vla-selection.md)：显存、延迟、微调成本、许可证。
-- [x] [**公司技术路线对比**](topics/company-routes.md)，已有公司笔记：[Physical Intelligence](companies/物理智能.md)、[NVIDIA](companies/英伟达.md)、[宇树](companies/宇树科技.md)、[智元](companies/智元机器人.md)。国内补充：[银河通用](companies/银河通用.md)、[星海图](companies/星海图.md)、[智平方](companies/智平方.md)、[千寻智能](companies/千寻智能.md)、[自变量机器人](companies/自变量机器人.md)、[星动纪元](companies/星动纪元.md)、[它石智航](companies/它石智航.md)、[优必选](companies/优必选.md)、[加速进化](companies/加速进化.md)、[傅利叶](companies/傅利叶.md)、[众擎机器人](companies/众擎机器人.md)、[云深处](companies/云深处.md)、[小鹏机器人](companies/小鹏机器人.md)、[松延动力](companies/松延动力.md)、[逐际动力](companies/逐际动力.md)、[越疆科技](companies/越疆科技.md)、[优艾智合](companies/优艾智合.md)。国内创业公司补充：[乐聚智能](companies/乐聚智能.md)、[星尘智能](companies/星尘智能.md)、[开普勒](companies/开普勒机器人.md)、[原力灵机](companies/原力灵机.md)、[灵初智能](companies/灵初智能.md)、[穹彻智能](companies/穹彻智能.md)、[维他动力](companies/维他动力.md)、[灵心巧手](companies/灵心巧手.md)、[戴盟机器人](companies/戴盟机器人.md)、[帕西尼感知](companies/帕西尼感知.md)。
+- [x] [**开源 VLA 选型对比**](topics/开源VLA选型对比.md)：显存、延迟、微调成本、许可证。
+- [x] [**公司技术路线对比**](topics/公司技术路线对比.md)，已有公司笔记：[Physical Intelligence](companies/物理智能.md)、[NVIDIA](companies/英伟达.md)、[宇树](companies/宇树科技.md)、[智元](companies/智元机器人.md)。国内补充：[银河通用](companies/银河通用.md)、[星海图](companies/星海图.md)、[智平方](companies/智平方.md)、[千寻智能](companies/千寻智能.md)、[自变量机器人](companies/自变量机器人.md)、[星动纪元](companies/星动纪元.md)、[它石智航](companies/它石智航.md)、[优必选](companies/优必选.md)、[加速进化](companies/加速进化.md)、[傅利叶](companies/傅利叶.md)、[众擎机器人](companies/众擎机器人.md)、[云深处](companies/云深处.md)、[小鹏机器人](companies/小鹏机器人.md)、[松延动力](companies/松延动力.md)、[逐际动力](companies/逐际动力.md)、[越疆科技](companies/越疆科技.md)、[优艾智合](companies/优艾智合.md)。国内创业公司补充：[乐聚智能](companies/乐聚智能.md)、[星尘智能](companies/星尘智能.md)、[开普勒](companies/开普勒机器人.md)、[原力灵机](companies/原力灵机.md)、[灵初智能](companies/灵初智能.md)、[穹彻智能](companies/穹彻智能.md)、[维他动力](companies/维他动力.md)、[灵心巧手](companies/灵心巧手.md)、[戴盟机器人](companies/戴盟机器人.md)、[帕西尼感知](companies/帕西尼感知.md)。
 
 ## 未来计划
 
@@ -120,16 +120,16 @@
 | 2026-12-25 | π0.5、π1、GR00T N1.7、GR00T 2、DreamZero、SmolVLA 模型笔记 | `models/` |
 | 2026-12-25 | OpenVLA 论文笔记 | `papers/2024-openvla.md`，尚未跑通 |
 | 2026-12-25 | SmolVLA 200 步冒烟微调 + 离线推理（M4 Pro / MPS） | 记录见 `models/smolvla.md`；未接实机 |
-| 2026-12-25 | 专题：VLA 的动作输出方式 | `topics/action-output.md` |
+| 2026-12-25 | 专题：VLA 的动作输出方式 | `topics/动作输出方式.md` |
 | 2026-12-25 | 数据集：LIBERO | `datasets/libero.md` |
 | 2026-12-25 | 数据集：Open X-Embodiment | `datasets/open-x-embodiment.md` |
 | 2026-12-25 | 代码：Isaac Lab、MuJoCo | `code/isaac-lab.md`、`code/mujoco.md` |
 | 2026-12-25 | future.md 清单 98 条全部写完（RUA 9、VLA 17、WAM 20、世界模型 6、策略 10、运动控制 3、LAM 5、HAP 3、机器人数据集 4、第一人称人类数据 4、评测基准 11、物理引擎 3、软件与硬件 3） | 逐篇提交并推送 |
 | 2026-12-25 | roadmap 回填 ACT、OpenVLA-OFT 已有笔记 | `code/act.md`、`code/openvla-oft.md` |
-| 2026-12-25 | 专题：数据（采集成本、遥操作、清洗混合、跨本体泛化） | `topics/data.md`，未运行 |
-| 2026-12-25 | 专题：评测（仿真基准、real-to-sim、真机评测、世界模型评测） | `topics/eval.md`，未运行 |
-| 2026-12-25 | 专题：仿真到现实（gap、域随机化、real-to-sim、混合训练） | `topics/sim2real.md`，未运行 |
-| 2026-12-25 | 专题：灵巧操作与双臂（任务、手型、数据与方法、评测） | `topics/dexterous-bimanual.md`，未运行 |
+| 2026-12-25 | 专题：数据（采集成本、遥操作、清洗混合、跨本体泛化） | `topics/数据.md`，未运行 |
+| 2026-12-25 | 专题：评测（仿真基准、real-to-sim、真机评测、世界模型评测） | `topics/评测.md`，未运行 |
+| 2026-12-25 | 专题：仿真到现实（gap、域随机化、real-to-sim、混合训练） | `topics/仿真到现实.md`，未运行 |
+| 2026-12-25 | 专题：灵巧操作与双臂（任务、手型、数据与方法、评测） | `topics/灵巧操作与双臂.md`，未运行 |
 | 2026-12-25 | 代码：OpenVLA、OpenVLA-OFT、Isaac-GR00T、Octo、robosuite、ACT/act-plus-plus、SimplerEnv、vla-evaluation-harness、RDT-1B、legged_gym、rsl_rl、unitree_rl_gym、unitree_rl_lab、ManiSkill | 阶段 1/2 仓库，均只读源码 |
 | 2026-12-25 | 模型：π0 | `models/pi0.md`，基于论文 v4 和 openpi 源码，未运行 |
 | 2026-12-25 | 论文：RT-2 | `papers/2023-rt2.md`，闭源，未运行 |
@@ -214,14 +214,14 @@
 | 2026-12-25 | 物理引擎：NVIDIA PhysX | `code/physx.md`，未运行 |
 | 2026-12-25 | 物理引擎：PyBullet | `code/pybullet.md`，未运行 |
 | 2026-12-25 | 软件：ROS / ROS 2 | `code/ros.md`，未运行 |
-| 2026-12-26 | 专题：System 0/1/2 三层架构（三条来源、代表系统、层间接口、选型） | `topics/system-0-1-2.md`，调研文档 |
-| 2026-12-26 | 专题：人形机器人、世界模型与 WAM 的关系 | `topics/humanoid.md`、`topics/world-model-wam.md`，均未运行 |
+| 2026-12-26 | 专题：System 0/1/2 三层架构（三条来源、代表系统、层间接口、选型） | `topics/System-0-1-2三层架构.md`，调研文档 |
+| 2026-12-26 | 专题：人形机器人、世界模型与 WAM 的关系 | `topics/人形机器人.md`、`topics/世界模型与WAM的关系.md`，均未运行 |
 | 2026-12-26 | 代码：DreamZero、LeRobot 深度阅读（v3 数据集、processor、RTC 延迟补偿） | `code/dreamzero.md`、`code/lerobot-deep.md`，均只读源码/文档 |
 | 2026-12-26 | RUA 待写单篇：OpenRUA、uni-robot-agent、Fast-RUA；基准：RoboDojo、RoboWild | `papers/2026-openrua.md`、`papers/2026-uni-robot-agent.md`、`papers/2026-fast-rua.md`、`datasets/robodojo.md`、`datasets/robowild.md`，均未运行 |
 | 2026-12-26 | 国内具身智能公司笔记：智平方、银河通用、星海图、千寻智能、自变量、星动纪元、它石智航、优必选、加速进化 | `companies/`，基于公开报道与公司披露，未实地调研 |
 | 2026-12-26 | 国内具身智能公司笔记：傅利叶、众擎机器人、云深处、小鹏机器人、松延动力、逐际动力、越疆科技、优艾智合 | `companies/`，含 IPO/招股书媒体转述与第三方份额，未实地调研 |
-| 2026-12-26 | 整理 Embodied-AI-Guide：硬件与传感器、控制与机器人学基础、软件基础设施 2026 更新三篇专题 + 导读与社区资源 | `topics/hardware.md`、`topics/control-foundations.md`、`topics/infrastructure.md`、`resources/embodied-ai-guide.md`，仅整理公开资料，未实测 |
+| 2026-12-26 | 整理 Embodied-AI-Guide：硬件与传感器、控制与机器人学基础、软件基础设施 2026 更新三篇专题 + 导读与社区资源 | `topics/硬件与传感器.md`、`topics/控制与机器人学基础.md`、`topics/软件基础设施.md`、`resources/embodied-ai-guide.md`，仅整理公开资料，未实测 |
 | 2026-12-26 | 补齐数据集/仿真器：Habitat-Sim、Habitat-Lab | `datasets/habitat-sim.md`、`datasets/habitat-lab.md`，按模板整理，未安装运行；注明 Meta 在 v0.3.4 后停止官方维护、habitat-sim 已归档 |
-| 2026-12-28 | 专题：公司技术路线对比（21 家公司模型/数据/开源/落地对比） | `topics/company-routes.md`，基于公司笔记与公开口径，未实地调研 |
-| 2026-12-28 | 专题：开源 VLA 选型对比（显存、延迟、微调成本、许可证） | `topics/vla-selection.md`，基于模型/代码/评测笔记整理，未系统运行 |
-| 2026-12-28 | 国内具身智能创业公司笔记（新增 10 家）：乐聚智能、星尘智能、开普勒、原力灵机、灵初智能、穹彻智能、维他动力、灵心巧手、戴盟机器人、帕西尼感知；公司技术路线对比同步扩充至 31 家 | `companies/`、`topics/company-routes.md`，基于公开报道、公司官网/公告与媒体转述，未实地调研 |
+| 2026-12-28 | 专题：公司技术路线对比（21 家公司模型/数据/开源/落地对比） | `topics/公司技术路线对比.md`，基于公司笔记与公开口径，未实地调研 |
+| 2026-12-28 | 专题：开源 VLA 选型对比（显存、延迟、微调成本、许可证） | `topics/开源VLA选型对比.md`，基于模型/代码/评测笔记整理，未系统运行 |
+| 2026-12-28 | 国内具身智能创业公司笔记（新增 10 家）：乐聚智能、星尘智能、开普勒、原力灵机、灵初智能、穹彻智能、维他动力、灵心巧手、戴盟机器人、帕西尼感知；公司技术路线对比同步扩充至 31 家 | `companies/`、`topics/公司技术路线对比.md`，基于公开报道、公司官网/公告与媒体转述，未实地调研 |

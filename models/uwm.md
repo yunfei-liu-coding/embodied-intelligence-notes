@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2504.02792"
 tags: [wam, world-model, diffusion-transformer, video-diffusion, action-diffusion, pretraining, droid, libero]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # UWM（Unified World Models）
@@ -141,7 +141,7 @@ UWM 的观察：**如果把动作和未来观测当作两个独立的扩散模�
 - 模型：[Cosmos 3](cosmos3.md)、[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[π0](pi0.md)、[π0.5](pi05.md)
 - 论文：[Diffusion Policy](../papers/2023-diffusion-policy.md)、[PEAR](../papers/2026-pear.md)
 - 数据：[DROID](../datasets/droid.md)、[Open X-Embodiment](../datasets/open-x-embodiment.md)、[LIBERO](../datasets/libero.md)、[LIBERO-Plus](../datasets/libero-plus.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 - 概念：[UMI 采集](../datasets/umi.md)（无动作视频/人类数据的对照思路）
 
 ## 来源

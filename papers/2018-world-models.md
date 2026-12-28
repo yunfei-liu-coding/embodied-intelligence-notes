@@ -6,7 +6,7 @@ year: 2018
 url: "https://arxiv.org/abs/1803.10122"
 tags: [wam, world-model, model-based-rl, vae, mdn-rnn, cma-es, dream, carracing, vizdoom]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # World Models：VAE + MDN-RNN 学世界模型，在「梦」里进化出控制器
@@ -136,7 +136,7 @@ Ha & Schmidhuber 的答案：把复杂度放到**无监督训练的世界模型*
 
 - 论文：[PlaNet](2019-planet.md)、[Dreamer](2020-dreamer.md)、[DreamerV2](2021-dreamerv2.md)、[DayDreamer](2022-daydreamer.md)、[DreamerV3](2023-dreamerv3.md)、[SimPLe](2019-simple.md)、[Diffuser](2022-diffuser.md)
 - 模型：[UniPi](../models/unipi.md)、[UWM](../models/uwm.md)、[UVAM / UVA](../models/uvam.md)、[Kairos](../models/kairos.md)、[Cosmos Policy](../models/cosmos-policy.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

@@ -6,7 +6,7 @@ year: 2025
 url: "https://arxiv.org/abs/2507.12440"
 tags: [vla, hap, human-video, egocentric, dexterous-manipulation, humanoid, mano, retargeting, simulation-benchmark, ucsd]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # EgoVLA：用第一人称人类视频预训练 VLA，再重定向到人形机器人双手
@@ -147,7 +147,7 @@ Baseline：**EgoVLA-NoPretrain**（同一个预训练 VLM 但不用人类视频�
 - 世界模型：[DreamDojo](dreamdojo.md)、[Cosmos](cosmos.md)、[Mundo](mundo.md)
 - 论文：[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[HPT](../papers/2024-hpt.md)、[DAgger](../papers/2010-dagger.md)、[ACT](../code/act.md)
 - 数据/评测：[EgoDex](../datasets/egodex.md)、[Ego4D](../datasets/ego4d.md)、[Something-Something v2](../datasets/something-something-v2.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

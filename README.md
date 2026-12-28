@@ -20,9 +20,10 @@
 
 ## 命名约定
 
-- 一篇笔记只写一个对象；论文、模型、代码仓库文件名用小写 kebab-case，公司笔记用中文名。
+- 一篇笔记只写一个对象；论文、模型、代码仓库文件名用小写 kebab-case，公司和专题用中文名（专题可保留 VLA、WAM、JEPA 等通用缩写）。
 - 论文：`papers/YYYY-short-name.md`，例如 `papers/2024-openvla.md`。
-- 公司用中文通用名，例如 `companies/智元机器人.md`、`companies/英伟达.md`；模型、代码仓库用通用英文名，例如 `models/pi0.md`、`code/openpi.md`。
+- 公司用中文通用名，例如 `companies/智元机器人.md`、`companies/英伟达.md`；专题用中文名，例如 `topics/公司技术路线对比.md`、`topics/VLA概述.md`。
+- 模型、代码仓库用通用英文名，例如 `models/pi0.md`、`code/openpi.md`。
 - 新建笔记时复制 `templates/` 里对应的模板。
 
 ## 链接约定

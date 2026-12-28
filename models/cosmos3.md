@@ -141,7 +141,7 @@ Cosmos 3 内部对比（Super / Nano）以及和专用模型的对比如下（�
 - 模型：[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[LingBot-VA](lingbot-va.md)、[DreamZero](dreamzero.md)、[GR00T N1.6](groot-n17.md)、[π0](pi0.md)、[π0.5](pi05.md)、[VLANeXt](vlanext.md)、[Xiaomi-Robotics-1](xiaomi-robotics-1.md)
 - 论文：[PEAR](../papers/2026-pear.md)、[Diffusion Policy](../papers/2023-diffusion-policy.md)
 - 数据/评测：[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)、[LIBERO-Plus](../datasets/libero-plus.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 - 公司：[NVIDIA](../companies/英伟达.md)
 
 ## 来源

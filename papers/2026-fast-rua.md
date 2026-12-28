@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2612.06021"
 tags: [rua, post-training, sft, grpo, rl, real-time, qwen, harness, 3d-perception, libero, robotlab, robotera]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Fast-RUA：用后训练把开源模型变成实时机器人使用智能体
@@ -114,7 +114,7 @@ Fast-RUA 选择“用开源模型 + 轻量 harness + SFT/RL”的组合：**把�
 
 ## 相关笔记
 
-- 方向：[RUA 概述](../topics/rua.md)、[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)、[System 0/1/2](../topics/system-0-1-2.md)
+- 方向：[RUA 概述](../topics/RUA概述.md)、[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)、[System 0/1/2](../topics/System-0-1-2三层架构.md)
 - 同期工作：[OpenRUA](2026-openrua.md)、[uni-robot-agent](2026-uni-robot-agent.md)、[PEAR](2026-pear.md)、[X-Harness](2026-x-harness.md)
 - 基准：[LIBERO](../datasets/libero.md)、[RoboDojo](../datasets/robodojo.md)、[RoboWild](../datasets/robowild.md)、[RoboCasa](../datasets/robocasa.md)、[RoboTwin 2.0](../datasets/robotwin-2.md)
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)

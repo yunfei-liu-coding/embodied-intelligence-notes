@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2610.28480"
 tags: [locomotion, humanoid, world-model, model-based-rl, differentiable-world-model, bptt, motion-tracking, mujoco, unitree-g1]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SuperMimic：用「一个可微世界模型」把全身动作跟踪的训练算力降到 1/1000
@@ -122,7 +122,7 @@ SuperMimic 的洞察：**人形动力学是共享的**（所有动作共用同�
 - 世界模型：[Mundo](../models/mundo.md)、[UWM](../models/uwm.md)、[Kairos](../models/kairos.md)
 - 数据/方法：[Data Scaling Laws](2024-data-scaling-laws.md)
 - 相关代码：[unitree-rl-gym](../code/unitree-rl-gym.md)、[unitree-rl-lab](../code/unitree-rl-lab.md)、[mujoco](../code/mujoco.md)
-- 专题：[WAM 概述](../topics/wam.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

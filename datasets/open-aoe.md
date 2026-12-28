@@ -6,7 +6,7 @@ year: 2026
 url: "https://arxiv.org/abs/2607.14183"
 tags: [dataset, egocentric, human-video, smartphone, mano, human-to-robot, retargeting, world-action-model, world-model, toolchain, ant-group]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Open-AoE：蚂蚁集团 2,000 小时智能手机采集的第一人称操作数据集 + 数据到模型全链路工具链
@@ -144,7 +144,7 @@ Open-AoE 的贡献（原文三点）：
 - 模型：[GR00T N1](../models/gr00t-n1.md)、[π0.5](../models/pi05.md)、[DreamDojo](../models/dreamdojo.md)、[DreamZero](../models/dreamzero.md)、[LingBot-VA](../models/lingbot-va.md)、[Genie](../models/genie.md)、[LAPO](../models/lapo.md)、[LARA](../models/lara.md)、[SmolVLA](../models/smolvla.md)
 - 代码：[ACT](../code/act.md)、[OpenVLA](../code/openvla.md)、[GR00T](../code/isaac-groot.md)、[simpler-env](../code/simpler-env.md)
 - 论文：[HPT](../papers/2024-hpt.md)、[Data Scaling Laws](../papers/2024-data-scaling-laws.md)、[ACT 论文 / PerAct](../papers/2022-peract.md)
-- 专题：[VLA 概述](../topics/vla.md)、[WAM 概述](../topics/wam.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[WAM 概述](../topics/WAM概述.md)
 
 ## 来源
 

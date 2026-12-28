@@ -4,7 +4,7 @@ repo: https://github.com/huggingface/lerobot
 commit: 9f4476652dc4371618fcbe1607620e2e3b9e46a2
 tags: [imitation-learning, dataset, processor, inference, rtc, latency, framework]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # LeRobot 深度阅读：数据集格式、processor 流水线、rollout 延迟补偿
@@ -337,7 +337,7 @@ pop() 取队列动作，带 provenance 与观测年龄检查
 - 模型：[SmolVLA](../models/smolvla.md)、[π0](../models/pi0.md)、[π0.5](../models/pi05.md)、[ACT](act.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[DROID](../datasets/droid.md)
 - 代码：[DreamZero 代码笔记](dreamzero.md)
-- 专题：[数据](../topics/data.md)、[评测](../topics/eval.md)、[System 0/1/2](../topics/system-0-1-2.md)
+- 专题：[数据](../topics/数据.md)、[评测](../topics/评测.md)、[System 0/1/2](../topics/System-0-1-2三层架构.md)
 
 ## 来源
 

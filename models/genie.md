@@ -6,7 +6,7 @@ year: 2024
 url: "https://arxiv.org/abs/2402.15391"
 tags: [world-model, wam, latent-action, video-tokenizer, autoregressive, deepmind, platformer, foundation-model]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Genie：从无标注互联网视频学「可玩的生成式交互环境」
@@ -115,7 +115,7 @@ Genie 是 Google DeepMind 的工作（Jake Bruce、Michael Dennis、Ashley Edwar
 - 世界模型：[DreamDojo](dreamdojo.md)、[Cosmos](cosmos.md)、[Cosmos 3](cosmos3.md)、[Mundo](mundo.md)、[Puffin-World](puffin-world.md)
 - WAM：[UWM](uwm.md)、[UVAM / UVA](uvam.md)、[Kairos](kairos.md)、[Cosmos Policy](cosmos-policy.md)、[Fast-WAM](fast-wam.md)、[Lingbot-VA](lingbot-va.md)、[UniPi](unipi.md)、[GR-1](gr1.md)
 - 论文：[Dyna](../papers/1991-dyna.md)、[World Models](../papers/2018-world-models.md)、[PlaNet](../papers/2019-planet.md)、[Dreamer](../papers/2020-dreamer.md)、[Diffuser](../papers/2022-diffuser.md)
-- 专题：[WAM 概述](../topics/wam.md)、[VLA 概述](../topics/vla.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)、[VLA 概述](../topics/VLA概述.md)
 
 ## 来源
 

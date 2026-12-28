@@ -2,7 +2,7 @@
 type: model
 tags: [wam, video-model, flow-matching, efficient-inference, open-source]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Fast-WAM
@@ -167,7 +167,7 @@ Fast-WAM 推理时**删掉整个未来视频分支**：
 - 项目页：[Fast-WAM](https://yuantianyuan01.github.io/FastWAM/)
 - 代码：[yuantianyuan01/FastWAM](https://github.com/yuantianyuan01/FastWAM)；权重：[yuanty/fastwam](https://huggingface.co/yuanty/fastwam)
 - 模型：[Cosmos Policy](cosmos-policy.md)、[DreamZero](dreamzero.md)、[GR00T 2](groot2.md)
-- 专题：[WAM 概述](../topics/wam.md)
+- 专题：[WAM 概述](../topics/WAM概述.md)
 - 数据集：[LIBERO](../datasets/libero.md)
 
 ## 来源

@@ -4,7 +4,7 @@ repo: "tonyzhaozh/act"
 commit: "742c753c0d4a5d87076c8f69e5628c79a8cc5488"
 tags: [code, imitation-learning, act, action-chunking, cvae, aloha, diffusion-policy]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # ACT（tonyzhaozh/act）与 act-plus-plus（MarkFzp/act-plus-plus）
@@ -196,7 +196,7 @@ python3 imitate_episodes.py --task_name sim_transfer_cube_scripted --policy_clas
 ## 相关笔记
 
 - 代码：[LeRobot](lerobot.md)（ACT、Diffusion Policy 的现代实现）、[OpenVLA-OFT](openvla-oft.md)（同样使用动作块 + 并行解码）、[Robosuite](robosuite.md)、[MuJoCo](mujoco.md)
-- 专题：[动作输出方式](../topics/action-output.md)、[VLA 概述](../topics/vla.md)
+- 专题：[动作输出方式](../topics/动作输出方式.md)、[VLA 概述](../topics/VLA概述.md)
 - 模型：[π0.5](../models/pi05.md)、[SmolVLA](../models/smolvla.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[LIBERO](../datasets/libero.md)
 

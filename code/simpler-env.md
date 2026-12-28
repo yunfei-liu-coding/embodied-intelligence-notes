@@ -4,7 +4,7 @@ repo: "simpler-env/SimplerEnv"
 commit: "eddb5690749a1e34267807c0f7b5eede323918d7"
 tags: [code, evaluation, simulation, real-to-sim, sapien, maniskill, google-robot, widowx, benchmark]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # SimplerEnv（simpler-env/SimplerEnv）
@@ -219,7 +219,7 @@ CUDA_VISIBLE_DEVICES=0 python simpler_env/main_inference.py \
 - 代码：[Robosuite](robosuite.md)、[ManiSkill](maniskill.md)（同源 SAPIEN 生态的 GPU 并行仿真器）、[Isaac Lab](isaac-lab.md)、[OpenVLA](openvla.md)、[OpenVLA-OFT](openvla-oft.md)、[Isaac-GR00T](isaac-groot.md)
 - 数据集：[Open X-Embodiment](../datasets/open-x-embodiment.md)、[LIBERO](../datasets/libero.md)
 - 模型：[π0.5](../models/pi05.md)、[GR00T N1.7](../models/groot-n17.md)
-- 专题：[VLA 概述](../topics/vla.md)、[动作输出方式](../topics/action-output.md)
+- 专题：[VLA 概述](../topics/VLA概述.md)、[动作输出方式](../topics/动作输出方式.md)
 
 ## 来源
 
